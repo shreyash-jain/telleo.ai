@@ -269,8 +269,8 @@ export default function Page() {
         </p>
         <p>
           You can hear any of the 80+ voices across 7 speech engines before you choose (see{" "}
-          <Link href="/voices-and-languages/">voices and languages</Link>). Hindi, English and Hinglish are in
-          production. Other Indian languages are set up on request. Run the test above on our live line: +91 80356
+          <Link href="/voices-and-languages/">voices and languages</Link>). Agents speak Hindi, English and
+          Hinglish, plus 9 regional Indian languages. Run the test above on our live line: +91 80356
           14126.
         </p>
       </WhereTelleoFits>

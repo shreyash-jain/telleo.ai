@@ -348,7 +348,7 @@ Do not call | Incomplete`}</pre>
           In Telleo’s no-code <Link href="/agent-builder/">agent builder</Link>, the parts of this guide map to its fields: opening line, persona and script (which holds the role, the questions to ask, facts, objection answers, handoff rules, closing and never list), extraction questions (what the post-call analysis pulls out; the live agent asks what is in the script), dispositions, handoff numbers, maximum call length and booking page. The agent knows the lead’s name and form fields through placeholders like <strong>{"{{leadName}}"}</strong>.
         </p>
         <p>
-          AI-assisted scripting can draft a script from a plain-language brief, score it against a live-call rubric, apply suggested fixes, and revise it from real post-call feedback. Agents speak Hindi, English and Hinglish in production, with Hindi written in Devanagari and English business words kept in English. See the <Link href="/voices-and-languages/">voices and languages</Link>.
+          AI-assisted scripting can draft a script from a plain-language brief, score it against a live-call rubric, apply suggested fixes, and revise it from real post-call feedback. Agents speak Hindi, English, Hinglish and 9 regional Indian languages, with Hindi written in Devanagari and English business words kept in English. See the <Link href="/voices-and-languages/">voices and languages</Link>.
         </p>
       </WhereTelleoFits>
 

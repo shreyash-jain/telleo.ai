@@ -6,7 +6,7 @@
 export const SITE = "https://telleo.ai";
 export const SITE_NAME = "Telleo";
 export const COMPANY = "Vidyayatan Technologies LLP";
-export const TAGLINE = "AI voice agents that call, qualify and book, in Hindi, English and Hinglish.";
+export const TAGLINE = "AI voice agents that call, qualify and book, in Hindi, English, Hinglish and regional Indian languages.";
 
 /** A live AI agent answers this number (same line as vacademy.io's test drive). */
 export const TEST_LINE = "+918035614126";
@@ -52,16 +52,16 @@ export interface SitePage {
 
 export const PAGES: SitePage[] = [
   // Product
-  { path: "/ai-telecaller/", label: "AI telecaller", group: "product", title: "AI Telecaller: Call Every Lead in 60 Seconds", description: "Telleo's AI telecaller calls new leads in about a minute in Hindi, English and Hinglish, qualifies them, books meetings and hands hot leads to your team. From ₹3.49/min." },
+  { path: "/ai-telecaller/", label: "AI telecaller", group: "product", title: "AI Telecaller: Call Every Lead in 60 Seconds", description: "Telleo's AI telecaller calls new leads in about a minute in Hindi, English, Hinglish and regional languages, qualifies them, books meetings and hands hot leads to your team. From ₹3.49 a minute." },
   { path: "/ai-voice-agents/", label: "AI voice agents", group: "product", title: "AI Voice Agents for Outbound and Inbound Calls", description: "Telleo's AI voice agents call new leads in about a minute, answer inbound calls, qualify, book meetings and hand hot leads to your team in Hindi and English." },
   { path: "/agent-builder/", label: "Agent builder", group: "product", title: "No-Code AI Calling Agent Builder", description: "Build an AI calling agent without code: opening line, script, questions, outcomes, voice and handoff. Draft it from a brief and improve it from real calls." },
   { path: "/automations/", label: "Automations & actions", group: "product", title: "AI Call Automations: Booking, WhatsApp, Transfers", description: "After the AI call: meetings booked, WhatsApp and email sent, hot leads assigned, unanswered calls retried and callback requests flagged for your team." },
   { path: "/call-intelligence/", label: "Call intelligence", group: "product", title: "Call Intelligence: AI Analysis of Every Sales Call", description: "Transcripts, summaries, objections, sentiment, talk ratio, coaching tips and rep scores for AI calls and your team's recorded calls. Free on AI calls." },
   { path: "/call-quality-monitoring/", label: "Call health & QA", group: "product", title: "AI Call Quality Monitoring with Per-Call Health", description: "Every Telleo AI call gets a green, amber or red health verdict with the reason: silences, missed answers, voicemail, failed transfers, slow replies." },
-  { path: "/voices-and-languages/", label: "Voices & languages", group: "product", title: "Hindi AI Voice Agent: 80+ Voices, Hinglish Calls", description: "Telleo speaks everyday Hindi, English and Hinglish with 80+ male and female voices across 7 speech engines, with correct Hindi grammar and honorifics." },
+  { path: "/voices-and-languages/", label: "Voices & languages", group: "product", title: "Hindi & Regional AI Voice Agent: 80+ Voices, 12 Languages", description: "Telleo speaks Hindi, English, Hinglish and 9 regional Indian languages with 80+ male and female voices across 7 speech engines, with correct Hindi grammar and honorifics." },
   { path: "/engine-v2/", label: "What's new: Engine v2", group: "product", title: "Telleo Engine v2: Faster, More Natural AI Calls", description: "Telleo Engine v2 is live: natural turn-taking in Hindi and Hinglish, faster replies, vendor failover, no repeated lines, 30-second billing and an AI calling API." },
   { path: "/how-it-works/", label: "How it works", group: "product", title: "How Telleo AI Calling Works, Step by Step", description: "From lead to booked meeting: how a Telleo call is triggered, how the agent listens and speaks, how outcomes are decided and what your team sees after every call." },
-  { path: "/pricing/", label: "Pricing", group: "product", title: "AI Calling Pricing in India: From ₹3.49 per Minute", description: "Telleo pricing: AI calls from ₹3.49 a minute, plans from ₹3,499 a month, or ₹29,999 a year with no minute minimum. Telephony and AI-call analysis included." },
+  { path: "/pricing/", label: "Pricing", group: "product", title: "AI Calling Pricing in India: From ₹3.49 per Minute", description: "Telleo pricing: Dashboard plans from ₹5,000 a year, or the API for a one-time ₹5,000 setup and ₹3.99 a minute (₹3.49 for Enterprise). Telephony and AI-call analysis included." },
   // Resources
   { path: "/use-cases/", label: "Use cases", group: "resource", title: "AI Calling Use Cases: Qualification to Reminders", description: "Nine phone jobs for Telleo's AI agents: qualification, 60-second callbacks, booking, reminders, reactivation, surveys, reception, confirmations, follow-ups." },
   { path: "/industries/", label: "Industries", group: "resource", title: "AI Calling Agents by Industry", description: "How Telleo's AI voice agents work for education, real estate, healthcare, lending, insurance, e-commerce, automotive, travel and recruitment teams in India." },
@@ -73,7 +73,7 @@ export const PAGES: SitePage[] = [
   { path: "/security/", label: "Security & compliance", group: "resource", title: "Security, Privacy and Calling Compliance", description: "How Telleo handles call recordings, transcripts and lead data, who can see what, DLT registration, calling windows, consent and what we do not claim." },
   // Company
   { path: "/about/", label: "About", group: "company", title: "About Telleo", description: "Telleo is AI voice calling from the team behind Vacademy, proven on admissions calls for education institutes and now open to any Indian business." },
-  { path: "/demo/", label: "Book a demo", group: "company", title: "Book a Telleo Demo", description: "Book a 20-minute Telleo demo. Hear a live AI call in Hindi, English or Hinglish, see the dashboard, and get a plan for your first agent. Or call our test line now." },
+  { path: "/demo/", label: "Book a demo", group: "company", title: "Book a Telleo Demo", description: "Book a 20-minute Telleo demo. Hear a live AI call in Hindi, English, Hinglish or a regional language, see the dashboard, and get a plan for your first agent. Or call our test line now." },
 ];
 
 export const byGroup = (g: PageGroup) => PAGES.filter((p) => p.group === g);

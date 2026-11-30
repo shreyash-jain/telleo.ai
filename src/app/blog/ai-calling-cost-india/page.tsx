@@ -23,11 +23,11 @@ export default function Page() {
       faqs={[
         {
           q: "What does AI calling cost per minute in India?",
-          a: "On public pages checked on 25 September 2026, India-priced rates ranged from ₹3.49 to ₹6 a minute as listed (Telleo ₹3.49–₹3.99 excluding GST; Ringg ₹6 per connected minute, with tax treatment not stated). Monthly minimums, phone numbers and billing units change the real figure, so model your own call profile.",
+          a: "On public pages checked on 25 September 2026, India-priced rates ranged from ₹3.49 to ₹6 a minute as listed (Telleo ₹3.99 excluding GST after a one-time ₹5,000 setup fee, ₹3.49 on Enterprise; Ringg ₹6 per connected minute, with tax treatment not stated). Setup fees, monthly minimums, phone numbers and billing units change the real figure, so model your own call profile.",
         },
         {
           q: "Are unanswered calls charged?",
-          a: "It depends on the vendor. Ask each one how it bills calls that ring out, are busy, or are picked up by voicemail, and whether a connected call has a minimum charge. Ringg, for example, prices per connected minute.",
+          a: "It depends on the vendor. Ask each one how it bills calls that ring out, are busy, or are picked up by voicemail, and whether a connected call has a minimum charge. Ringg, for example, prices per connected minute; Telleo does not charge for unanswered calls.",
         },
         {
           q: "Is “unlimited” AI calling really unlimited?",
@@ -65,9 +65,9 @@ export default function Page() {
             "Ringg’s FAQ says pricing is based on usage and a monthly minimum commitment; the amount is not listed.",
           ],
           [
-            "Per minute with a minimum or platform fee",
-            "A per-minute rate, plus a monthly minimum or yearly fee.",
-            "Telleo: ₹3.99 a minute with a ₹3,499 or ₹6,999 monthly minimum, or ₹29,999 a year plus ₹3.49 a minute. Vapi: $0.05 a minute hosting fee plus model costs; its Pro package has a $999 monthly minimum.",
+            "Per minute with a minimum, setup or platform fee",
+            "A per-minute rate, plus a monthly minimum, a one-time setup fee or a platform fee.",
+            "Telleo: ₹3.99 a minute after a one-time ₹5,000 setup fee, with no monthly minimum; ₹3.49 a minute on Enterprise. Vapi: $0.05 a minute hosting fee plus model costs; its Pro package has a $999 monthly minimum.",
             "Whether unused minimum is lost at month end, and what the platform fee includes.",
           ],
           [
@@ -128,11 +128,11 @@ export default function Page() {
         A pulse is the smallest unit you are billed for. Take one call that lasts 2 minutes 5 seconds:
       </p>
       <Table
-        head={["Billing unit", "Minutes billed", "At ₹4 a minute"]}
+        head={["Billing unit", "Minutes billed", "At ₹3.99 a minute"]}
         rows={[
-          ["Per second", "2.08", "₹8.33"],
-          ["30-second pulse", "2.5", "₹10"],
-          ["Per minute, rounded up", "3", "₹12"],
+          ["Per second", "2.08", "₹8.31"],
+          ["30-second pulse", "2.5", "₹9.98"],
+          ["Per minute, rounded up", "3", "₹11.97"],
         ]}
       />
       <p>
@@ -160,36 +160,36 @@ export default function Page() {
       <p><strong>The business:</strong> a coaching institute gets 1,500 new enquiries a month and calls every one, with retries for unanswered numbers.</p>
       <ul>
         <li>1,000 leads are reached across all attempts. Assume each conversation lasts 2 minutes 40 seconds; Telleo bills in 30-second pulses, so each bills as 3 minutes (six pulses). That is <strong>3,000 minutes</strong>.</li>
-        <li>300 more calls reach voicemail or are cut short. To be safe, we assume each bills as 1 minute: <strong>300 minutes</strong>.</li>
+        <li>300 more calls reach voicemail or are cut short. To be safe, we assume each bills as 1 minute (two pulses): <strong>300 minutes</strong>.</li>
         <li>Total: <strong>3,300 billable minutes</strong>.</li>
       </ul>
-      <h3>Example A: a steady month on the Pro plan</h3>
+      <h3>Example A: a steady busy month</h3>
       <Table
         head={["Line", "Arithmetic", "Amount"]}
         rows={[
-          ["First 1,750 minutes", "1,750 × ₹3.99", "₹6,982.50"],
-          ["Minutes beyond 1,750", "1,550 × ₹3.49", "₹5,409.50"],
-          ["Usage (above the ₹6,999 minimum, so the minimum does not apply)", "", "₹12,392.00"],
-          ["GST at 18%", "₹12,392 × 0.18", "₹2,230.56"],
-          ["Total for the month", "", "₹14,622.56"],
+          ["Calling minutes", "3,300 × ₹3.99", "₹13,167.00"],
+          ["GST at 18%", "₹13,167 × 0.18", "₹2,370.06"],
+          ["Total for the month", "", "₹15,537.06"],
         ]}
       />
       <p>
-        That is about <strong>₹12.39 per lead reached</strong> before GST (₹12,392 ÷ 1,000). DLT registration is on top, once a year. If you are comparing with a per-second vendor, use the actual talk time instead: 1,000 calls of 160 seconds plus 300 calls of about 15 seconds is roughly 2,742 minutes, so per-minute rounding adds about 20% here.
+        That is <strong>₹13.17 per lead reached</strong> before GST (₹13,167 ÷ 1,000). The one-time ₹5,000 setup fee is added in the first month only, and DLT registration is on top, once a year. If you are comparing with a per-second vendor, use the actual talk time instead: 1,000 calls of 160 seconds plus 300 calls of about 15 seconds is roughly 2,742 minutes, so 30-second rounding adds about 20% here.
       </p>
-      <h3>Example B: a seasonal year, Pro vs Annual</h3>
+      <h3>Example B: a seasonal year</h3>
       <p>
         If your calling is seasonal, the picture changes. Say the same institute has four busy months at 3,300 minutes and eight quiet months at 300 minutes.
       </p>
       <Table
-        head={["Plan", "Arithmetic", "Year total"]}
+        head={["Line", "Arithmetic", "Amount"]}
         rows={[
-          ["Pro, monthly", "4 × ₹12,392 busy months + 8 × ₹6,999 minimum (300 × ₹3.99 = ₹1,197, below the minimum)", "₹1,05,560"],
-          ["Annual", "₹29,999 upfront + 15,600 minutes × ₹3.49 (₹54,444)", "₹84,443"],
+          ["One-time setup", "", "₹5,000"],
+          ["Busy months", "4 × 3,300 minutes × ₹3.99", "₹52,668"],
+          ["Quiet months", "8 × 300 minutes × ₹3.99", "₹9,576"],
+          ["First year, before GST", "", "₹67,244"],
         ]}
       />
       <p>
-        The annual plan is ₹21,117 cheaper over the year, before GST, because quiet months cost nothing beyond the minutes used. With steady, high volume the gap closes: both plans charge ₹3.49 for every minute past 1,750, so at 3,300 minutes every month the annual plan works out to about ₹14,017 a month with the upfront fee spread over twelve months, against ₹12,392 on Pro. Check what each plan includes on the <Link href="/pricing/">pricing page</Link> before you choose.
+        With no monthly minimum, a quiet month costs only the minutes used: ₹1,197 here. The setup fee does not repeat, so the same calling pattern costs ₹62,244 in the second year. On a plan with a monthly minimum, each quiet month would cost the minimum instead, so price your quiet months on every quote. Details are on the <Link href="/pricing/">pricing page</Link>.
       </p>
 
       <h2 id="compare-quotes">How to compare two quotes</h2>
@@ -205,7 +205,7 @@ export default function Page() {
 
       <WhereTelleoFits>
         <p>
-          Telleo prices in rupees, per minute. <strong>Starter</strong> is ₹3,499 a month minimum at ₹3.99 a minute (a trial plan for up to three months); <strong>Pro</strong> is ₹6,999 a month minimum at ₹3.99, with ₹3.49 a minute beyond 1,750 minutes; <strong>Pro + CRM</strong> is ₹8,999 a month with no annual lock-in; the <strong>Annual</strong> plan is ₹29,999 a year with ₹3.49 a minute from the first minute and no minimum. All prices exclude 18% GST.
+          Telleo prices in rupees. API calling has a one-time <strong>₹5,000 setup fee</strong>, then you pay as you go at <strong>₹3.99 a minute</strong>, billed in 30-second pulses. There is no monthly minimum, and unanswered calls cost nothing. Higher volumes get <strong>₹3.49 a minute</strong> on Enterprise. All prices exclude 18% GST.
         </p>
         <p>
           Phone lines are included, analysis of every AI call is included at no extra charge, and calls stop when your balance runs out, so a bill cannot run away overnight. Details are on the <Link href="/pricing/">pricing page</Link>.

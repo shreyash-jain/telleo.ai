@@ -23,7 +23,6 @@ export const CHANGES: [string, string, string][] = [
 export const FIT: [string, string][] = [
   ["Developers who want full control of the model, tools and telephony", "Vapi, Retell AI, Bland AI, Telnyx and ElevenLabs let you pick each component, call your own APIs mid-call and bring your own SIP trunk. Telleo is a finished product, not a toolkit."],
   ["Tool calling during the call (look up an order, check a slot in your system)", "Most developer and enterprise platforms document general mid-call tool calling. Telleo's agent can send a WhatsApp during the call, but it does not call your APIs mid-call."],
-  ["Many Indian languages live from day one", "Sarvam AI, Gnani.ai, Ringg AI, Bolna, SquadStack and Meritto document 9 to 12 Indian languages. Telleo runs Hindi, English and Hinglish live and sets up other languages on request."],
   ["Banks, insurers and others that need certifications", "Gnani.ai, Sarvam AI, Skit.ai and Rezo.ai cite SOC 2 and ISO 27001. Telleo does not hold these certifications."],
   ["Large contact centres with human agents, routing and workforce management", "Talkdesk, NiCE Cognigy, Exotel and Ozonetel are built around the human contact centre, with AI agents added on."],
   ["Debt collection", "Skit.ai now focuses on collections, with checks on every call and scoring of human collectors."],

@@ -22,7 +22,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "Can AI calling replace an admissions counsellor?", a: "Use it for a defined first conversation and routine follow-up. Keep academic advice, eligibility exceptions, fee negotiations and final admission decisions with your team. A useful handoff gives the counsellor the parent's question and the information already collected." },
-        { q: "Can Telleo make admissions calls in Hindi and Hinglish?", a: "Hindi, English and Hinglish are in production. Other regional languages supported by the voice engines are set up with customers on request. Test your institute's course names and local place names on a real phone call before launch." },
+        { q: "Can Telleo make admissions calls in Hindi and Hinglish?", a: "Yes. Telleo speaks Hindi, English and Hinglish, plus 9 regional languages including Tamil, Telugu, Marathi and Bengali. Test your institute's course names and local place names on a real phone call before launch." },
         { q: "Will the AI call back at the exact time a parent requests?", a: "Telleo marks the call as a callback request, with the parent's words in the transcript. It does not automatically redial at that requested time. Assign a person to manage time-specific callbacks; a confirmed counselling meeting is a separate booking workflow." },
       ]}
     >

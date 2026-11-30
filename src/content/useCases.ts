@@ -13,7 +13,7 @@ export const USE_CASES: UseCase[] = [
     label: "Lead qualification",
     title: "AI Lead Qualification Calls for Indian Businesses",
     description:
-      "An AI voice agent that calls every lead, asks your qualifying questions in Hindi, English or Hinglish, rates it 1 to 10 and hands hot leads to a sales rep.",
+      "An AI voice agent that calls every lead, asks your qualifying questions in Hindi, English, Hinglish or a regional language, rates it 1 to 10 and hands hot leads to a sales rep.",
     icon: "UserCheck",
     summary:
       "Ask every lead your qualifying questions, rate it 1 to 10 and send the ready ones to a rep.",
@@ -170,7 +170,7 @@ export const USE_CASES: UseCase[] = [
       },
       {
         q: "Which languages can it qualify leads in?",
-        a: "Hindi, English and Hinglish are in production. Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia are supported by the voice engines and are set up with you on request.",
+        a: "Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
       },
       {
         q: "Can I hear it before my leads do?",
@@ -826,7 +826,7 @@ export const USE_CASES: UseCase[] = [
       },
       {
         q: "What does it cost to call an old list?",
-        a: "Billing is in 30-second pulses at the per-minute rate. That is ₹3.99 a minute on the monthly plans (₹3.49 beyond 1,750 minutes in a month) or ₹3.49 flat on the annual plan, plus 18% GST. See the pricing page for plan minimums.",
+        a: "Billing is in 30-second pulses at ₹3.99 a minute, so a 20-second call costs about ₹2. Unanswered calls cost nothing, there is no monthly minimum, and the API has a one-time ₹5,000 setup fee. Prices exclude 18% GST; see the pricing page.",
       },
     ],
   },
@@ -974,7 +974,7 @@ export const USE_CASES: UseCase[] = [
       },
       {
         q: "Can some customers get the survey in Hindi and others in English?",
-        a: "Yes. Hindi, English and Hinglish are all in production. Make one agent per language and run each over its own list.",
+        a: "Yes. Telleo speaks Hindi, English, Hinglish and 9 regional Indian languages. Make one agent per language and run each over its own list.",
       },
     ],
   },
@@ -1137,7 +1137,7 @@ export const USE_CASES: UseCase[] = [
       },
       {
         q: "Which languages can callers use?",
-        a: "Set the agent to Hindi, English or Hinglish, all in production. A Hinglish agent suits callers who mix the two, which is common on Indian phone calls. Other Indian languages are set up with you on request.",
+        a: "Set the agent to Hindi, English, Hinglish or one of 9 regional languages (Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia). A Hinglish agent suits callers who mix Hindi and English, which is common on Indian phone calls.",
       },
     ],
   },

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { API_PLANS, CRM_MONTHLY, FREE_TRIAL, PRICING_NOTES, TRACKS, type Plan, type Track } from "@/content/pricing";
+import { API_PLANS, FREE_TRIAL, PRICING_NOTES, TRACKS, type Plan, type Track } from "@/content/pricing";
 import { dashboardPlans, fetchTelleoOffer, planMonths, type OfferPlan, type ProductOffer } from "@/lib/productOffer";
 import { bookHref, signupHref } from "@/lib/site";
 import { Check } from "./ui";
@@ -52,14 +52,11 @@ export function PricingCards({ showNotes = true }: { showNotes?: boolean }) {
         <DashboardPlans />
       ) : (
         <>
-          <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+          <div className="mx-auto mt-10 grid max-w-3xl gap-5 md:grid-cols-2">
             {API_PLANS.map((p) => (
               <PlanCard key={p.key} plan={p} />
             ))}
           </div>
-          <p className="mt-6 text-center text-sm text-slate-600">
-            Prefer monthly with the CRM? <strong className="text-ink">{CRM_MONTHLY.name}</strong>: {CRM_MONTHLY.price} ({CRM_MONTHLY.detail}).
-          </p>
           {showNotes && (
             <ul className="mx-auto mt-6 grid max-w-4xl gap-x-8 gap-y-1.5 text-xs text-slate-500 md:grid-cols-2">
               {PRICING_NOTES.map((n) => (
@@ -106,6 +103,20 @@ function PlanCard({ plan: p }: { plan: Plan }) {
       </ul>
       {p.buyKey ? (
         <PlanButtons track="api" planKey={p.key} buyKey={p.buyKey} name={p.name} dark={dark} />
+      ) : p.key === "api" ? (
+        <div className="mt-6 flex flex-col gap-2">
+          <a href={signupHref({ mode: "api" })} className={`btn w-full ${dark ? "btn-primary" : "btn-outline"}`} data-track="pricing_trial" data-track-label={p.key}>
+            Start free trial <ArrowRight className="h-4 w-4" />
+          </a>
+          <Link
+            href={bookHref()}
+            className={`text-center text-sm font-semibold underline-offset-4 hover:underline ${dark ? "text-brand-300" : "text-brand-700"}`}
+            data-track="pricing_cta"
+            data-track-label={p.key}
+          >
+            Or talk to sales about setup
+          </Link>
+        </div>
       ) : (
         <Link
           href={bookHref()}

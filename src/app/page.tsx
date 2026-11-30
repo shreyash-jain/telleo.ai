@@ -27,14 +27,14 @@ const HBR = "https://hbr.org/2011/03/the-short-life-of-online-sales-leads";
 const STATS = [
   { v: "~60 s", l: "from lead arriving to first call" },
   { v: "80+", l: "voices across 7 speech engines" },
-  { v: "3", l: "languages live: Hindi, English, Hinglish" },
-  { v: "₹3.49", l: "per minute on the annual plan" },
+  { v: "12", l: "languages: Hindi, English, Hinglish + 9 regional" },
+  { v: "₹3.99", l: "a minute on the API, pay as you go" },
   { v: "100%", l: "of AI calls transcribed, analysed and graded" },
 ];
 
 const STEPS = [
   { n: "01", t: "Describe the job", d: "Write a brief in plain words, or pick a template. Telleo drafts the script, the questions to ask and the outcomes to choose from.", I: Bot },
-  { n: "02", t: "Pick a voice", d: "Audition 80+ male and female voices in Hindi, English and Hinglish. The preview plays exactly what the caller will hear.", I: Mic },
+  { n: "02", t: "Pick a voice", d: "Audition 80+ male and female voices in Hindi, English, Hinglish and regional languages. The preview plays exactly what the caller will hear.", I: Mic },
   { n: "03", t: "Connect your leads", d: "Meta and Google lead forms, your website, a CSV, or any system that can send a webhook. New leads trigger a call in about a minute.", I: Workflow },
   { n: "04", t: "Telleo calls and acts", d: "It talks, captures the answers, books the meeting or transfers the hot lead, then writes the outcome to your CRM and follows up.", I: PhoneOutgoing },
 ];
@@ -45,7 +45,7 @@ const PILLARS = [
   { href: "/automations/", I: Zap, t: "Actions after every call", d: "Assign, retry, stop, book, send WhatsApp or email, fire a webhook. Rules you set, run within a minute of hang-up." },
   { href: "/call-intelligence/", I: BrainCircuit, t: "Call intelligence", d: "Summaries, objections, sentiment, talk ratio, coaching tips and rep scores for AI calls and your team's calls." },
   { href: "/call-quality-monitoring/", I: CircleGauge, t: "Call health & QA", d: "Every AI call gets a green, amber or red verdict with the reason, so you find the bad call before a customer complains." },
-  { href: "/voices-and-languages/", I: Languages, t: "Voices & languages", d: "Everyday phone Hindi, Indian English and Hinglish, with correct grammar and honorifics. Regional languages on request." },
+  { href: "/voices-and-languages/", I: Languages, t: "Voices & languages", d: "Everyday phone Hindi, Indian English and Hinglish, plus Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia." },
 ];
 
 const HUMAN = [
@@ -62,7 +62,7 @@ const HUMAN = [
 const COMPARE = [
   { k: "First call after a lead arrives", a: "About 60 seconds, inside your calling hours", b: "When someone is free", c: "Instant, but one-way" },
   { k: "Holds a real conversation", a: "Yes, with interruptions", b: "Yes", c: "No, press 1 / press 2" },
-  { k: "Hindi, English, Hinglish", a: "All three, one language per agent", b: "Depends on who you hire", c: "Pre-recorded only" },
+  { k: "Hindi, English, Hinglish + regional", a: "12 languages, one per agent", b: "Depends on who you hire", c: "Pre-recorded only" },
   { k: "Captures answers into the CRM", a: "Every call, automatically", b: "If they remember to", c: "Keypad inputs only" },
   { k: "Books meetings and sends WhatsApp", a: "On the call, automatically", b: "Manually, later", c: "No" },
   { k: "Every call transcribed and analysed", a: "Yes, with a health verdict", b: "Rarely reviewed", c: "No" },
@@ -87,12 +87,12 @@ const INTEGRATIONS = [
 
 const FAQS = [
   { q: "Will callers know they are talking to an AI?", a: "You decide how the agent introduces itself. We recommend saying it is an AI assistant for your business in the opening line. What callers do notice is that it answers their question, doesn't repeat itself and gets them to a person when they need one." },
-  { q: "Which languages does Telleo speak?", a: "Hindi, English and Hinglish are live today, including callers who switch between them mid-sentence. The voice engines also support Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia; we set those up and test them with you before they go on real calls." },
+  { q: "Which languages does Telleo speak?", a: "Twelve: Hindi, English and Hinglish, including callers who switch between them mid-sentence, plus Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia." },
   { q: "Do we need our own telephony, SIM cards or dialer?", a: "No. Calls run on Telleo's lines. If you want a dedicated caller ID, we can put the AI on its own line. Your human team can stay on Exotel or Airtel IQ for their calls." },
   { q: "What happens when a lead is ready to buy?", a: "You choose. The agent can transfer the call live to your team's numbers, book a meeting on your booking page, or mark the lead hot and assign it to a rep the moment the call ends." },
   { q: "Can we hear and check every call?", a: "Yes. Every AI call is transcribed (and recorded, with recording switched on for your line), gets a summary, an outcome and a lead score, and a green, amber or red health verdict that tells you if anything went wrong on the call." },
-  { q: "How is Telleo priced?", a: "Per minute of conversation: ₹3.99 a minute on monthly plans from ₹3,499 a month, or ₹3.49 a minute with no minimum on the ₹29,999-a-year annual plan. Telephony, recordings and analysis of AI calls are included. Prices exclude GST; DLT registration is charged at actuals." },
-  { q: "Does it work with our CRM?", a: "Telleo has its own CRM (included on the Annual plan, or ₹2,000 a month on Pro + CRM), so outcomes, owners and follow-ups land in one place. If you run another system, leads can come in by webhook or CSV and outcomes can go out by webhook." },
+  { q: "How is Telleo priced?", a: "Two ways. Dashboard plans from ₹5,000 a year include credits and users. The API has a one-time ₹5,000 setup fee, then ₹3.99 per minute of conversation, pay as you go; Enterprise volumes get ₹3.49 a minute. Telephony, recordings and analysis of AI calls are included. Prices exclude GST; DLT registration is charged at actuals." },
+  { q: "Does it work with our CRM?", a: "The Telleo dashboard has its own lead management, so outcomes, owners and follow-ups land in one place. If you run another system, leads can come in by webhook or CSV and outcomes can go out by webhook." },
   { q: "Is AI calling allowed in India?", a: "Yes, within TRAI's rules. Commercial calling needs DLT registration, which we complete with you. Under TRAI's September 2026 amendment, once it comes into force (30 to 60 days after Gazette publication), AI voice calls count as application-to-person (A2P) calls that must be declared to the telecom operator, and an enquiry supports commercial calls for seven days; after that you need explicit consent. Read our TRAI and DLT guide and confirm your case with counsel." },
   { q: "What will the agent not do?", a: "It isn't built to negotiate complex deals or take card payments on the call, and your script should keep it from giving medical, legal or financial advice. Script it to hand those moments to your team. It can send a payment link on WhatsApp if the caller agrees." },
 ];
@@ -671,7 +671,7 @@ export default function Home() {
               outcome, the recording and the dashboard.
             </p>
             <ul className="mt-8 space-y-3">
-              {["A live call in Hindi, English or Hinglish", "Your questions, outcomes and handover rules", "A clear price for your volume"].map((t) => (
+              {["A live call in Hindi, English, Hinglish or a regional language", "Your questions, outcomes and handover rules", "A clear price for your volume"].map((t) => (
                 <li key={t} className="flex items-center gap-3 text-slate-200"><Check /> {t}</li>
               ))}
             </ul>

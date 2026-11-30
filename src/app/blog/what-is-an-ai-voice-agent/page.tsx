@@ -57,7 +57,7 @@ export default function Page() {
         },
         {
           q: "Can an AI voice agent speak Hindi and Hinglish?",
-          a: "Many can, but quality varies a lot between vendors and voices. Ask which languages run in production today, not which ones the speech engine supports on paper, and test with your own leads’ accents. Telleo’s agents speak Hindi, English and Hinglish in production; other Indian languages are set up with customers on request.",
+          a: "Many can, but quality varies a lot between vendors and voices. Ask which languages run in production today, not which ones the speech engine supports on paper, and test with your own leads’ accents. Telleo’s agents speak Hindi, English, Hinglish and 9 regional Indian languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
         },
         {
           q: "Can an AI voice agent book appointments and update a CRM?",
@@ -238,13 +238,13 @@ export default function Page() {
       <h2 id="telleo">How Telleo helps teams turn calls into next steps</h2>
       <WhereTelleoFits>
         <p>
-          <Link href="/">Telleo</Link> is an AI voice agent platform built for Indian businesses. New leads from Meta and Google lead forms, your website (by webhook) or an uploaded list can be called <strong>within about 60 seconds</strong>, inside the calling hours you set. Agents speak <strong>Hindi, English and Hinglish</strong> in production today; other Indian languages are set up with customers on request.
+          <Link href="/">Telleo</Link> is an AI voice agent platform built for Indian businesses. New leads from Meta and Google lead forms, your website (by webhook) or an uploaded list can be called <strong>within about 60 seconds</strong>, inside the calling hours you set. Agents speak <strong>Hindi, English, Hinglish and 9 regional Indian languages</strong>.
         </p>
         <p>
           You write the questions every call must answer and your own outcome list in a no-code builder. After each call Telleo records the outcome, a summary, the answers and a 1–10 lead rating, then acts on it: <strong>books the meeting</strong> on your booking page when a time was agreed, <strong>transfers hot leads live</strong> to your team, sends approved WhatsApp templates or email, retries unanswered workflow calls, and passes everything to your systems through webhooks and a REST API. Every AI call gets a transcript and a green, amber or red health check. Phone lines are included.
         </p>
         <p>
-          Pricing starts at ₹3.49 a minute on the annual plan (CRM included) or ₹3.99 a minute on monthly plans, excluding GST; see <Link href="/pricing/">pricing</Link>, <Link href="/how-it-works/">how it works</Link>, <Link href="/use-cases/">use cases</Link> and <Link href="/industries/">industries</Link>. The quickest test is a real call: dial <strong>+91 80356 14126</strong> and talk to an agent.
+          API calling is ₹3.99 a minute after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), with no monthly minimum, excluding GST; see <Link href="/pricing/">pricing</Link>, <Link href="/how-it-works/">how it works</Link>, <Link href="/use-cases/">use cases</Link> and <Link href="/industries/">industries</Link>. The quickest test is a real call: dial <strong>+91 80356 14126</strong> and talk to an agent.
         </p>
       </WhereTelleoFits>
 

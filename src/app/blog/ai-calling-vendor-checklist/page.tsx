@@ -243,8 +243,8 @@ export default function Page() {
       <WhereTelleoFits>
         <p>
           Our own answers, briefly. You can call a live Telleo agent now on +91 80356 14126. Telephony is included. Billing
-          is in 30-second pulses at a per-minute rate, from ₹3.49 a minute, with plan minimums on the monthly plans and none on the
-          annual plan. DLT registration is ₹5,900 a year at actuals. Post-call analysis of AI calls is free. The full table
+          is in 30-second pulses at ₹3.99 a minute (₹3.49 on Enterprise), after a one-time ₹5,000 setup fee, with no monthly minimum and nothing charged for
+          unanswered calls. DLT registration is ₹5,900 a year at actuals. Post-call analysis of AI calls is free. The full table
           is on the <Link href="/pricing/">pricing page</Link>.
         </p>
         <p>
