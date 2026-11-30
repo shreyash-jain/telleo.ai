@@ -6,7 +6,7 @@ export const PRODUCT_NAV = [
   { href: "/automations/", label: "Automations & actions", desc: "Bookings, WhatsApp, transfers, retries" },
   { href: "/call-intelligence/", label: "Call intelligence", desc: "Summaries, objections, coaching on AI and team calls" },
   { href: "/call-quality-monitoring/", label: "Call health & QA", desc: "A green, amber or red verdict per call" },
-  { href: "/voices-and-languages/", label: "Voices & languages", desc: "80+ voices, Hindi, English and Hinglish" },
+  { href: "/voices-and-languages/", label: "Voices & languages", desc: "80+ voices, 12 Indian languages" },
 ] as const;
 
 export const USE_CASE_NAV = [

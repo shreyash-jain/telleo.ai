@@ -11,8 +11,8 @@ const LANGS = [
   { l: "Hindi", s: "Live", n: "Everyday phone Hindi, written in Devanagari for the cleanest pronunciation." },
   { l: "English", s: "Live", n: "Indian English for callers who prefer it, and English-only agents." },
   { l: "Hinglish", s: "Live", n: "Hindi with English business words, the way most Indian callers actually talk." },
-  { l: "Tamil · Telugu · Kannada · Malayalam", s: "On request", n: "Supported by the voice engines; set up and tested with you first." },
-  { l: "Marathi · Gujarati · Bengali · Punjabi · Odia", s: "On request", n: "Supported by the voice engines; set up and tested with you first." },
+  { l: "Tamil · Telugu · Kannada · Malayalam", s: "Live", n: "South Indian languages for callers who prefer to talk in their own language." },
+  { l: "Marathi · Gujarati · Bengali · Punjabi · Odia", s: "Live", n: "Regional languages across west, east and north India." },
 ];
 
 
@@ -23,7 +23,7 @@ const FAQS = [
   { q: "Why write Hindi in Devanagari?", a: "Indian voice engines pronounce Hindi best when it is written in Devanagari, with English business words like demo, fees or booking kept in English. Romanised Hindi reads worse on the phone, so Telleo's scripts and replies follow that rule." },
   { q: "Can you clone our own voice?", a: "Not today. Choose from the voice library; we can help you pick one that fits your brand and your callers." },
   { q: "Will it pronounce our brand name correctly?", a: "Test it in the voice preview. If a name comes out wrong, we adjust how it is written in the script until it sounds right on the phone." },
-  { q: "Do you support regional languages?", a: "The voice engines support Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. We set these up with you and test them on real calls before you rely on them; Hindi, English and Hinglish are the languages in production today." },
+  { q: "Do you support regional languages?", a: "Yes. Alongside Hindi, English and Hinglish, Telleo agents speak Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. Pick the language when you set up the agent, and audition the voices in it before you go live." },
 ];
 
 export default function Page() {
@@ -33,7 +33,7 @@ export default function Page() {
       dark
       eyebrow="Voices & languages"
       h1="Speaks the Hindi your customers speak. Not the textbook kind."
-      lede="Telleo agents talk in everyday phone Hindi, Indian English and Hinglish, with grammar that matches the voice, honorifics that match the caller and 80+ voices to choose from."
+      lede="Telleo agents talk in everyday phone Hindi, Indian English, Hinglish and 9 regional Indian languages, with grammar that matches the voice, honorifics that match the caller and 80+ voices to choose from."
       visual={
         <div className="space-y-4">
           <Transcript
@@ -77,8 +77,8 @@ export default function Page() {
           <VoiceLibrary />
         </div>
         <p className="mt-6 max-w-3xl text-sm leading-relaxed text-slate-500">
-          Hindi, English and Hinglish are live today. Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam,
-          Punjabi and Odia are set up with you and tested on your calls first. In the agent editor every voice can
+          All 12 languages are live: Hindi, English, Hinglish, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada,
+          Malayalam, Punjabi and Odia. In the agent editor every voice can
           also be auditioned on your own opening line, with its pace and a modulation level (Off, Subtle,
           Conversational, Lively) for how much it rises and falls.
         </p>
@@ -86,7 +86,7 @@ export default function Page() {
 
       <section className="wrap py-20 md:py-24">
         <p className="eyebrow">Languages</p>
-        <h2 className="h-section mt-3 max-w-3xl text-ink">Three languages live. Nine more on request.</h2>
+        <h2 className="h-section mt-3 max-w-3xl text-ink">12 Indian languages, all live.</h2>
         <div className="mt-10 overflow-hidden rounded-2xl border border-line">
           <table className="w-full text-left text-sm">
             <tbody className="divide-y divide-line">

@@ -9,28 +9,29 @@
     "pricing": {
       "public_pricing": true,
       "entry_price": {
-        "amount": 3499,
+        "amount": 5000,
         "currency": "INR",
-        "period": "month",
-        "plan_name": "Starter",
-        "notes": "Monthly minimum billing at ₹3.99/min, telephony included; ₹29,999/year plan at ₹3.49/min with no minimum. Excludes 18% GST and DLT registration."
+        "period": "one-time",
+        "plan_name": "API setup",
+        "notes": "One-time ₹5,000 setup fee, then ₹3.99 a minute pay as you go (₹3.49 a minute on Enterprise), billed in 30-second pulses, telephony included, no monthly minimum. Excludes 18% GST and DLT registration."
       },
       "per_minute_from": {
         "amount": 3.49,
         "currency": "INR",
-        "notes": "Annual plan; includes telephony, speech, LLM and voice for standard voices; billed in 30-second pulses"
+        "notes": "Enterprise volume rate; standard API rate ₹3.99/min. Includes telephony, speech, LLM and voice for standard voices; billed in 30-second pulses; unanswered calls not charged"
       },
-      "free_trial": null,
-      "price_basis": "per minute (monthly minimum or annual platform fee)"
+      "free_trial": true,
+      "price_basis": "one-time ₹5,000 setup, then per minute (₹3.99; ₹3.49 Enterprise)",
+      "per_minute_scope": "telephony, speech and LLM included"
     },
     "capabilities": {
       "hindi_hinglish": {
         "value": "yes",
-        "evidence": "Hindi, English and Hinglish in production, with gender-correct Hindi grammar and honorifics"
+        "evidence": "Hindi, English and Hinglish, with gender-correct Hindi grammar and honorifics"
       },
       "indic_languages": {
-        "value": "partial",
-        "evidence": "Nine more Indian languages supported by the voice engines and set up on request; not yet proven in production"
+        "value": "yes",
+        "evidence": "Nine Indian languages beyond Hindi and English: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia"
       },
       "outbound_inbound": {
         "value": "yes",
@@ -54,7 +55,7 @@
       },
       "built_in_crm": {
         "value": "yes",
-        "evidence": "Built-in CRM with lead statuses, owners, pipelines and round-robin assignment (Annual plan or Pro + CRM)"
+        "evidence": "Built-in CRM with lead statuses, owners, pipelines and round-robin assignment"
       },
       "lead_source_connectors": {
         "value": "yes",
@@ -81,7 +82,7 @@
         "evidence": "Calls run on Telleo's lines in India; no SIMs, dialers or carrier contracts"
       }
     },
-    "languages_claimed": "Hindi, English, Hinglish live; Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi, Odia on request",
+    "languages_claimed": "Hindi, English, Hinglish, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi, Odia",
     "india_compliance": "Registers DLT with the customer (₹5,900/yr at actuals); calling hours enforced (default 9 am-9 pm)",
     "ratings": {
       "g2": null,

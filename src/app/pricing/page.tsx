@@ -12,35 +12,36 @@ const EXAMPLES = [
     t: "A small team trying AI calling",
     s: "1,000 new leads a month · 55% answer · 2 minutes each = 1,100 minutes",
     rows: [
-      ["Starter", "1,100 × ₹3.99 = ₹4,389/month (above the ₹3,499 minimum)"],
-      ["Annual", "1,100 × ₹3.49 = ₹3,839 + ₹29,999/year (≈ ₹2,500/month) = ≈ ₹6,339/month"],
+      ["Monthly cost", "1,100 × ₹3.99 = ₹4,389/month"],
+      ["First year", "₹5,000 setup + 12 × ₹4,389 = ₹57,668"],
     ],
-    v: "Starter is cheaper here if you don't need the CRM. Pick Annual when you want the CRM and automations too.",
+    v: "About ₹4.39 per lead called, with no monthly minimum.",
   },
   {
     t: "A growing sales or admissions desk",
     s: "3,000 leads a month · 55% answer · 2 minutes each = 3,300 minutes",
     rows: [
-      ["Pro", "1,750 × ₹3.99 + 1,550 × ₹3.49 = ₹12,392/month"],
-      ["Pro + CRM, monthly", "₹12,392 + ₹2,000 CRM = ₹14,392/month"],
-      ["Annual (CRM included)", "3,300 × ₹3.49 = ₹11,517 + ≈ ₹2,500 = ≈ ₹14,017/month"],
+      ["Monthly cost", "3,300 × ₹3.99 = ₹13,167/month"],
+      ["First year", "₹5,000 setup + 12 × ₹13,167 = ₹1,63,004"],
     ],
-    v: "With the CRM, Annual saves about ₹375 a month over Pro + CRM, and has no monthly minimum.",
+    v: "Every lead called within a minute, for about ₹4.39 a lead. At Enterprise volumes the rate drops to ₹3.49.",
   },
   {
     t: "A seasonal business",
     s: "8,000 minutes a month for 4 peak months, almost nothing for the other 8",
     rows: [
-      ["Pro + CRM, all year", "4 × ₹30,795 + 8 × ₹8,999 minimum = ₹1,95,172/year"],
-      ["Annual", "32,000 × ₹3.49 = ₹1,11,680 + ₹29,999 = ₹1,41,679/year"],
+      ["Peak months", "8,000 × ₹3.99 = ₹31,920/month"],
+      ["Quiet months", "No calls, no charge"],
+      ["First year", "₹5,000 setup + 4 × ₹31,920 = ₹1,32,680"],
     ],
-    v: "Annual saves about ₹53,500 a year because quiet months cost nothing in minutes.",
+    v: "With no monthly minimum, quiet months cost nothing.",
   },
 ];
 
 const INCLUDED: [string, boolean, string][] = [
   ["Telephony (calls on Telleo's lines)", true, "Included in the per-minute rate"],
   ["AI agents: speech, language model, voices", true, "Included in the per-minute rate"],
+  ["API setup (API keys, webhooks, test mode)", false, "₹5,000 one-time"],
   ["Transcripts and end-of-call analysis on AI calls", true, "Included"],
   ["Call health verdict on every AI call", true, "Included"],
   ["Call recordings (when switched on)", true, "Included"],
@@ -51,14 +52,14 @@ const INCLUDED: [string, boolean, string][] = [
 ];
 
 const FAQS = [
-  { q: "Is there a free trial?", a: "Yes. Every sign-up starts with a 7-day free trial with 50 credits, about 10 minutes of AI calling, on the dashboard or the API. You don't pay to start. Choose \"Buy\" instead to go straight to a plan's checkout, without the trial." },
-  { q: "What is the difference between Dashboard and API plans?", a: "Dashboard plans include the Telleo dashboard: Telleo drafts your first agent from a few questions, and you upload leads, call them and see every call there. API plans are for calling from your own software with an API key, through a REST API and signed webhooks. The per-minute plans and worked examples on this page are the API plans." },
-  { q: "How are minutes counted?", a: "In 30-second pulses of connected conversation, at the per-minute rate: a 40-second call bills as one minute, a 20-second call as half a minute. Calls that aren't answered don't use minutes. Workflow calls are retried after your gap; re-run a campaign to call its unanswered leads again." },
-  { q: "What does the Starter minimum mean?", a: "Starter bills at least ₹3,499 a month, which covers about 875 minutes at ₹3.99. Use more and you pay for what you use; use less and the minimum applies. It's meant as an entry plan for up to three months." },
-  { q: "When does ₹3.49 a minute apply?", a: "On the Annual plan, from the first minute. On monthly plans, for every minute beyond 1,750 in a month." },
+  { q: "Is there a free trial?", a: "Yes. Every sign-up starts with a 7-day free trial with 50 credits, about 10 minutes of AI calling, on the dashboard or the API. You don't pay to start." },
+  { q: "What is the difference between Dashboard and API pricing?", a: "Dashboard plans include the Telleo dashboard: Telleo drafts your first agent from a few questions, and you upload leads, call them and see every call there. Each plan comes with a set number of credits and users for a year. The API is for calling from your own software with an API key, through a REST API and signed webhooks: a one-time ₹5,000 setup fee, then ₹3.99 a minute, pay as you go." },
+  { q: "What does API calling cost per minute?", a: "₹3.99 a minute of connected conversation, pay as you go, with no monthly minimum. Enterprise volumes get ₹3.49 a minute; talk to us." },
+  { q: "How are minutes counted?", a: "In 30-second pulses of connected conversation: a 40-second call bills as one minute, a 20-second call as half a minute. Calls that aren't answered cost nothing. Workflow calls are retried after your gap; re-run a campaign to call its unanswered leads again." },
+  { q: "What does the ₹5,000 API setup cover?", a: "Getting your account on the API: API keys, signed webhooks and the free test mode, so you can try calls before going live. You pay it once." },
   { q: "What else might we pay for?", a: "DLT registration, which Indian regulation requires for commercial calling (₹5,900 a year, at actuals); WhatsApp template messages, charged by Meta through your WhatsApp provider; analysis of your team's human calls, per minute of recording; and 18% GST." },
   { q: "Are prices inclusive of GST?", a: "No. All prices exclude 18% GST." },
-  { q: "Do you offer volume pricing?", a: "Yes. For high volumes, multiple teams or a dedicated calling line, talk to us about Enterprise pricing." },
+  { q: "Do you offer volume pricing?", a: "Yes. Enterprise calling is ₹3.49 a minute, for high volumes, multiple teams or a dedicated calling line. Talk to us." },
   { q: "How do we pay for calls?", a: "Calls draw on your account balance, and dialling stops if the balance runs out, so a bill can never run away. Top up to resume." },
 ];
 
@@ -67,8 +68,8 @@ export default function Page() {
     <PageShell
       path="/pricing/"
       eyebrow="Pricing"
-      h1="Pay for the minutes your agents talk. The few extras are listed below."
-      lede="Telephony, speech, voices, transcripts and analysis of AI calls are all in the per-minute rate. From ₹3.99 a minute on monthly plans, or ₹3.49 a minute with no minimum on the annual plan. Use Telleo through the dashboard or only through the API, and start with a 7-day free trial either way."
+      h1="Pay for the minutes your agents talk. Nothing for the ones they don't."
+      lede="Telephony, speech, voices, transcripts and analysis of AI calls are all included. Pick a yearly Dashboard plan, or use the API: a one-time ₹5,000 setup, then ₹3.99 a minute, pay as you go (₹3.49 for Enterprise). Start with a 7-day free trial either way."
       faqs={FAQS}
       faqTitle="Pricing questions"
     >
@@ -78,7 +79,7 @@ export default function Page() {
           "@type": "Service",
           name: "Telleo AI voice agents",
           serviceType: "AI voice calling agents",
-          description: "AI voice agents for outbound and inbound business calls in Hindi, English and Hinglish, billed per minute.",
+          description: "AI voice agents for outbound and inbound business calls in Hindi, English, Hinglish and 9 regional Indian languages, billed per minute.",
           url: `${SITE}/pricing/`,
           provider: { "@id": `${SITE}/#org` },
           areaServed: { "@type": "Country", name: "India" },
@@ -86,9 +87,10 @@ export default function Page() {
             "@type": "OfferCatalog",
             name: "Telleo plans",
             itemListElement: [
-              { "@type": "Offer", name: "Starter", price: "3499", priceCurrency: "INR", description: "Monthly minimum billing; ₹3.99 per minute; excludes GST" },
-              { "@type": "Offer", name: "Pro", price: "6999", priceCurrency: "INR", description: "Monthly minimum billing; ₹3.99 per minute, ₹3.49 beyond 1,750 minutes; excludes GST" },
-              { "@type": "Offer", name: "Annual", price: "29999", priceCurrency: "INR", description: "Per year; ₹3.49 per minute, no minimum; CRM included; excludes GST" },
+              { "@type": "Offer", name: "Dashboard Starter", price: "5000", priceCurrency: "INR", description: "Per year; 100 credits, 1 user; excludes GST" },
+              { "@type": "Offer", name: "Dashboard Team", price: "20000", priceCurrency: "INR", description: "Per year; 2,000 credits, up to 15 users; excludes GST" },
+              { "@type": "Offer", name: "API setup", price: "5000", priceCurrency: "INR", description: "One-time API setup; then ₹3.99 per minute; excludes GST" },
+              { "@type": "Offer", name: "Enterprise", price: "3.49", priceCurrency: "INR", description: "Per minute, volume rate; excludes GST" },
             ],
           },
         }}
@@ -101,7 +103,7 @@ export default function Page() {
         <div className="wrap py-20 md:py-24">
           <p className="eyebrow">Worked examples</p>
           <h2 className="h-section mt-3 max-w-3xl text-ink">What real volumes cost, with the arithmetic.</h2>
-          <p className="lede mt-4 max-w-2xl">All figures exclude GST and DLT. The annual fee is spread over 12 months to compare with monthly plans.</p>
+          <p className="lede mt-4 max-w-2xl">On the API, at ₹3.99 a minute. All figures exclude GST and DLT.</p>
           <div className="mt-10 grid gap-5 lg:grid-cols-3">
             {EXAMPLES.map((e) => (
               <div key={e.t} className="card flex flex-col p-6">
@@ -146,7 +148,7 @@ export default function Page() {
       <section className="bg-ink">
         <div className="wrap py-20 md:py-24">
           <h2 className="h-section text-white">Estimate your own month.</h2>
-          <p className="mt-3 max-w-2xl text-lg text-slate-300">Your numbers, the annual rate, and how many telecallers the same coverage would take.</p>
+          <p className="mt-3 max-w-2xl text-lg text-slate-300">Your numbers at ₹3.99 a minute, and how many telecallers the same coverage would take.</p>
           <div className="mt-10"><RoiCalculator /></div>
         </div>
       </section>

@@ -55,9 +55,9 @@ out) · **dispositions** (your own outcome list) · handoff numbers · max call 
 - **Voice library: 80+ voices across 7 speech engines** — Google Chirp3-HD, Sarvam Bulbul, Smallest
   Lightning (standard and Pro), Rumik, Microsoft Edge, Deepgram Aura-2 (English). Male and female.
 - **Voice modulation:** Off / Subtle / Conversational / Lively.
-- **Languages:** Hindi, English and Hinglish are in production. Tamil, Telugu, Marathi, Bengali, Gujarati,
-  Kannada, Malayalam, Punjabi and Odia are supported by the voice engines and are **set up with the customer
-  on request** — never claim they are proven in production.
+- **Languages (owner, 2026-11-30): 12 supported, say so without caveat:** Hindi, English, Hinglish, Tamil,
+  Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. Do not say "on request" or
+  "set up with you". (Before 2026-11-30 only Hindi/English/Hinglish were claimed as in production.)
 
 ## 3. Conversation quality (built into every agent)
 
@@ -145,21 +145,20 @@ CSV/Excel import, manual entry. Round-robin assignment to reps; de-duplication b
   call-intelligence transcript endpoint has no per-call access check; flagged to the owner as a security issue).
   Never claim transcripts are restricted by role.
 
-## 7. Pricing (public, mirrors vacademy.io/voice, Sept 2026)
+## 7. Pricing (owner, 2026-11-30; replaces the Sept 2026 per-minute price list)
 
 All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) ₹5,900/year at actuals.
 
-| Plan | Price | Rate |
-|---|---|---|
-| Starter | ₹3,499 / month minimum billing | ₹3.99/min (~875 min) · trial plan, up to 3 months · AI calling, lead import/export, recordings & history |
-| Pro | ₹6,999 / month minimum billing | ₹3.99/min (~1,750 min) · + direct human calling, full voice dashboard, advanced call controls |
-| Pro + CRM (monthly) | ₹8,999 / month | ₹6,999 voice minimum + ₹2,000 CRM · no annual lock-in |
-| Annual (recommended) | ₹29,999 / year upfront | **₹3.49/min flat from minute one, no minimum** — pay nothing for minutes in quiet months · **includes the full CRM** (vacademy.io/voice: "CRM + Voice Annual") |
-| Enterprise | Custom | volume rates, dedicated line — talk to us |
-
-Volume rate ₹3.49/min applies to usage beyond 1,750 minutes in a month. The platform adds a per-engine surcharge
-by default (Sarvam voices cost more, Edge less); say "rates are for our standard voices". Billing is in **30-second pulses** at the per-minute rate
-(platform default since 30 Sept 2026; a per-institute override can set 60). Call intelligence on AI calls is free.
+- **Dashboard plans** (Evalezy's plans, read live from `product.telleo`; never hard-code beyond brochures):
+  as of 2026-11-30 Starter ₹5,000/year (100 credits, 1 user) and Team ₹20,000/year (2,000 credits, 15 users);
+  extra credits ₹1 each.
+- **API:** one-time setup fee **₹5,000**, then **₹3.99 a minute**, pay as you go, no monthly minimum. Billed in
+  30-second pulses. Setup covers API keys, signed webhooks and the free test mode.
+- **Enterprise:** **₹3.49 a minute** volume rate, dedicated line; talk to us.
+- **Retired, never quote again:** Starter ₹3,499/mo, Pro ₹6,999/mo, Pro + CRM ₹8,999/mo, Annual ₹29,999/yr,
+  monthly minimums, "CRM included on Annual". (₹3.99 and ₹3.49 a minute stay, as the API and Enterprise rates.)
+- The platform adds a per-engine surcharge by default (Sarvam voices cost more, Edge less); say "rates are for our
+  standard voices". Call intelligence on AI calls is free.
 
 ## 8. Never claim
 
@@ -246,7 +245,7 @@ by default (Sarvam voices cost more, Edge less); say "rates are for our standard
   - **Dashboard:** answer a few questions and Telleo drafts the first agent, then upload leads, call them and
     see every call in the dashboard. **Plans are Evalezy's** (owner, 2026-11-20), kept in the platform
     database (`product.telleo`) and shown live on the pricing page; never hard-code their prices.
-  - **API:** calls from the customer's own software with an API key (section 10). **The API plans are the
-    section 7 price list** (Starter, Pro, Annual, Enterprise), app plan ids `api-starter`, `api-pro`,
-    `api-annual`.
+  - **API:** calls from the customer's own software with an API key (section 10). **API pricing is section 7:**
+    ₹5,000 one-time setup, then ₹3.99 a minute (Enterprise ₹3.49). There is no self-serve "Buy" for the API;
+    the site offers the free trial and "talk to sales about setup".
 - "Buy" on the site signs the visitor up and opens that plan's checkout; such an account gets no free trial.

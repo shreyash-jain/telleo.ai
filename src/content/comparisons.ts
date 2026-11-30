@@ -28,7 +28,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Cost basis",
         telleo:
-          "Per minute of call. ₹3.49/min on the annual plan (₹29,999/year upfront, no monthly minimum) or ₹3.99/min on monthly plans. Prices exclude 18% GST.",
+          "Per minute of call: ₹3.99/min (₹3.49 on Enterprise), pay as you go, after a one-time ₹5,000 setup fee. No monthly minimum, and unanswered calls cost nothing. Prices exclude 18% GST.",
         other:
           "Monthly salary plus incentives, hiring, training and supervision. Salary sites list average telecaller pay at about ₹16,000 to ₹17,500 a month (Indeed India, AmbitionBox).",
       },
@@ -90,7 +90,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Languages",
         telleo:
-          "Hindi, English and Hinglish in production. Nine more Indian languages set up with you on request.",
+          "Hindi, English, Hinglish and 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
         other: "Whatever languages your team speaks.",
       },
       {
@@ -104,13 +104,13 @@ export const COMPARISONS: Comparison[] = [
       "A big part of your team's day goes on unanswered calls, retries and reminders.",
       "You want every call transcribed, summarised and logged without relying on manual notes.",
       "Your lead volume rises and falls, and you don't want to hire for the peak.",
-      "The people you call speak Hindi, English or Hinglish.",
+      "The people you call speak Hindi, English, Hinglish or one of 9 regional Indian languages.",
     ],
     chooseOtherIf: [
       "Your sale needs negotiation, custom pricing or long consultative conversations.",
       "Customers expect a named relationship manager who knows their history.",
       "Calls involve sensitive or emotional situations that need human judgement.",
-      "The people you call mainly speak a language Telleo does not yet run in production.",
+      "The people you call mainly speak a language outside the 12 Telleo supports.",
       "Your call volume is small enough for one person to handle comfortably.",
     ],
     sections: [
@@ -132,7 +132,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "What each costs",
         body: [
           "Salary sites give a rough guide. Indeed India lists an average of ₹16,310 a month for a caller, based on 1.9k salaries from job postings (updated 3 July 2026). AmbitionBox lists ₹2.1 lakh a year, about ₹17.5k a month, for a telecaller, based on 23.8k salaries. Pay varies by city, experience and company, and the full cost of a seat also includes incentives, hiring, training and supervision.",
-          "Telleo is priced per minute of call. On the annual plan you pay ₹29,999 a year upfront and ₹3.49 a minute from the first minute, with no monthly minimum. Prices exclude 18% GST, and DLT/PE registration is ₹5,900 a year at actuals. It is not a like-for-like swap: an AI agent does not replace a good telecaller's judgement, but it can take the calls that do not need it.",
+          "Telleo is priced per minute of call. You pay a one-time ₹5,000 setup fee, then ₹3.99 a minute as you go, with no monthly minimum. For comparison, ₹16,000 a month, about one telecaller's average salary, pays for about 4,000 minutes of AI calling. Prices exclude 18% GST, and DLT/PE registration is ₹5,900 a year at actuals. It is not a like-for-like swap: an AI agent does not replace a good telecaller's judgement, but it can take the calls that do not need it.",
         ],
       },
       {
@@ -183,7 +183,7 @@ export const COMPARISONS: Comparison[] = [
       },
       {
         q: "Which languages can the AI agent speak?",
-        a: "Hindi, English and Hinglish are in production. Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia are supported by the voice engines and set up with you on request.",
+        a: "Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
       },
     ],
   },
@@ -207,7 +207,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "How the caller responds",
         telleo:
-          "Speaks normally in Hindi, English or Hinglish. Can interrupt, and a short \"haan\" or \"okay\" while the agent talks does not derail it.",
+          "Speaks normally in Hindi, English, Hinglish or a regional Indian language. Can interrupt, and a short \"haan\" or \"okay\" while the agent talks does not derail it.",
         other:
           "Presses keys on a fixed menu. A broadcast plays a recording and usually expects no reply.",
       },
@@ -237,7 +237,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Call length and cost",
         telleo:
-          "Billed per minute of call, from ₹3.49/min on the annual plan (excluding GST). A conversation lasts longer than a recording.",
+          "Billed per minute of call, ₹3.99/min (excluding GST). A conversation lasts longer than a recording.",
         other: "Calls are short because the message is fixed. Pricing varies by provider.",
       },
       {
@@ -345,19 +345,19 @@ export const COMPARISONS: Comparison[] = [
     lede:
       "Ringg AI and Telleo both build AI voice agents for Indian businesses. Ringg is a broad platform covering voice, chat, WhatsApp and web agents, with developer tools around them. Telleo is a voice agent built into a CRM that acts on every call outcome. We checked the Ringg facts below on its public website and docs on 25 September 2026. They may have changed since.",
     verdict:
-      "Choose Ringg AI if you need many languages, channels beyond voice, developer APIs, published security certifications or on-prem deployment. Choose Telleo if you are a sales, admissions or service team calling in Hindi, English or Hinglish and want the CRM, follow-ups, human-call analysis and simple rupee per-minute pricing in one place, with an annual plan that has no monthly minimum.",
+      "Choose Ringg AI if you need many languages, channels beyond voice, developer APIs, published security certifications or on-prem deployment. Choose Telleo if you are a sales, admissions or service team calling in Hindi, English, Hinglish or a regional Indian language and want the CRM, follow-ups, human-call analysis and simple rupee per-minute pricing in one place, with no monthly minimum.",
     rows: [
       {
         dimension: "Pricing model",
         telleo:
-          "Per-minute rate, billed in 30-second pulses. Monthly plans with a minimum, or an annual plan with no minimum. Telephony and analysis of AI calls included.",
+          "Per-minute rate, ₹3.99/min (₹3.49 on Enterprise), billed in 30-second pulses, after a one-time ₹5,000 setup fee. Pay as you go with no monthly minimum. Telephony and analysis of AI calls included.",
         other:
           "Published: usage-based, ₹6 per connected minute for voice agents, prorated by the second. Bundles STT, TTS, LLM, telephony and basic analytics. Pricing also involves a monthly minimum commitment; the amount is not published.",
       },
       {
         dimension: "Entry price",
         telleo:
-          "Starter (trial plan, up to 3 months): ₹3,499/month minimum billing at ₹3.99/min. Annual: ₹29,999/year upfront, then ₹3.49/min from minute one, with the full CRM included. Starter and Pro do not include the CRM; Pro + CRM is ₹8,999/month. Prices exclude 18% GST.",
+          "API: a one-time ₹5,000 setup fee, then ₹3.99/min, pay as you go with no monthly minimum; Enterprise ₹3.49/min. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
         other:
           "Free credits on sign-up. Phone number ₹499 per month. Advanced analytics ₹2 per call. Their page notes final amounts may vary with exchange rates and taxes.",
       },
@@ -371,7 +371,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Languages",
         telleo:
-          "Hindi, English and Hinglish in production. Nine more Indian languages set up with you on request.",
+          "Hindi, English, Hinglish and 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
         other:
           "Per their site, 20+ languages, including Hindi, English, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali and Gujarati, plus French, Spanish, Russian and Mandarin.",
       },
@@ -436,11 +436,11 @@ export const COMPARISONS: Comparison[] = [
       "Your calls are in Hindi, English or Hinglish, and you want everyday phone Hindi with correct gendered grammar and barge-in that a quick \"haan\" does not break.",
       "You want lead capture, assignment, retries, bookings and WhatsApp or email follow-up in the same tool as the calls.",
       "You want your human team's calls transcribed and scored, not only AI calls.",
-      "You prefer simple rupee pricing, with an annual plan that has no monthly minimum.",
+      "You prefer simple rupee pricing with no monthly minimum.",
       "You want a plain health verdict on every AI call that tells you what went wrong.",
     ],
     chooseOtherIf: [
-      "You need languages beyond the three Telleo runs in production, or international ones like French or Spanish.",
+      "You need languages beyond the 12 Indian languages Telleo supports, or international ones like French or Spanish.",
       "You want chat, WhatsApp or website agents as well as voice.",
       "Your team wants an MCP server, SDKs or mobile widgets.",
       "Your procurement needs published certifications such as SOC 2 Type II or ISO 27001, or on-prem deployment.",
@@ -459,7 +459,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "Pricing compared",
         body: [
           "Ringg publishes ₹6 per connected minute for voice agents, prorated by the second, with STT, TTS, LLM, telephony and basic analytics bundled. A phone number is ₹499 a month, advanced analytics is ₹2 per call, and five concurrent calls are included. Their FAQ says pricing is based on usage and a monthly minimum commitment; the minimum is not stated.",
-          "Telleo's annual plan is ₹29,999 a year upfront, then ₹3.49 a minute from the first minute, with no monthly minimum. Monthly plans bill at ₹3.99 a minute, with a minimum of ₹3,499 (Starter, a trial plan for up to 3 months) or ₹6,999 (Pro). Telleo bills in 30-second pulses at the per-minute rate, and prices exclude 18% GST. Which works out cheaper depends on your call lengths and volume, so compare on your own pattern.",
+          "Telleo charges a one-time ₹5,000 setup fee, then ₹3.99 a minute, pay as you go, with no monthly minimum and nothing for unanswered calls. Telleo bills in 30-second pulses, and prices exclude 18% GST. Which works out cheaper depends on your call lengths and volume, so compare on your own pattern.",
         ],
       },
       {
@@ -513,11 +513,11 @@ export const COMPARISONS: Comparison[] = [
     faqs: [
       {
         q: "Is Telleo cheaper than Ringg AI?",
-        a: "On published per-minute rates, Telleo's ₹3.49 to ₹3.99 a minute (excluding GST) is lower than Ringg's ₹6 per connected minute. But Ringg prorates by the second while Telleo bills in 30-second pulses, Ringg has a monthly minimum whose amount is not published, Telleo's monthly plans have a ₹3,499 or ₹6,999 minimum, and Telleo's annual plan has a ₹29,999 upfront fee. Compare on your own call volume and call lengths.",
+        a: "On published per-minute rates, Telleo's ₹3.99 a minute (excluding GST) is lower than Ringg's ₹6 per connected minute. But Ringg prorates by the second while Telleo bills in 30-second pulses, Ringg has a monthly minimum whose amount is not published, and Telleo charges a one-time ₹5,000 setup fee. Compare on your own call volume and call lengths.",
       },
       {
         q: "Does Ringg AI support Hindi?",
-        a: "Yes. Ringg's site lists Hindi among its 20+ languages. Telleo runs Hindi, English and Hinglish in production.",
+        a: "Yes. Ringg's site lists Hindi among its 20+ languages. Telleo speaks Hindi, English, Hinglish and 9 regional Indian languages.",
       },
       {
         q: "Can I use my own telephony provider?",
@@ -557,14 +557,14 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Pricing model",
         telleo:
-          "Metered: per-minute rate, billed in 30-second pulses. Monthly plans with a minimum, or an annual plan with no minimum.",
+          "Metered: ₹3.99/min (₹3.49 on Enterprise), billed in 30-second pulses, after a one-time ₹5,000 setup fee. No monthly minimum.",
         other:
           "Published: a trial, a metered Developer plan, and Unlimited plans with no per-minute charge. Unlimited covers Indian-number calls within TRAI-permitted hours, under a fair-use policy with an eight-hour daily window. Per-second billing on every plan. Prices shown are on an annual plan.",
       },
       {
         dimension: "Entry price",
         telleo:
-          "Starter (trial plan, up to 3 months): ₹3,499/month minimum billing at ₹3.99/min. Annual: ₹29,999/year upfront, then ₹3.49/min, with the full CRM included. Starter and Pro do not include the CRM; Pro + CRM is ₹8,999/month. Prices exclude 18% GST.",
+          "API: a one-time ₹5,000 setup fee, then ₹3.99/min, pay as you go with no monthly minimum; Enterprise ₹3.49/min. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
         other:
           "₹599 for a 7-day trial with 500 credits. Developer ₹15,000/month with 2,500 minutes. Unlimited Solo ₹19,999/month, Team ₹39,999/month, Business ₹79,999/month. Concurrency 2, 2, 6 and 15 calls respectively.",
       },
@@ -578,7 +578,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Languages",
         telleo:
-          "Hindi, English and Hinglish in production. Nine more Indian languages set up with you on request.",
+          "Hindi, English, Hinglish and 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
         other:
           "Per their site, 70+ languages. Their docs name Hindi, Tamil, Telugu, Kannada, Bengali, Marathi, Gujarati and Indian English, with Hinglish code-switching.",
       },
@@ -648,7 +648,7 @@ export const COMPARISONS: Comparison[] = [
     chooseOtherIf: [
       "You make enough calls to Indian numbers that a flat unlimited plan beats per-minute pricing.",
       "You want mobile-series (98/94) caller IDs, voice cloning or a choice of frontier speech models.",
-      "You need more languages than Telleo runs in production.",
+      "You need more languages than the 12 Indian languages Telleo supports.",
       "You want to resell voice agents under your own brand. Vomyra includes white-label access on its Business plan.",
       "You need an MCP server or ready integrations with Zoho CRM, HubSpot or Salesforce.",
       "You want per-second billing.",
@@ -658,7 +658,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "Two different pricing bets",
         body: [
           "Vomyra's headline offer is unlimited calling: Unlimited Solo is ₹19,999 a month for one agent and two concurrent calls, covering Indian numbers within TRAI-permitted hours under a fair-use policy with an eight-hour daily window. Its pricing page says prices shown are on an annual plan.",
-          "Telleo charges per minute. The annual plan is ₹29,999 a year upfront, then ₹3.49 a minute with no monthly minimum, so a quiet month costs nothing in usage. Comparing list prices as published, Telleo's annual plan costs less than Unlimited Solo until you use about 5,000 minutes a month. Above that, a flat plan starts to win. Telleo's prices exclude 18% GST; Vomyra's pricing page does not say either way.",
+          "Telleo charges per minute: ₹3.99 a minute after a one-time ₹5,000 setup fee, with no monthly minimum, so a quiet month costs only the minutes used. Comparing list prices as published, Telleo costs less than Unlimited Solo until you use about 5,000 minutes a month. Above that, a flat plan starts to win. Telleo's prices exclude 18% GST; Vomyra's pricing page does not say either way.",
         ],
       },
       {
@@ -705,7 +705,7 @@ export const COMPARISONS: Comparison[] = [
     faqs: [
       {
         q: "Is Vomyra's unlimited plan cheaper than Telleo?",
-        a: "It depends on volume. Comparing list prices as published, Telleo's annual plan (₹29,999 a year plus ₹3.49 a minute) costs less than Vomyra's Unlimited Solo (₹19,999 a month, shown on an annual plan) until you use about 5,000 minutes a month. Above that, the unlimited plan works out cheaper, within its fair-use terms and two-call concurrency.",
+        a: "It depends on volume. Comparing list prices as published, Telleo (₹3.99 a minute after a one-time ₹5,000 setup fee) costs less than Vomyra's Unlimited Solo (₹19,999 a month, shown on an annual plan) until you use about 5,000 minutes a month. Above that, the unlimited plan works out cheaper, within its fair-use terms and two-call concurrency.",
       },
       {
         q: "What does \"unlimited\" cover on Vomyra?",
@@ -756,14 +756,14 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Pricing model",
         telleo:
-          "A per-minute rate in rupees that includes telephony: ₹3.49/min on the annual plan, ₹3.99/min on monthly plans. Excludes 18% GST.",
+          "A per-minute rate in rupees that includes telephony: ₹3.99/min, pay as you go, or ₹3.49/min on Enterprise. Excludes 18% GST.",
         other:
           "In US dollars and in parts. Vapi: $0.05/min hosting, with models passed through at cost, plus telephony. Retell: $0.07 to $0.31/min for voice agents, depending on the LLM and voice chosen.",
       },
       {
         dimension: "Entry cost",
         telleo:
-          "Starter ₹3,499/month minimum billing (a trial plan, up to 3 months), Pro ₹6,999/month, or ₹29,999/year on the annual plan. The full CRM and workflow automations come with the annual plan, or with Pro + CRM at ₹8,999/month.",
+          "A one-time ₹5,000 setup fee for the API, then pay-as-you-go credits with no monthly minimum. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits.",
         other:
           "Vapi: $0 to start with $5 free credits; support packages from $29/month. Retell: $10 free credits and 20 free concurrent calls. Pipecat and LiveKit Agents: free and open source.",
       },
@@ -840,7 +840,7 @@ export const COMPARISONS: Comparison[] = [
       "You need custom tools during the call, or the voice pipeline wired deep into your own systems.",
       "You want to choose specific models, voices or carriers, or host everything yourself.",
       "You need compliance options such as HIPAA agreements that a platform publishes.",
-      "You need languages Telleo does not yet run in production.",
+      "You need languages beyond the 12 Indian languages Telleo supports.",
     ],
     sections: [
       {
@@ -854,7 +854,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "What it costs",
         body: [
           "Vapi charges $0.05 a minute for hosting, with speech and model costs passed through at cost and telephony on top. Its pricing calculator's default example puts 1,000 minutes at $82 to $129 a month. Retell publishes $0.07 to $0.31 a minute for voice agents, $10 in free credits, $2 a month per phone number, and 20 free concurrent calls, then $8 per extra concurrent call per month.",
-          "Pipecat and LiveKit Agents are free to use, but you pay for the AI services, telephony and servers, plus the engineering time to run them. Telleo's rate of ₹3.49 a minute on the annual plan includes telephony and analysis of AI calls, and excludes GST.",
+          "Pipecat and LiveKit Agents are free to use, but you pay for the AI services, telephony and servers, plus the engineering time to run them. Telleo's rate of ₹3.99 a minute (₹3.49 on Enterprise) includes telephony and analysis of AI calls, and excludes GST.",
         ],
       },
       {

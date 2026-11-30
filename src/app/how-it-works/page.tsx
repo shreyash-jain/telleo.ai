@@ -32,7 +32,7 @@ const STAGES = [
   {
     I: Speaker, t: "6. Speak",
     d: "The reply is spoken in the voice you chose, shaped for a phone line. The live voice pipeline runs on servers in Mumbai, next to the Indian phone network.",
-    x: ["80+ voices, 7 speech engines", "Hindi, English, Hinglish"],
+    x: ["80+ voices, 7 speech engines", "Hindi, English, Hinglish + 9 regional"],
   },
   {
     I: Gavel, t: "7. Decide and hand over",

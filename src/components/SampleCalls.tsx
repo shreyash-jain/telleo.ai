@@ -102,7 +102,7 @@ export function SampleCalls() {
         </div>
         {lang === "bn" && (
           <p className="mt-3 max-w-sm text-sm text-slate-500">
-            Bengali and other regional languages are set up with you and tested on your calls before you go live.
+            Bengali is one of 9 regional languages Telleo speaks, alongside Hindi, English and Hinglish.
           </p>
         )}
       </div>

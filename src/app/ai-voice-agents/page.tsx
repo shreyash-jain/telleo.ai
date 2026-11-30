@@ -26,7 +26,7 @@ const FAQS = [
   { q: "How does live transfer work?", a: "Each agent has handoff numbers. When the caller asks for a person or your script says a lead is hot, the agent says a short bridge line and the call is connected to your team, while the caller is still on the line." },
   { q: "What caller ID do leads see?", a: "Calls go out on Telleo's lines. If you want your own dedicated caller ID for AI calls, we can set up a separate AI line for your account." },
   { q: "How long can a call be?", a: "You set a maximum per agent. The default is 6 minutes, which is plenty for qualification and booking; longer consultative calls should go to your team." },
-  { q: "Can we run AI calls and human calls side by side?", a: "Yes. Your team can keep calling on Exotel or Airtel IQ, or use Telleo's click-to-call on the Pro plan. The AI and your people share the same leads, outcomes and history." },
+  { q: "Can we run AI calls and human calls side by side?", a: "Yes. Your team can keep calling on Exotel or Airtel IQ, or use Telleo's own click-to-call. The AI and your people share the same leads, outcomes and history." },
 ];
 
 export default function Page() {
@@ -36,7 +36,7 @@ export default function Page() {
       dark
       eyebrow="AI voice agents"
       h1="AI voice agents that make the calls your team can't get to."
-      lede="Telleo agents call new leads in about a minute, work through lists, answer inbound calls and remind customers, in Hindi, English and Hinglish. When a lead is ready, they hand over to your people, live or with everything written down."
+      lede="Telleo agents call new leads in about a minute, work through lists, answer inbound calls and remind customers, in Hindi, English, Hinglish and 9 regional Indian languages. When a lead is ready, they hand over to your people, live or with everything written down."
       visual={<HeroCallDemo />}
       faqs={FAQS}
     >
@@ -136,7 +136,7 @@ export default function Page() {
       <section className="wrap py-20 md:py-24">
         <div className="grid gap-10 lg:grid-cols-3">
           {[
-            { href: "/voices-and-languages/", t: "How it sounds", d: "Everyday phone Hindi, Indian English and Hinglish. 80+ voices, correct grammar and honorifics." },
+            { href: "/voices-and-languages/", t: "How it sounds", d: "Everyday phone Hindi, Indian English, Hinglish and regional languages. 80+ voices, correct grammar and honorifics." },
             { href: "/agent-builder/", t: "How you build it", d: "Opening line, questions, outcomes and handover rules. Drafted from a short brief." },
             { href: "/call-quality-monitoring/", t: "How you check it", d: "Every call gets a green, amber or red health verdict with the reason." },
           ].map((x) => (

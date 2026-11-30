@@ -16,9 +16,9 @@ export const INDUSTRIES: Industry[] = [
     label: "Education",
     title: "AI Calling Agent for Education and Admissions",
     description:
-      "Call new admission enquiries within about a minute, book demo classes and remind parents about fees in Hindi, English or Hinglish. Built first for education.",
+      "Call new admission enquiries within about a minute, book demo classes and remind parents about fees in Hindi, English, Hinglish or a regional language. Built first for education.",
     icon: "GraduationCap",
-    summary: "Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish.",
+    summary: "Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language.",
     h1: "AI calling for coaching institutes, schools and colleges",
     lede:
       "Telleo started in admissions calling for education institutes. It calls every enquiry while the family is still interested, books the demo class or counselling session, and hands warm families to your counsellors with a summary of the call.",
@@ -163,7 +163,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "Can the agent speak Hindi and English on the same call?",
-        a: "Yes. Hindi, English and Hinglish are all in production. Tamil, Telugu, Marathi, Bengali and other regional languages are supported by the voice engines and are set up with you on request.",
+        a: "Yes. A Hinglish agent handles callers who mix the two. Telleo also speaks 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
       },
       {
         q: "Will it replace my counsellors?",
@@ -376,7 +376,7 @@ export const INDUSTRIES: Industry[] = [
     summary: "Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff.",
     h1: "AI calling for clinics, hospitals and diagnostic labs",
     lede:
-      "Front desks spend hours on calls that follow a script: booking, reminding, telling patients a report is ready. Telleo makes those calls in Hindi, English or Hinglish, and you script it to pass anything clinical to your staff.",
+      "Front desks spend hours on calls that follow a script: booking, reminding, telling patients a report is ready. Telleo makes those calls in Hindi, English, Hinglish or a regional language, and you script it to pass anything clinical to your staff.",
     challenges: [
       {
         title: "The front desk is also the phone line",
@@ -523,7 +523,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Which languages can patients use?",
-        a: "Hindi, English and Hinglish are in production. Tamil, Telugu, Marathi, Bengali and other Indian languages are supported by the voice engines and set up with you on request.",
+        a: "Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
       },
       {
         q: "Who can see what patients said?",
@@ -543,7 +543,7 @@ export const INDUSTRIES: Industry[] = [
     summary: "Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders.",
     h1: "AI calling for NBFCs, digital lenders and loan DSAs",
     lede:
-      "Lending runs on follow-up calls: to new leads, to applicants who stopped halfway, to borrowers before an EMI is due. Telleo makes these calls in Hindi, English or Hinglish, politely and inside your calling hours, and passes anything that needs judgement to your team.",
+      "Lending runs on follow-up calls: to new leads, to applicants who stopped halfway, to borrowers before an EMI is due. Telleo makes these calls in Hindi, English, Hinglish or a regional language, politely and inside your calling hours, and passes anything that needs judgement to your team.",
     challenges: [
       {
         title: "Borrowers enquire with several lenders",
@@ -1015,7 +1015,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Which languages can it use?",
-        a: "Hindi, English and Hinglish are in production. Tamil, Telugu, Bengali and other regional languages are supported by the voice engines and set up with you on request.",
+        a: "Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
       },
     ],
   },
@@ -1189,7 +1189,7 @@ export const INDUSTRIES: Industry[] = [
     label: "Travel & hospitality",
     title: "AI Calling Agent for Travel Agencies and Hotels",
     description:
-      "Qualify holiday enquiries, confirm bookings and collect guest feedback by phone in English, Hindi or Hinglish. Your travel desk talks to serious travellers.",
+      "Qualify holiday enquiries, confirm bookings and collect guest feedback by phone in English, Hindi, Hinglish or a regional language. Your travel desk talks to serious travellers.",
     icon: "Plane",
     summary: "Qualify holiday enquiries, confirm bookings and collect guest feedback.",
     h1: "AI calling for travel agencies, tour operators and hotels",
@@ -1329,7 +1329,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Which languages can it speak?",
-        a: "English, Hindi and Hinglish are in production. Tamil, Telugu, Malayalam, Bengali and other Indian languages are supported by the voice engines and set up with you on request.",
+        a: "English, Hindi and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.",
       },
     ],
   },
@@ -1340,7 +1340,7 @@ export const INDUSTRIES: Industry[] = [
     label: "Recruitment",
     title: "AI Calling Agent for Recruitment and Staffing",
     description:
-      "Screen candidates by phone, schedule interviews and confirm joining in Hindi, English or Hinglish. Recruiters spend their time on candidates who fit the role.",
+      "Screen candidates by phone, schedule interviews and confirm joining in Hindi, English, Hinglish or a regional language. Recruiters spend their time on candidates who fit the role.",
     icon: "Briefcase",
     summary: "Candidate screening calls, interview scheduling and joining confirmations.",
     h1: "AI calling for staffing firms and volume hiring",

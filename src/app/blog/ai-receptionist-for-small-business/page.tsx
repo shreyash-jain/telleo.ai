@@ -77,7 +77,7 @@ export default function Page() {
       </ul>
       <p>Review misunderstood requests and failed transfers after launch. A connected inbound call is not necessarily a resolved enquiry. Use the <Link href="/blog/measure-ai-call-quality/">call-quality guide</Link> to combine technical checks with a review of whether the caller got help.</p>
       <WhereTelleoFits>
-        <p>Telleo supports inbound AI on its calling numbers, configured human handoffs and Hindi, English and Hinglish conversations. Explore the <Link href="/use-cases/ai-receptionist/">AI receptionist workflow</Link> and <Link href="/agent-builder/">agent builder</Link> to scope your first call flow.</p>
+        <p>Telleo supports inbound AI on its calling numbers, configured human handoffs and conversations in Hindi, English, Hinglish and 9 regional Indian languages. Explore the <Link href="/use-cases/ai-receptionist/">AI receptionist workflow</Link> and <Link href="/agent-builder/">agent builder</Link> to scope your first call flow.</p>
       </WhereTelleoFits>
     </BlogShell>
   );

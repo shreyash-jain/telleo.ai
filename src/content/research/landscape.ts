@@ -95,7 +95,7 @@ export function formatEntryPrice(v: Vendor) {
   const e = p.entry_price;
   if (!e || e.amount == null) return p.public_pricing === false ? "Quote only" : "Not published";
   if (e.amount === 0) return "No monthly fee";
-  const per = e.period === "month" ? "/mo" : e.period === "year" ? "/yr" : e.period === "minute" ? "/min" : e.period ? ` /${e.period}` : "";
+  const per = e.period === "month" ? "/mo" : e.period === "year" ? "/yr" : e.period === "minute" ? "/min" : e.period === "one-time" ? " one-time" : e.period ? ` /${e.period}` : "";
   return `${money(e)}${per}`;
 }
 

@@ -1,11 +1,11 @@
 # Telleo — full site text
 
-Generated 2026-11-02 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
+Generated 2026-11-30 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
 
 
 ---
 
-# Telleo: AI Voice Agents in Hindi, English & Hinglish
+# Telleo: AI Voice Agents in Hindi, English, Hinglish & Regional Languages
 URL: https://telleo.ai/
 
 New Telleo Engine v2 is live: faster, more natural calls
@@ -43,8 +43,8 @@ Illustrative calls with fictional businesses. Hindi lines shown with an English 
 
 from lead arriving to first call~60 sfrom lead arriving to first call
 voices across 7 speech engines80+voices across 7 speech engines
-languages live: Hindi, English, Hinglish3languages live: Hindi, English, Hinglish
-per minute on the annual plan₹3.49per minute on the annual plan
+languages: Hindi, English, Hinglish + 9 regional12languages: Hindi, English, Hinglish + 9 regional
+a minute on the API, pay as you go₹3.99a minute on the API, pay as you go
 of AI calls transcribed, analysed and graded100%of AI calls transcribed, analysed and graded
 
 Trusted by 25+ institutes on Vacademy , the platform Telleo is built on
@@ -177,7 +177,7 @@ Write a brief in plain words, or pick a template. Telleo drafts the script, the 
 - 02
 
 ### Pick a voice
-Audition 80+ male and female voices in Hindi, English and Hinglish. The preview plays exactly what the caller will hear.
+Audition 80+ male and female voices in Hindi, English, Hinglish and regional languages. The preview plays exactly what the caller will hear.
 
 - 03
 
@@ -241,7 +241,7 @@ Every AI call gets a green, amber or red verdict with the reason, so you find th
 Learn more
 
 ### Voices & languages
-Everyday phone Hindi, Indian English and Hinglish, with correct grammar and honorifics. Regional languages on request.
+Everyday phone Hindi, Indian English and Hinglish, plus Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 Learn more
 
 Conversation quality
@@ -383,9 +383,9 @@ Move the sliders to match your business. Telleo bills in 30-second pulses at a p
 - Follow-ups and retries happen without reminders.
 
 New leads per month 3,000 Share of calls answered 55% Your connect rate. Unanswered calls are not billed; workflow calls retry them automatically. Billed minutes per answered call 2 min Calls bill in 30-second pulses, so a 1 min 10 s call counts as 1.5. Your cost per telecaller per month ₹22,000 Salary plus overheads. Use your own number. Leads one telecaller can call per day 120 Assumes 25 working days a month.
-Telleo on the annual plan
-₹14,017/month
-3,300 minutes at ₹3.49/min + the ₹29,999 yearly fee spread over 12 months. About ₹5 per lead.
+Telleo on the API
+₹13,167/month
+3,300 minutes at ₹3.99/min, plus a one-time ₹5,000 setup. About ₹4 per lead.
 
 Telecallers to call every lead once
 1
@@ -406,7 +406,7 @@ The usual answer is Telleo plus a smaller, sharper human team. Here is the hones
 
 First call after a lead arrives | About 60 seconds, inside your calling hours | When someone is free | Instant, but one-way |
 Holds a real conversation | Yes, with interruptions | Yes | No, press 1 / press 2 |
-Hindi, English, Hinglish | All three, one language per agent | Depends on who you hire | Pre-recorded only |
+Hindi, English, Hinglish + regional | 12 languages, one per agent | Depends on who you hire | Pre-recorded only |
 Captures answers into the CRM | Every call, automatically | If they remember to | Keypad inputs only |
 Books meetings and sends WhatsApp | On the call, automatically | Manually, later | No |
 Every call transcribed and analysed | Yes, with a health verdict | Rarely reviewed | No |
@@ -424,7 +424,7 @@ document a built-in CRM2 of 36document a built-in CRM
 connect lead ads natively1 of 36connect lead ads natively
 follow up on WhatsApp6 of 36follow up on WhatsApp
 Read the landscape Download CSV
-Every score links to the vendor's own pages. Telleo is scored with the same rubric from its public pages (13 of 14); the method and limits are in the report.
+Every score links to the vendor's own pages. Telleo is scored with the same rubric from its public pages (13.5 of 14); the method and limits are in the report.
 
 - Telleo
 - Indian vendors
@@ -439,7 +439,7 @@ Every score links to the vendor's own pages. Telleo is scored with the same rubr
 -
 - 75%75%
 -
-- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation coverage →Business-workflow coverage →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)Observe.AINiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)SierraGong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)SaleskenKore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Yellow.aiHaptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)HaptikSkit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Rezo.aiRingg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)VomyraBolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)KnowlarityLeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)ConvinSquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)SquadStackTelleo: conversation 86%, business workflow 100%, 13 of 14 capabilities (Voice-agent platform)Telleo
+- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation coverage →Business-workflow coverage →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)Observe.AINiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)SierraGong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)SaleskenKore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Yellow.aiHaptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)HaptikSkit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Rezo.aiRingg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)VomyraBolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)KnowlarityLeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)ConvinSquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)SquadStackTelleo: conversation 93%, business workflow 100%, 13.5 of 14 capabilities (Voice-agent platform)Telleo
 
 -
 - 0%0%
@@ -450,7 +450,7 @@ Every score links to the vendor's own pages. Telleo is scored with the same rubr
 -
 - 75%75%
 -
-- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation →Workflow →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)NiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)Gong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)Kore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Haptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)Skit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Ringg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)Bolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)LeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)SquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)Telleo: conversation 86%, business workflow 100%, 13 of 14 capabilities (Voice-agent platform)Telleo
+- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation →Workflow →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)NiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)Gong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)Kore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Haptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)Skit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Ringg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)Bolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)LeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)SquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)Telleo: conversation 93%, business workflow 100%, 13.5 of 14 capabilities (Voice-agent platform)Telleo
 
 Share of 7 conversation and 7 business-workflow capabilities each vendor documents publicly. Hover a point for details.
 
@@ -520,61 +520,13 @@ Pricing
 ## Simple per-minute pricing. Phone lines included.
 No seat licences, no setup project. Pay for the minutes your agents talk.
 
-Entry plan, up to 3 months Starter
-Try AI calling on one list or one campaign before you scale.
-₹3,499 /month minimum billing
-₹3.99/min
-About 875 minutes covered
+Dashboard API only
+Telleo drafts your first agent; upload leads, call them and see every call in the dashboard.
+Every plan starts with a 7-day free trial with 50 credits, about 10 minutes of AI calling.
 
-- AI voice agents, outbound and inbound
-- Telephony included, no SIMs or dialers
-- Lead import and export
-- Recordings, transcripts and call history
-- Call analysis on every AI call
-Start with Starter
-Pro
-For teams running AI calls every day alongside human callers.
-₹6,999 /month minimum billing
-₹3.99/min
-About 1,750 minutes covered · ₹3.49/min beyond
-
-- Everything in Starter
-- Direct click-to-call for your team
-- Full voice dashboard
-- Advanced call controls
-- Volume rate beyond 1,750 minutes
-Choose Pro
-Recommended Annual
-The whole machine at our best rate. Pay nothing for minutes in quiet months.
-₹29,999 /year, paid upfront
-₹3.49/min
-Flat from the first minute · no monthly minimum
-
-- Everything in Pro
-- Full CRM with pipelines and workflows
-- Pure pay-per-use calling
-- Our best published per-minute rate
-Talk to sales
-Enterprise
-High-volume or multi-team calling on a dedicated line.
-Custom
-Volume rates
-For large or multi-team calling
-
-- Everything in Annual
-- Dedicated AI calling line and caller ID
-- Volume per-minute pricing
-- Agents built with our team
-Contact us
-
-Prefer monthly with the CRM? Pro + CRM, monthly: ₹8,999/month (₹6,999 voice minimum + ₹2,000 CRM, ₹3.99/min, no annual lock-in).
-
-- • All prices exclude 18% GST.
-- • DLT / PE registration, required for commercial calling in India, is ₹5,900 a year, charged at actuals.
-- • Calls are billed in 30-second pulses of conversation at the per-minute rate, so a 20-second call costs half a minute.
-- • Rates are for our standard voices. A few premium voice engines are priced differently; we confirm the rate before you pick one.
-- • On monthly plans, minutes beyond 1,750 in a month are billed at ₹3.49.
-- • AI call analysis is included on AI calls. Analysis of your team's human calls is billed per minute of recording.
+Dashboard
+Loading the dashboard plans…
+Start free trial
 
 Full pricing, examples and FAQ
 
@@ -595,7 +547,7 @@ Will callers know they are talking to an AI? +
 You decide how the agent introduces itself. We recommend saying it is an AI assistant for your business in the opening line. What callers do notice is that it answers their question, doesn't repeat itself and gets them to a person when they need one.
 
 Which languages does Telleo speak? +
-Hindi, English and Hinglish are live today, including callers who switch between them mid-sentence. The voice engines also support Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia; we set those up and test them with you before they go on real calls.
+Twelve: Hindi, English and Hinglish, including callers who switch between them mid-sentence, plus Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 Do we need our own telephony, SIM cards or dialer? +
 No. Calls run on Telleo's lines. If you want a dedicated caller ID, we can put the AI on its own line. Your human team can stay on Exotel or Airtel IQ for their calls.
@@ -607,10 +559,10 @@ Can we hear and check every call? +
 Yes. Every AI call is transcribed (and recorded, with recording switched on for your line), gets a summary, an outcome and a lead score, and a green, amber or red health verdict that tells you if anything went wrong on the call.
 
 How is Telleo priced? +
-Per minute of conversation: ₹3.99 a minute on monthly plans from ₹3,499 a month, or ₹3.49 a minute with no minimum on the ₹29,999-a-year annual plan. Telephony, recordings and analysis of AI calls are included. Prices exclude GST; DLT registration is charged at actuals.
+Two ways. Dashboard plans from ₹5,000 a year include credits and users. The API has a one-time ₹5,000 setup fee, then ₹3.99 per minute of conversation, pay as you go; Enterprise volumes get ₹3.49 a minute. Telephony, recordings and analysis of AI calls are included. Prices exclude GST; DLT registration is charged at actuals.
 
 Does it work with our CRM? +
-Telleo has its own CRM (included on the Annual plan, or ₹2,000 a month on Pro + CRM), so outcomes, owners and follow-ups land in one place. If you run another system, leads can come in by webhook or CSV and outcomes can go out by webhook.
+The Telleo dashboard has its own lead management, so outcomes, owners and follow-ups land in one place. If you run another system, leads can come in by webhook or CSV and outcomes can go out by webhook.
 
 Is AI calling allowed in India? +
 Yes, within TRAI's rules. Commercial calling needs DLT registration, which we complete with you. Under TRAI's September 2026 amendment, once it comes into force (30 to 60 days after Gazette publication), AI voice calls count as application-to-person (A2P) calls that must be declared to the telecom operator, and an enquiry supports commercial calls for seven days; after that you need explicit consent. Read our TRAI and DLT guide and confirm your case with counsel.
@@ -623,7 +575,7 @@ Book a demo
 ## Hear your own script on a real phone call.
 In 20 minutes we'll build a first agent around your use case, call your phone with it, and show you the outcome, the recording and the dashboard.
 
-- A live call in Hindi, English or Hinglish
+- A live call in Hindi, English, Hinglish or a regional language
 - Your questions, outcomes and handover rules
 - A clear price for your volume
 Can't wait? Call +91 80356 14126 and talk to one of our agents now.
@@ -646,7 +598,7 @@ URL: https://telleo.ai/ai-telecaller/
 AI telecaller
 
 # An AI telecaller that calls every lead in about a minute.
-Telleo's AI telecaller phones new enquiries in Hindi, English or Hinglish, asks your questions, books the meeting and hands the interested ones to your team, with a transcript and a score for every connected call. From ₹3.49 a minute, telephony included.
+Telleo's AI telecaller phones new enquiries in Hindi, English, Hinglish or a regional Indian language, asks your questions, books the meeting and hands the interested ones to your team, with a transcript and a score for every connected call. From ₹3.49 a minute, telephony included.
 Book a demo Talk to our AI: +91 80356 14126
 
 Why speed matters
@@ -699,26 +651,26 @@ AI telecaller vs human telecaller
 
 First call to a new lead | About 60 seconds after the lead arrives, when a workflow starts the call | Whenever someone is free to dial |
 Calling hours | Inside the calling shifts you set (default 9 am to 9 pm); queued calls wait for the hours to open | Shift hours, leave and breaks |
-Languages | Hindi, English and Hinglish in production; more Indian languages set up on request | Whatever your team speaks |
+Languages | Hindi, English, Hinglish and 9 regional Indian languages, including Tamil, Telugu, Marathi and Bengali | Whatever your team speaks |
 Script | The same opening, questions and outcomes on every call | Varies by person and by day |
 Notes after the call | Transcript, summary, lead rating 1–10 and the answers captured on every connected call | Whatever the caller types in |
 Telephony | Included. No SIMs, dialers or telecom contracts | SIMs or a dialer per seat |
-Cost | From ₹3.49 a minute, billed in 30-second pulses | Salary, seat and dialer, whether the phone rings or not |
+Cost | ₹3.99 a minute (₹3.49 on Enterprise), billed in 30-second pulses; unanswered calls cost nothing | Salary, seat and dialer, whether the phone rings or not |
 
 People are still better at long, consultative calls, negotiation and relationships. Most teams use both: the AI calls every lead first, and the team takes the ones that are ready. See the full cost comparison
 
 AI voice agents
 Outbound, inbound, live transfer and the guardrails built into every account.
 Learn more How it sounds
-Everyday phone Hindi, Indian English and Hinglish. 80+ voices across 7 speech engines.
+Everyday phone Hindi, Indian English, Hinglish and 9 regional languages. 80+ voices across 7 speech engines.
 Learn more Pricing
-From ₹3.49 a minute. Telephony and AI-call analysis included.
+₹3.99 a minute after a one-time ₹5,000 setup, ₹3.49 on Enterprise. Telephony and AI-call analysis included.
 Learn more
 Sample conversations on this page are illustrative, with fictional businesses.
 
 ## Frequently asked questions
 What is an AI telecaller? +
-An AI voice agent that makes the phone calls a telecaller would: it calls new and old leads, has a natural conversation, asks your qualifying questions, books the meeting and hands interested leads to your team. Telleo's agents speak Hindi, English and Hinglish.
+An AI voice agent that makes the phone calls a telecaller would: it calls new and old leads, has a natural conversation, asks your qualifying questions, books the meeting and hands interested leads to your team. Telleo's agents speak Hindi, English, Hinglish and 9 regional Indian languages.
 
 Does an AI telecaller replace my team? +
 It takes the first call and the repetitive follow-ups, so your team spends its time on leads that are ready to talk. Live transfer and outcome rules hand those leads to a person, during the call or as soon as it ends.
@@ -727,10 +679,10 @@ How fast does it call a new lead? +
 When a workflow starts the call as the lead arrives, the first call typically goes out in about a minute, inside your calling hours. A running bulk campaign shares the same queue and can delay it.
 
 Can my team keep calling from Exotel or Airtel IQ? +
-Yes. The AI calls run on a separate Telleo line, so your team can keep its click-to-call setup, or use Telleo's click-to-call on the Pro plan.
+Yes. The AI calls run on a separate Telleo line, so your team can keep its click-to-call setup, or use Telleo's own click-to-call.
 
 What does an AI telecaller cost? +
-Plans start at ₹3,499 a month minimum billing at ₹3.99 a minute. The annual plan is ₹29,999 a year with a flat ₹3.49 a minute and no monthly minimum. Prices exclude 18% GST; DLT registration is ₹5,900 a year at actuals. Rates are for our standard voices.
+A one-time setup fee of ₹5,000, then ₹3.99 a minute, pay as you go, billed in 30-second pulses; Enterprise volumes get ₹3.49 a minute. There is no monthly minimum and unanswered calls cost nothing. Prices exclude 18% GST; DLT registration is ₹5,900 a year at actuals. Rates are for our standard voices.
 
 What about TRAI rules on automated calls? +
 We register DLT with you and you choose the calling windows. TRAI's September 2026 amendment will require every business using automated (A2P) calls to declare them to its telecom provider, with the caller IDs used. Its A2P provisions take effect 60 days after Gazette publication; talk to us about how it applies to your setup.
@@ -758,7 +710,7 @@ URL: https://telleo.ai/ai-voice-agents/
 AI voice agents
 
 # AI voice agents that make the calls your team can't get to.
-Telleo agents call new leads in about a minute, work through lists, answer inbound calls and remind customers, in Hindi, English and Hinglish. When a lead is ready, they hand over to your people, live or with everything written down.
+Telleo agents call new leads in about a minute, work through lists, answer inbound calls and remind customers, in Hindi, English, Hinglish and 9 regional Indian languages. When a lead is ready, they hand over to your people, live or with everything written down.
 Book a demo Talk to our AI: +91 80356 14126
 
 Admissions · Hinglish Real estate · English EMI reminder · Hindi
@@ -876,7 +828,7 @@ Stops on no
 Not interested or wrong person? Your rules stop automated retries to that lead.
 
 How it sounds
-Everyday phone Hindi, Indian English and Hinglish. 80+ voices, correct grammar and honorifics.
+Everyday phone Hindi, Indian English, Hinglish and regional languages. 80+ voices, correct grammar and honorifics.
 Learn more How you build it
 Opening line, questions, outcomes and handover rules. Drafted from a short brief.
 Learn more How you check it
@@ -901,7 +853,7 @@ How long can a call be? +
 You set a maximum per agent. The default is 6 minutes, which is plenty for qualification and booking; longer consultative calls should go to your team.
 
 Can we run AI calls and human calls side by side? +
-Yes. Your team can keep calling on Exotel or Airtel IQ, or use Telleo's click-to-call on the Pro plan. The AI and your people share the same leads, outcomes and history.
+Yes. Your team can keep calling on Exotel or Airtel IQ, or use Telleo's own click-to-call. The AI and your people share the same leads, outcomes and history.
 
 ## From the blog
 Guides
@@ -1478,7 +1430,7 @@ Book a demo Call +91 80356 14126
 
 ---
 
-# Hindi AI Voice Agent: 80+ Voices, Hinglish Calls | Telleo
+# Hindi & Regional AI Voice Agent: 80+ Voices, 12 Languages | Telleo
 URL: https://telleo.ai/voices-and-languages/
 
 - Home
@@ -1487,7 +1439,7 @@ URL: https://telleo.ai/voices-and-languages/
 Voices & languages
 
 # Speaks the Hindi your customers speak. Not the textbook kind.
-Telleo agents talk in everyday phone Hindi, Indian English and Hinglish, with grammar that matches the voice, honorifics that match the caller and 80+ voices to choose from.
+Telleo agents talk in everyday phone Hindi, Indian English, Hinglish and 9 regional Indian languages, with grammar that matches the voice, honorifics that match the caller and 80+ voices to choose from.
 Book a demo Talk to our AI: +91 80356 14126
 
 Hinglish · female voice Telleo agent · transcript
@@ -1579,16 +1531,16 @@ Every voice says“नमस्ते, मैं Greenwood Homes से … ब�
 - Xavier Male · EN HI BN
 - Zoya Female · EN HI BN
 
-Hindi, English and Hinglish are live today. Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi and Odia are set up with you and tested on your calls first. In the agent editor every voice can also be auditioned on your own opening line, with its pace and a modulation level (Off, Subtle, Conversational, Lively) for how much it rises and falls.
+All 12 languages are live: Hindi, English, Hinglish, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi and Odia. In the agent editor every voice can also be auditioned on your own opening line, with its pace and a modulation level (Off, Subtle, Conversational, Lively) for how much it rises and falls.
 
 Languages
 
-## Three languages live. Nine more on request.
+## 12 Indian languages, all live.
 Hindi | Live | Everyday phone Hindi, written in Devanagari for the cleanest pronunciation. |
 English | Live | Indian English for callers who prefer it, and English-only agents. |
 Hinglish | Live | Hindi with English business words, the way most Indian callers actually talk. |
-Tamil · Telugu · Kannada · Malayalam | On request | Supported by the voice engines; set up and tested with you first. |
-Marathi · Gujarati · Bengali · Punjabi · Odia | On request | Supported by the voice engines; set up and tested with you first. |
+Tamil · Telugu · Kannada · Malayalam | Live | South Indian languages for callers who prefer to talk in their own language. |
+Marathi · Gujarati · Bengali · Punjabi · Odia | Live | Regional languages across west, east and north India. |
 
 Hindi, done properly
 
@@ -1644,7 +1596,7 @@ Will it pronounce our brand name correctly? +
 Test it in the voice preview. If a name comes out wrong, we adjust how it is written in the script until it sounds right on the phone.
 
 Do you support regional languages? +
-The voice engines support Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. We set these up with you and test them on real calls before you rely on them; Hindi, English and Hinglish are the languages in production today.
+Yes. Alongside Hindi, English and Hinglish, Telleo agents speak Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. Pick the language when you set up the agent, and audition the voices in it before you go live.
 
 ## From the blog
 Guides
@@ -1867,7 +1819,7 @@ A language model decides the next thing to say, using your script, the lead's de
 The reply is spoken in the voice you chose, shaped for a phone line. The live voice pipeline runs on servers in Mumbai, next to the Indian phone network.
 
 - 80+ voices, 7 speech engines
-- Hindi, English, Hinglish
+- Hindi, English, Hinglish + 9 regional
 
 -
 
@@ -1933,89 +1885,41 @@ URL: https://telleo.ai/pricing/
 
 Pricing
 
-# Pay for the minutes your agents talk. The few extras are listed below.
-Telephony, speech, voices, transcripts and analysis of AI calls are all in the per-minute rate. From ₹3.99 a minute on monthly plans, or ₹3.49 a minute with no minimum on the annual plan.
+# Pay for the minutes your agents talk. Nothing for the ones they don't.
+Telephony, speech, voices, transcripts and analysis of AI calls are all included. Pick a yearly Dashboard plan, or use the API: a one-time ₹5,000 setup, then ₹3.99 a minute, pay as you go (₹3.49 for Enterprise). Start with a 7-day free trial either way.
 Book a demo Talk to our AI: +91 80356 14126
 
-Entry plan, up to 3 months Starter
-Try AI calling on one list or one campaign before you scale.
-₹3,499 /month minimum billing
-₹3.99/min
-About 875 minutes covered
+Dashboard API only
+Telleo drafts your first agent; upload leads, call them and see every call in the dashboard.
+Every plan starts with a 7-day free trial with 50 credits, about 10 minutes of AI calling.
 
-- AI voice agents, outbound and inbound
-- Telephony included, no SIMs or dialers
-- Lead import and export
-- Recordings, transcripts and call history
-- Call analysis on every AI call
-Start with Starter
-Pro
-For teams running AI calls every day alongside human callers.
-₹6,999 /month minimum billing
-₹3.99/min
-About 1,750 minutes covered · ₹3.49/min beyond
-
-- Everything in Starter
-- Direct click-to-call for your team
-- Full voice dashboard
-- Advanced call controls
-- Volume rate beyond 1,750 minutes
-Choose Pro
-Recommended Annual
-The whole machine at our best rate. Pay nothing for minutes in quiet months.
-₹29,999 /year, paid upfront
-₹3.49/min
-Flat from the first minute · no monthly minimum
-
-- Everything in Pro
-- Full CRM with pipelines and workflows
-- Pure pay-per-use calling
-- Our best published per-minute rate
-Talk to sales
-Enterprise
-High-volume or multi-team calling on a dedicated line.
-Custom
-Volume rates
-For large or multi-team calling
-
-- Everything in Annual
-- Dedicated AI calling line and caller ID
-- Volume per-minute pricing
-- Agents built with our team
-Contact us
-
-Prefer monthly with the CRM? Pro + CRM, monthly: ₹8,999/month (₹6,999 voice minimum + ₹2,000 CRM, ₹3.99/min, no annual lock-in).
-
-- • All prices exclude 18% GST.
-- • DLT / PE registration, required for commercial calling in India, is ₹5,900 a year, charged at actuals.
-- • Calls are billed in 30-second pulses of conversation at the per-minute rate, so a 20-second call costs half a minute.
-- • Rates are for our standard voices. A few premium voice engines are priced differently; we confirm the rate before you pick one.
-- • On monthly plans, minutes beyond 1,750 in a month are billed at ₹3.49.
-- • AI call analysis is included on AI calls. Analysis of your team's human calls is billed per minute of recording.
+Dashboard
+Loading the dashboard plans…
+Start free trial
 
 Worked examples
 
 ## What real volumes cost, with the arithmetic.
-All figures exclude GST and DLT. The annual fee is spread over 12 months to compare with monthly plans.
+On the API, at ₹3.99 a minute. All figures exclude GST and DLT.
 
 ### A small team trying AI calling
 1,000 new leads a month · 55% answer · 2 minutes each = 1,100 minutes
-Starter1,100 × ₹3.99 = ₹4,389/month (above the ₹3,499 minimum)
-Annual1,100 × ₹3.49 = ₹3,839 + ₹29,999/year (≈ ₹2,500/month) = ≈ ₹6,339/month
-Starter is cheaper here if you don't need the CRM. Pick Annual when you want the CRM and automations too.
+Monthly cost1,100 × ₹3.99 = ₹4,389/month
+First year₹5,000 setup + 12 × ₹4,389 = ₹57,668
+About ₹4.39 per lead called, with no monthly minimum.
 
 ### A growing sales or admissions desk
 3,000 leads a month · 55% answer · 2 minutes each = 3,300 minutes
-Pro1,750 × ₹3.99 + 1,550 × ₹3.49 = ₹12,392/month
-Pro + CRM, monthly₹12,392 + ₹2,000 CRM = ₹14,392/month
-Annual (CRM included)3,300 × ₹3.49 = ₹11,517 + ≈ ₹2,500 = ≈ ₹14,017/month
-With the CRM, Annual saves about ₹375 a month over Pro + CRM, and has no monthly minimum.
+Monthly cost3,300 × ₹3.99 = ₹13,167/month
+First year₹5,000 setup + 12 × ₹13,167 = ₹1,63,004
+Every lead called within a minute, for about ₹4.39 a lead. At Enterprise volumes the rate drops to ₹3.49.
 
 ### A seasonal business
 8,000 minutes a month for 4 peak months, almost nothing for the other 8
-Pro + CRM, all year4 × ₹30,795 + 8 × ₹8,999 minimum = ₹1,95,172/year
-Annual32,000 × ₹3.49 = ₹1,11,680 + ₹29,999 = ₹1,41,679/year
-Annual saves about ₹53,500 a year because quiet months cost nothing in minutes.
+Peak months8,000 × ₹3.99 = ₹31,920/month
+Quiet monthsNo calls, no charge
+First year₹5,000 setup + 4 × ₹31,920 = ₹1,32,680
+With no monthly minimum, quiet months cost nothing.
 
 What's in the rate
 
@@ -2024,6 +1928,7 @@ Speech, language model and telephony are part of the per-minute rate, not separa
 
 - Telephony (calls on Telleo's lines) Included in the per-minute rate
 - AI agents: speech, language model, voices Included in the per-minute rate
+- API setup (API keys, webhooks, test mode) ₹5,000 one-time
 - Transcripts and end-of-call analysis on AI calls Included
 - Call health verdict on every AI call Included
 - Call recordings (when switched on) Included
@@ -2033,11 +1938,11 @@ Speech, language model and telephony are part of the per-minute rate, not separa
 - GST 18% on all prices
 
 ## Estimate your own month.
-Your numbers, the annual rate, and how many telecallers the same coverage would take.
+Your numbers at ₹3.99 a minute, and how many telecallers the same coverage would take.
 New leads per month 3,000 Share of calls answered 55% Your connect rate. Unanswered calls are not billed; workflow calls retry them automatically. Billed minutes per answered call 2 min Calls bill in 30-second pulses, so a 1 min 10 s call counts as 1.5. Your cost per telecaller per month ₹22,000 Salary plus overheads. Use your own number. Leads one telecaller can call per day 120 Assumes 25 working days a month.
-Telleo on the annual plan
-₹14,017/month
-3,300 minutes at ₹3.49/min + the ₹29,999 yearly fee spread over 12 months. About ₹5 per lead.
+Telleo on the API
+₹13,167/month
+3,300 minutes at ₹3.99/min, plus a one-time ₹5,000 setup. About ₹4 per lead.
 
 Telecallers to call every lead once
 1
@@ -2050,14 +1955,20 @@ inside your calling hours
 An estimate, not a quote. Excludes 18% GST, DLT registration and WhatsApp template fees. Keep your best people for the hot leads Telleo hands over; the saving is in the dialling, not the closing.
 
 ## Pricing questions
+Is there a free trial? +
+Yes. Every sign-up starts with a 7-day free trial with 50 credits, about 10 minutes of AI calling, on the dashboard or the API. You don't pay to start.
+
+What is the difference between Dashboard and API pricing? +
+Dashboard plans include the Telleo dashboard: Telleo drafts your first agent from a few questions, and you upload leads, call them and see every call there. Each plan comes with a set number of credits and users for a year. The API is for calling from your own software with an API key, through a REST API and signed webhooks: a one-time ₹5,000 setup fee, then ₹3.99 a minute, pay as you go.
+
+What does API calling cost per minute? +
+₹3.99 a minute of connected conversation, pay as you go, with no monthly minimum. Enterprise volumes get ₹3.49 a minute; talk to us.
+
 How are minutes counted? +
-In 30-second pulses of connected conversation, at the per-minute rate: a 40-second call bills as one minute, a 20-second call as half a minute. Calls that aren't answered don't use minutes. Workflow calls are retried after your gap; re-run a campaign to call its unanswered leads again.
+In 30-second pulses of connected conversation: a 40-second call bills as one minute, a 20-second call as half a minute. Calls that aren't answered cost nothing. Workflow calls are retried after your gap; re-run a campaign to call its unanswered leads again.
 
-What does the Starter minimum mean? +
-Starter bills at least ₹3,499 a month, which covers about 875 minutes at ₹3.99. Use more and you pay for what you use; use less and the minimum applies. It's meant as an entry plan for up to three months.
-
-When does ₹3.49 a minute apply? +
-On the Annual plan, from the first minute. On monthly plans, for every minute beyond 1,750 in a month.
+What does the ₹5,000 API setup cover? +
+Getting your account on the API: API keys, signed webhooks and the free test mode, so you can try calls before going live. You pay it once.
 
 What else might we pay for? +
 DLT registration, which Indian regulation requires for commercial calling (₹5,900 a year, at actuals); WhatsApp template messages, charged by Meta through your WhatsApp provider; analysis of your team's human calls, per minute of recording; and 18% GST.
@@ -2066,7 +1977,7 @@ Are prices inclusive of GST? +
 No. All prices exclude 18% GST.
 
 Do you offer volume pricing? +
-Yes. For high volumes, multiple teams or a dedicated calling line, talk to us about Enterprise pricing.
+Yes. Enterprise calling is ₹3.49 a minute, for high volumes, multiple teams or a dedicated calling line. Talk to us.
 
 How do we pay for calls? +
 Calls draw on your account balance, and dialling stops if the balance runs out, so a bill can never run away. Top up to resume.
@@ -2200,7 +2111,7 @@ Telleo started in admissions calling for education institutes, where parents swi
 Book a demo Talk to our AI: +91 80356 14126
 
 ## Education
-Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish.
+Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language.
 
 - Call every new enquiry
 - Qualify and hand over to counsellors
@@ -2304,7 +2215,7 @@ If the message is the same for everyone and needs no reply, such as an alert or 
 Read the comparison
 
 ## Telleo vs Ringg AI: an honest Ringg alternative
-Choose Ringg AI if you need many languages, channels beyond voice, developer APIs, published security certifications or on-prem deployment. Choose Telleo if you are a sales, admissions or service team calling in Hindi, English or Hinglish and want the CRM, follow-ups, human-call analysis and simple rupee per-minute pricing in one place, with an annual plan that has no monthly minimum.
+Choose Ringg AI if you need many languages, channels beyond voice, developer APIs, published security certifications or on-prem deployment. Choose Telleo if you are a sales, admissions or service team calling in Hindi, English, Hinglish or a regional Indian language and want the CRM, follow-ups, human-call analysis and simple rupee per-minute pricing in one place, with no monthly minimum.
 Read the comparison
 
 ## Telleo vs Vomyra
@@ -2483,7 +2394,7 @@ What happens if the caller interrupts? +
 The agent stops and listens. Short acknowledgements such as “haan”, “achha” or “okay” are treated as the caller following along, so the agent carries on and the yes still counts.
 
 Which languages does it speak? +
-Hindi, English and Hinglish are live. Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia are supported by the voice engines and set up with you on request.
+Twelve languages: Hindi, English, Hinglish, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 Can it handle callers who mix Hindi and English? +
 Yes. That is the normal case on Indian calls, and a Hinglish agent is built for it.
@@ -2540,11 +2451,11 @@ Does it call back at the time the caller asked? +
 Not automatically. The call is marked as a callback request, with what the caller said in the transcript, so your team can follow up. Calls started by a workflow are retried after the gap you set.
 
 Does it work with our CRM? +
-Telleo has its own CRM, included on the Annual plan or for ₹2,000 a month with Pro + CRM. For other systems, leads can come in by webhook or CSV, and outcomes can go out by webhook or HTTP request. There are no native Salesforce, HubSpot or Zoho apps yet.
+The Telleo dashboard has its own lead management, so outcomes, owners and follow-ups land in one place. For other systems, leads can come in by webhook or CSV, and outcomes can go out by webhook or HTTP request. There are no native Salesforce, HubSpot or Zoho apps yet.
 
 ## Pricing
 How much does it cost? +
-₹3.99 a minute on monthly plans from ₹3,499 a month, or ₹3.49 a minute with no minimum on the ₹29,999-a-year annual plan, which includes the CRM. Prices exclude GST.
+Dashboard plans start at ₹5,000 a year (Starter: 100 credits, 1 user; Team: ₹20,000 a year, 2,000 credits, up to 15 users). On the API it is a one-time ₹5,000 setup, then ₹3.99 a minute, pay as you go; Enterprise volumes get ₹3.49 a minute. Prices exclude GST.
 
 Do unanswered calls cost money? +
 No. Calls are billed on connected conversation, in 30-second pulses at the per-minute rate. Unanswered workflow calls are retried after the gap you set; a bulk campaign doesn't re-dial, so re-run it to call them again.
@@ -2615,7 +2526,7 @@ Read the report
 -
 - 75%75%
 -
-- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation coverage →Business-workflow coverage →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)Retell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)NiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)Sierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)Gong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)Salesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)Kore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Haptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)Skit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Ringg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Vomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)Bolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)LeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)SquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)Telleo: conversation 86%, business workflow 100%, 13 of 14 capabilities (Voice-agent platform)Telleo
+- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation coverage →Business-workflow coverage →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)Retell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)NiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)Sierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)Gong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)Salesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)Kore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Haptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)Skit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Ringg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Vomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)Bolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)LeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)SquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)Telleo: conversation 93%, business workflow 100%, 13.5 of 14 capabilities (Voice-agent platform)Telleo
 
 
 ---
@@ -2668,7 +2579,7 @@ Conversation coverage vs. business-workflow coverage, 2026 37 platforms. Convers
 -
 - 75%75%
 -
-- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation coverage →Business-workflow coverage →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)Observe.AINiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)SierraGong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)SaleskenKore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Yellow.aiHaptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)HaptikSkit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Sarvam AIRezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Rezo.aiRingg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)VomyraBolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)KnowlarityLeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)ConvinSquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)SquadStackTelleo: conversation 86%, business workflow 100%, 13 of 14 capabilities (Voice-agent platform)Telleo
+- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation coverage →Business-workflow coverage →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)Observe.AINiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)SierraGong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)SaleskenKore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Yellow.aiHaptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)HaptikSkit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Sarvam AIRezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Rezo.aiRingg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)VomyraBolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)KnowlarityLeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)ConvinSquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)SquadStackTelleo: conversation 93%, business workflow 100%, 13.5 of 14 capabilities (Voice-agent platform)Telleo
 
 -
 - 0%0%
@@ -2679,13 +2590,13 @@ Conversation coverage vs. business-workflow coverage, 2026 37 platforms. Convers
 -
 - 75%75%
 -
-- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation →Workflow →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)NiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)Gong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)Kore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Haptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)Skit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Ringg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)Bolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)LeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)SquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)Telleo: conversation 86%, business workflow 100%, 13 of 14 capabilities (Voice-agent platform)Telleo
+- 100%100%WORKFLOW-FIRSTFULL-STACKPOINT TOOLSCONVERSATION-FIRSTConversation →Workflow →PolyAI: conversation 93%, business workflow 36%, 9 of 14 capabilities (Enterprise conversational AI)Thoughtly: conversation 71%, business workflow 43%, 8 of 14 capabilities (Voice-agent platform)Aircall: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Dialpad: conversation 57%, business workflow 36%, 6.5 of 14 capabilities (Cloud telephony / contact centre)Talkdesk: conversation 79%, business workflow 43%, 8.5 of 14 capabilities (Cloud telephony / contact centre)Vapi: conversation 64%, business workflow 57%, 8.5 of 14 capabilities (Developer platform)VapiRetell AI: conversation 86%, business workflow 57%, 10 of 14 capabilities (Developer platform)Bland AI: conversation 79%, business workflow 50%, 9 of 14 capabilities (Developer platform)Synthflow: conversation 79%, business workflow 57%, 9.5 of 14 capabilities (Voice-agent platform)ElevenLabs: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Developer platform)Telnyx: conversation 86%, business workflow 43%, 9 of 14 capabilities (Developer platform)Observe.AI: conversation 64%, business workflow 36%, 7 of 14 capabilities (Enterprise conversational AI)NiCE Cognigy: conversation 71%, business workflow 14%, 6 of 14 capabilities (Enterprise conversational AI)NiCE CognigySierra: conversation 64%, business workflow 29%, 6.5 of 14 capabilities (Enterprise conversational AI)Gong: conversation 7%, business workflow 29%, 2.5 of 14 capabilities (Conversation intelligence)GongSalesken: conversation 0%, business workflow 29%, 2 of 14 capabilities (Conversation intelligence)Kore.ai: conversation 86%, business workflow 36%, 8.5 of 14 capabilities (Enterprise conversational AI)Gnani.ai: conversation 86%, business workflow 43%, 9 of 14 capabilities (Enterprise conversational AI)Yellow.ai: conversation 79%, business workflow 21%, 7 of 14 capabilities (Enterprise conversational AI)Haptik: conversation 43%, business workflow 21%, 4.5 of 14 capabilities (Enterprise conversational AI)Skit.ai: conversation 71%, business workflow 43%, 8 of 14 capabilities (Enterprise conversational AI)Sarvam AI: conversation 100%, business workflow 36%, 9.5 of 14 capabilities (Voice-agent platform)Rezo.ai: conversation 43%, business workflow 43%, 6 of 14 capabilities (Enterprise conversational AI)Ringg AI: conversation 93%, business workflow 71%, 11.5 of 14 capabilities (Voice-agent platform)Ringg AIVomyra: conversation 100%, business workflow 57%, 11 of 14 capabilities (Voice-agent platform)Bolna: conversation 100%, business workflow 50%, 10.5 of 14 capabilities (Voice-agent platform)Smallest.ai: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)SubVerse AI: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Enterprise conversational AI)VoiceGenie: conversation 93%, business workflow 43%, 9.5 of 14 capabilities (Voice-agent platform)Exotel: conversation 86%, business workflow 64%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Ozonetel: conversation 93%, business workflow 57%, 10.5 of 14 capabilities (Cloud telephony / contact centre)Knowlarity: conversation 7%, business workflow 43%, 3.5 of 14 capabilities (Cloud telephony / contact centre)LeadSquared: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Meritto: conversation 71%, business workflow 57%, 9 of 14 capabilities (CRM with AI calling)Convin: conversation 57%, business workflow 50%, 7.5 of 14 capabilities (Conversation intelligence)SquadStack: conversation 86%, business workflow 71%, 11 of 14 capabilities (Voice-agent platform)Telleo: conversation 93%, business workflow 100%, 13.5 of 14 capabilities (Voice-agent platform)Telleo
 
 Source: Telleo Research, vendor websites and documentation read on 22 October 2026. Yes = 1, partial = 0.5, not documented = 0. Hover a point for its scores; the full table is below.
 Show the data as a table
 Vendor | Region | Conversation % | Workflow % | Of 14 |
 
-Telleo | India | 86 | 100 | 13 |
+Telleo | India | 93 | 100 | 13.5 |
 Ringg AI | India | 93 | 71 | 11.5 |
 SquadStack | India | 86 | 71 | 11 |
 Vomyra | India | 100 | 57 | 11 |
@@ -2773,7 +2684,7 @@ Average capabilities covered, out of 14, by type of platform
 - Global contact-centre software 8.5 of 14 (3)
 - Global enterprise conversational AI 7.4 of 14 (7)
 - Conversation intelligence 4.0 of 14 (3)
-- Telleo 13 of 14
+- Telleo 13.5 of 14
 Source: Telleo Research, 22 October 2026. Averages of the scores in the matrix below.
 Show the data as a table
 Type | Vendors | Average of 14 |
@@ -2787,13 +2698,13 @@ Global voice-agent platforms | 2 | 8.8 |
 Global contact-centre software | 3 | 8.5 |
 Global enterprise conversational AI | 7 | 7.4 |
 Conversation intelligence | 3 | 4.0 |
-Telleo | 1 | 13.0 |
+Telleo | 1 | 13.5 |
 
 ## Full capability matrix
 ● yes · ◐ partial (add-on, integration, higher plan or limited) · ○ not offered · – not documented publicly. Sorted by capabilities covered. Hover a symbol for the evidence; the CSV has every value and its source.
 Vendor | Hindi + Hinglish | 5+ Indian languages | Outbound + inbound | Live transfer | Mid-call actions | No-code builder | API + webhooks | Built-in CRM | Lead-ad connectors | WhatsApp follow-up | Post-call analysis | AI call QA | Human-call analysis | Indian telephony included | Of 14 | Lowest per-minute price | Entry price |
 
-Telleo Voice-agent platform · India | ● Yes | ◐ Partial | ● Yes | ● Yes | ◐ Partial | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | 13 | ₹3.49/mintelephony, speech and LLM included | ₹3,499/mo |
+Telleo Voice-agent platform · India | ● Yes | ● Yes | ● Yes | ● Yes | ◐ Partial | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | 13.5 | ₹3.49/mintelephony, speech and LLM included | ₹5,000 one-time |
 Ringg AI Voice-agent platform · India | ◐ Partial | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ◐ Partial | ◐ Partial | ● Yes | ● Yes | ● Yes | – Not documented | ● Yes | 11.5 | ₹6/mintelephony, speech and LLM included | ₹6/min |
 SquadStack Voice-agent platform · India | ● Yes | ● Yes | ◐ Partial | ● Yes | ● Yes | ◐ Partial | ● Yes | ◐ Partial | ◐ Partial | ● Yes | ◐ Partial | ◐ Partial | ● Yes | ● Yes | 11 | ₹2/minhomepage FAQ range ₹2–5; quote after discovery | Quote only |
 Vomyra Voice-agent platform · India | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ● Yes | ◐ Partial | ● Yes | ● Yes | ◐ Partial | – Not documented | – Not documented | ● Yes | 11 | Not published | ₹15,000/mo |
@@ -2856,7 +2767,6 @@ Breadth is not the only thing that matters. Based on this research, these needs 
 
 - Developers who want full control of the model, tools and telephony: Vapi, Retell AI, Bland AI, Telnyx and ElevenLabs let you pick each component, call your own APIs mid-call and bring your own SIP trunk. Telleo is a finished product, not a toolkit.
 - Tool calling during the call (look up an order, check a slot in your system): Most developer and enterprise platforms document general mid-call tool calling. Telleo's agent can send a WhatsApp during the call, but it does not call your APIs mid-call.
-- Many Indian languages live from day one: Sarvam AI, Gnani.ai, Ringg AI, Bolna, SquadStack and Meritto document 9 to 12 Indian languages. Telleo runs Hindi, English and Hinglish live and sets up other languages on request.
 - Banks, insurers and others that need certifications: Gnani.ai, Sarvam AI, Skit.ai and Rezo.ai cite SOC 2 and ISO 27001. Telleo does not hold these certifications.
 - Large contact centres with human agents, routing and workforce management: Talkdesk, NiCE Cognigy, Exotel and Ozonetel are built around the human contact centre, with AI agents added on.
 - Debt collection: Skit.ai now focuses on collections, with checks on every call and scoring of human collectors.
@@ -2868,7 +2778,7 @@ Breadth is not the only thing that matters. Based on this research, these needs 
 - Vendors: 37 platforms that Indian sales, admissions and support teams shortlist for AI calling: Indian voice-agent startups, Indian enterprise conversational AI, Indian cloud telephony and CRMs that added AI calling, global developer platforms, global business voice agents, contact-centre suites and conversation-intelligence tools. Air AI was on the list, but air.ai no longer hosts a voice-agent product, so it is not scored.
 - Evidence: each vendor's own product, pricing, documentation and help pages, read on 22 October 2026. Funding and 2025-26 events come from company announcements and business press. Review-site ratings are in the CSV and were never used as evidence of a capability.
 - Scoring: yes = 1, partial = 0.5, not offered or not documented = 0. The conversation axis covers 7 capabilities and the workflow axis 7; each is shown as a percentage. The definition of yes and partial for every capability is in the table below.
-- Telleo is scored with the same rubric from its own public product pages. It is the publisher of this report, so treat its position as a vendor claim you can check: it scores partial on Indian languages beyond Hindi and English (set up on request) and partial on mid-call actions (it can send a WhatsApp during the call, but has no general tool calling).
+- Telleo is scored with the same rubric from its own public product pages. It is the publisher of this report, so treat its position as a vendor claim you can check: it scores partial on mid-call actions (it can send a WhatsApp during the call, but has no general tool calling).
 Capability | Yes means | Partial means |
 
 Hindi + Hinglish | Agent documented to converse in Hindi and in code-mixed Hindi-English | Hindi only, or Hinglish only through a generic multilingual model |
@@ -3192,7 +3102,7 @@ No answer, or nobody really spoke | Marked no answer or Incomplete, never Not in
 - Average lead rating by source: Meta, Google, website form, import
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
 
 ## Questions about lead qualification
 How is the 1 to 10 lead rating decided? +
@@ -3208,7 +3118,7 @@ Which CRM do the results go to? +
 The call, transcript, recording (when switched on), rating and answers are saved on the call, linked to the lead in Telleo's CRM. To send results to another system, add a webhook or HTTP request step to the workflow. It works with anything that can send or receive a webhook.
 
 Which languages can it qualify leads in? +
-Hindi, English and Hinglish are in production. Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia are supported by the voice engines and are set up with you on request.
+Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 Can I hear it before my leads do? +
 Yes. Call the live test line on +91 80356 14126 to talk to an AI agent. In the builder, the voice preview plays the exact voice and engine your agent will use on real calls.
@@ -3345,7 +3255,7 @@ Not interested, or the form was filled by mistake | The workflow stops and the o
 - Cost per qualified lead by ad source, now that every lead gets a call
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
 
 ## Questions about instant lead callback
 How fast is the first call, really? +
@@ -3494,7 +3404,7 @@ No answer | Workflow calls are retried after your gap, up to your maximum attemp
 - Time from a lead arriving to a meeting booked
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Real estate Call property leads fast, qualify budget and location, and book site visits. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Real estate Call property leads fast, qualify budget and location, and book site visits. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes.
 
 ## Questions about appointment booking
 Does the agent see my live calendar? +
@@ -3635,7 +3545,7 @@ The customer asks not to be called about this | Your Do not call disposition sto
 - Payment link delivery: WhatsApp templates sent vs delivered
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team.
 
 ## Questions about payment reminders
 Can it collect payment on the call? +
@@ -3773,7 +3683,7 @@ No answer | A bulk campaign does not re-dial by itself: unanswered calls show as
 - Meetings and sales from reactivated leads, tracked in your CRM
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Real estate Call property leads fast, qualify budget and location, and book site visits. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
 
 ## Questions about lead reactivation
 How old can the leads be? +
@@ -3792,7 +3702,7 @@ Can the agent offer a discount? +
 It talks about the offers you describe in the script. Write them exactly, with dates and conditions, and tell it to send price questions it can't answer to a rep.
 
 What does it cost to call an old list? +
-Billing is in 30-second pulses at the per-minute rate. That is ₹3.99 a minute on the monthly plans (₹3.49 beyond 1,750 minutes in a month) or ₹3.49 flat on the annual plan, plus 18% GST. See the pricing page for plan minimums.
+Billing is in 30-second pulses at ₹3.99 a minute, so a 20-second call costs about ₹2. Unanswered calls cost nothing, there is no monthly minimum, and the API has a one-time ₹5,000 setup fee. Prices exclude 18% GST; see the pricing page.
 
 ## More use cases
 Lead qualification Instant lead callback Appointment booking Payment reminders Feedback surveys AI receptionist
@@ -3911,7 +3821,7 @@ No answer | Workflow calls are retried after your gap, up to your maximum attemp
 - Time from a low score to a call back from your team
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. E-commerce & D2C COD order confirmation, abandoned-cart callbacks, failed-delivery (NDR) calls and feedback. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. E-commerce & D2C COD order confirmation, abandoned-cart callbacks, failed-delivery (NDR) calls and feedback. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
 
 ## Questions about feedback surveys
 Is a survey call better than a WhatsApp survey link? +
@@ -3927,7 +3837,7 @@ How long should a feedback call be? +
 Two to three minutes is enough for a score, a reason and one follow-up. Each agent also has a maximum call length, six minutes by default, which you can change.
 
 Can some customers get the survey in Hindi and others in English? +
-Yes. Hindi, English and Hinglish are all in production. Make one agent per language and run each over its own list.
+Yes. Telleo speaks Hindi, English, Hinglish and 9 regional Indian languages. Make one agent per language and run each over its own list.
 
 ## More use cases
 Lead qualification Instant lead callback Appointment booking Payment reminders Lead reactivation AI receptionist
@@ -4053,7 +3963,7 @@ The caller wants a visit or appointment | If a specific day and time are agreed,
 - Top questions callers ask, from the summaries, to improve the script
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Real estate Call property leads fast, qualify budget and location, and book site visits. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Real estate Call property leads fast, qualify budget and location, and book site visits. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. Automotive Test-drive booking, service reminders and follow-up on enquiries and quotes. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback.
 
 ## Questions about ai receptionist
 Does it replace my IVR? +
@@ -4072,7 +3982,7 @@ Are inbound calls recorded? +
 Yes. Every call is transcribed, and recorded when recording is switched on for your line.
 
 Which languages can callers use? +
-Set the agent to Hindi, English or Hinglish, all in production. A Hinglish agent suits callers who mix the two, which is common on Indian phone calls. Other Indian languages are set up with you on request.
+Set the agent to Hindi, English, Hinglish or one of 9 regional languages (Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia). A Hinglish agent suits callers who mix Hindi and English, which is common on Indian phone calls.
 
 ## More use cases
 Lead qualification Instant lead callback Appointment booking Payment reminders Lead reactivation Feedback surveys
@@ -4203,7 +4113,7 @@ No answer | Calls started from a workflow are retried after your gap, up to your
 - Follow-up meetings booked from confirmation calls
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Real estate Call property leads fast, qualify budget and location, and book site visits. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback. Recruitment Candidate screening calls, interview scheduling and joining confirmations.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Real estate Call property leads fast, qualify budget and location, and book site visits. Healthcare Appointment booking, reminders, report-ready and follow-up calls. Appointment booking, reminders, report-ready and follow-up calls, scripted to pass medical questions to staff. Travel & hospitality Qualify holiday enquiries, confirm bookings and collect guest feedback. Recruitment Candidate screening calls, interview scheduling and joining confirmations.
 
 ## Questions about event confirmation
 Can it send the webinar link? +
@@ -4345,7 +4255,7 @@ No answer | Calls from a workflow are retried after your gap, up to your maximum
 - Share of applicants who need a person, and the time taken to reach them
 
 ## Where teams use it most
-Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English or Hinglish. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Recruitment Candidate screening calls, interview scheduling and joining confirmations.
+Education Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language. Lending Qualify loan leads, follow up on unfinished applications and make courteous EMI reminders. Insurance Qualify leads, remind before renewals and chase pending documents. Advice stays with your team. Recruitment Candidate screening calls, interview scheduling and joining confirmations.
 
 ## Questions about application follow-up
 Can the agent collect documents or verify KYC on the call? +
@@ -4504,7 +4414,7 @@ Be careful with
 
 ## Education: common questions
 Can the agent speak Hindi and English on the same call? +
-Yes. Hindi, English and Hinglish are all in production. Tamil, Telugu, Marathi, Bengali and other regional languages are supported by the voice engines and are set up with you on request.
+Yes. A Hinglish agent handles callers who mix the two. Telleo also speaks 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 Will it replace my counsellors? +
 No. It makes the first call, asks the qualifying questions and books the demo. Your counsellors take the families who are ready to talk about admission, with the call summary in front of them.
@@ -4701,7 +4611,7 @@ URL: https://telleo.ai/industries/healthcare/
 Healthcare
 
 # AI calling for clinics, hospitals and diagnostic labs
-Front desks spend hours on calls that follow a script: booking, reminding, telling patients a report is ready. Telleo makes those calls in Hindi, English or Hinglish, and you script it to pass anything clinical to your staff.
+Front desks spend hours on calls that follow a script: booking, reminding, telling patients a report is ready. Telleo makes those calls in Hindi, English, Hinglish or a regional language, and you script it to pass anything clinical to your staff.
 Book a demo +91 80356 14126
 
 Sample call · Healthcare Telleo agent · transcript
@@ -4818,7 +4728,7 @@ Can patients reach the agent by calling us? +
 Yes, through the Telleo IVR. An IVR menu option on your Telleo line, for example 'press 2 to book an appointment', can hand the caller to the AI agent.
 
 Which languages can patients use? +
-Hindi, English and Hinglish are in production. Tamil, Telugu, Marathi, Bengali and other Indian languages are supported by the voice engines and set up with you on request.
+Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 Who can see what patients said? +
 Transcripts, summaries and captured answers are visible to staff who can open the call log, so keep call-log access to the people who need it. Recordings, when switched on, play there too, and full phone numbers can be restricted by role.
@@ -4845,7 +4755,7 @@ URL: https://telleo.ai/industries/lending/
 Lending
 
 # AI calling for NBFCs, digital lenders and loan DSAs
-Lending runs on follow-up calls: to new leads, to applicants who stopped halfway, to borrowers before an EMI is due. Telleo makes these calls in Hindi, English or Hinglish, politely and inside your calling hours, and passes anything that needs judgement to your team.
+Lending runs on follow-up calls: to new leads, to applicants who stopped halfway, to borrowers before an EMI is due. Telleo makes these calls in Hindi, English, Hinglish or a regional language, politely and inside your calling hours, and passes anything that needs judgement to your team.
 Book a demo +91 80356 14126
 
 Sample call · Lending Telleo agent · transcript
@@ -5240,7 +5150,7 @@ What if the customer does not pick up? +
 Unanswered calls retry with the gap and number of attempts you set. When retries run out, the order can go to a person or be marked unreachable for your team to decide.
 
 Which languages can it use? +
-Hindi, English and Hinglish are in production. Tamil, Telugu, Bengali and other regional languages are supported by the voice engines and set up with you on request.
+Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 ## Other industries
 Education Real estate Healthcare Lending Insurance Automotive Travel & hospitality Recruitment
@@ -5529,7 +5439,7 @@ Does it work with our hotel or travel software? +
 Not natively. Anything that can send or receive a webhook can connect: arrivals and enquiries in, outcomes out. CSV import works for everything else.
 
 Which languages can it speak? +
-English, Hindi and Hinglish are in production. Tamil, Telugu, Malayalam, Bengali and other Indian languages are supported by the voice engines and set up with you on request.
+English, Hindi and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 ## Other industries
 Education Real estate Healthcare Lending Insurance E-commerce & D2C Automotive Recruitment
@@ -5710,7 +5620,7 @@ Use Telleo for the first call to every new lead, reminders, retries and routine 
 ## Side by side
 | Telleo | An in-house telecalling team |
 
-Cost basis | Per minute of call. ₹3.49/min on the annual plan (₹29,999/year upfront, no monthly minimum) or ₹3.99/min on monthly plans. Prices exclude 18% GST. | Monthly salary plus incentives, hiring, training and supervision. Salary sites list average telecaller pay at about ₹16,000 to ₹17,500 a month (Indeed India, AmbitionBox). |
+Cost basis | Per minute of call: ₹3.99/min (₹3.49 on Enterprise), pay as you go, after a one-time ₹5,000 setup fee. No monthly minimum, and unanswered calls cost nothing. Prices exclude 18% GST. | Monthly salary plus incentives, hiring, training and supervision. Salary sites list average telecaller pay at about ₹16,000 to ₹17,500 a month (Indeed India, AmbitionBox). |
 Speed to a new lead | Can call a new lead within about 60 seconds of it arriving, through a workflow trigger. | Depends on who is free. Leads that arrive during a busy hour, after office hours or on a holiday wait. |
 Coverage | Works through every lead in a campaign, inside the calling windows you choose. | Limited by shifts, leave, breaks and how many people are on the floor that day. |
 Scaling up and down | Run a bulk campaign over a list, or call from a workflow. A daily call cap (default 500, configurable) keeps volume in check. | Adding capacity means hiring and training. Reducing it is slow. |
@@ -5720,7 +5630,7 @@ Relationships | Not a substitute for a named person the customer knows and trust
 Record keeping | Every AI call transcribed; recording can be switched on for every call. Disposition, summary, lead rating and the caller's answers saved on the call automatically. | Depends on each caller updating the CRM after every call. |
 Follow-up | Outcome rules assign, retry or stop. Meetings agreed on the call are booked. WhatsApp or email goes out when the caller said yes. | Manual reminders and callbacks, which are easy to miss when volume is high. |
 Quality review | A green, amber or red health verdict on every AI call. Human calls can also be transcribed and scored against your rubric, charged per minute of recording. | Usually a manager listening to a sample of calls. |
-Languages | Hindi, English and Hinglish in production. Nine more Indian languages set up with you on request. | Whatever languages your team speaks. |
+Languages | Hindi, English, Hinglish and 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. | Whatever languages your team speaks. |
 Best for | First calls, reminders, re-engagement of leads who have consented, and qualification at volume. | Closing, negotiation, escalations and key accounts. |
 
 ## Choose Telleo if…
@@ -5729,14 +5639,14 @@ Best for | First calls, reminders, re-engagement of leads who have consented, an
 - A big part of your team's day goes on unanswered calls, retries and reminders.
 - You want every call transcribed, summarised and logged without relying on manual notes.
 - Your lead volume rises and falls, and you don't want to hire for the peak.
-- The people you call speak Hindi, English or Hinglish.
+- The people you call speak Hindi, English, Hinglish or one of 9 regional Indian languages.
 
 ## Choose an in-house telecalling team if…
 
 - Your sale needs negotiation, custom pricing or long consultative conversations.
 - Customers expect a named relationship manager who knows their history.
 - Calls involve sensitive or emotional situations that need human judgement.
-- The people you call mainly speak a language Telleo does not yet run in production.
+- The people you call mainly speak a language outside the 12 Telleo supports.
 - Your call volume is small enough for one person to handle comfortably.
 
 ## Where a telecaller's time goes
@@ -5749,7 +5659,7 @@ Telleo can call a new lead within about 60 seconds of it arriving from a Meta le
 
 ## What each costs
 Salary sites give a rough guide. Indeed India lists an average of ₹16,310 a month for a caller, based on 1.9k salaries from job postings (updated 3 July 2026). AmbitionBox lists ₹2.1 lakh a year, about ₹17.5k a month, for a telecaller, based on 23.8k salaries. Pay varies by city, experience and company, and the full cost of a seat also includes incentives, hiring, training and supervision.
-Telleo is priced per minute of call. On the annual plan you pay ₹29,999 a year upfront and ₹3.49 a minute from the first minute, with no monthly minimum. Prices exclude 18% GST, and DLT/PE registration is ₹5,900 a year at actuals. It is not a like-for-like swap: an AI agent does not replace a good telecaller's judgement, but it can take the calls that do not need it.
+Telleo is priced per minute of call. You pay a one-time ₹5,000 setup fee, then ₹3.99 a minute as you go, with no monthly minimum. For comparison, ₹16,000 a month, about one telecaller's average salary, pays for about 4,000 minutes of AI calling. Prices exclude 18% GST, and DLT/PE registration is ₹5,900 a year at actuals. It is not a like-for-like swap: an AI agent does not replace a good telecaller's judgement, but it can take the calls that do not need it.
 
 ## How the two work together
 Telleo is built to sit next to a human team. Outcome rules assign a lead to a counsellor or sales rep on the outcomes you pick, workflow calls skip leads already assigned to a rep, and a live transfer can bring a person into the call.
@@ -5776,7 +5686,7 @@ Where do the salary figures come from? +
 Indeed India (an average of ₹16,310 a month for a caller, updated 3 July 2026) and AmbitionBox (an average of ₹2.1 lakh a year for a telecaller). We read both on 25 September 2026. Actual pay varies widely by city, experience and company.
 
 Which languages can the AI agent speak? +
-Hindi, English and Hinglish are in production. Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia are supported by the voice engines and set up with you on request.
+Hindi, English and Hinglish, plus 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 ## Sources
 Third-party facts on this page come from these public pages. Vendors change prices and features; check before you buy.
@@ -5812,12 +5722,12 @@ If the message is the same for everyone and needs no reply, such as an alert or 
 ## Side by side
 | Telleo | IVR menus and pre-recorded voice broadcasts |
 
-How the caller responds | Speaks normally in Hindi, English or Hinglish. Can interrupt, and a short "haan" or "okay" while the agent talks does not derail it. | Presses keys on a fixed menu. A broadcast plays a recording and usually expects no reply. |
+How the caller responds | Speaks normally in Hindi, English, Hinglish or a regional Indian language. Can interrupt, and a short "haan" or "okay" while the agent talks does not derail it. | Presses keys on a fixed menu. A broadcast plays a recording and usually expects no reply. |
 Personalisation | Uses the lead's name and the fields captured on their form. | Usually one recording or menu for everyone. |
 Questions off the menu | Answers within the brief you give it, and can transfer the call to a person mid-call. | Only the options on the menu. Anything else goes to a queue or a callback. |
 What gets captured | Outcome from your own list, a short summary, a 1 to 10 lead rating, the caller's answers, any callback request, and any agreed meeting time as an exact date and time. | Key presses and whether the call was answered. |
 What happens next | Assign to a rep, retry, stop, book the meeting, or send WhatsApp or email, automatically. | Depends on your setup. Often a report or a list for someone to work through. |
-Call length and cost | Billed per minute of call, from ₹3.49/min on the annual plan (excluding GST). A conversation lasts longer than a recording. | Calls are short because the message is fixed. Pricing varies by provider. |
+Call length and cost | Billed per minute of call, ₹3.99/min (excluding GST). A conversation lasts longer than a recording. | Calls are short because the message is fixed. Pricing varies by provider. |
 Setup | No-code builder: opening line, script, questions to ask and outcome list. A script can be drafted from a plain-language brief. | Record prompts and map each key press to an action or queue. |
 Changing the message | Edit the script and the next call uses it. Voice preview plays the exact voice that will go out. | Re-record the audio and update the menu tree. |
 Answering machines | Detects answering machines. A call where nobody really spoke is marked Incomplete, never Not interested. | Handling varies by system. |
@@ -5894,15 +5804,15 @@ Comparison
 # Telleo vs Ringg AI: an honest Ringg alternative
 Ringg AI and Telleo both build AI voice agents for Indian businesses. Ringg is a broad platform covering voice, chat, WhatsApp and web agents, with developer tools around them. Telleo is a voice agent built into a CRM that acts on every call outcome. We checked the Ringg facts below on its public website and docs on 25 September 2026. They may have changed since.
 The short answer
-Choose Ringg AI if you need many languages, channels beyond voice, developer APIs, published security certifications or on-prem deployment. Choose Telleo if you are a sales, admissions or service team calling in Hindi, English or Hinglish and want the CRM, follow-ups, human-call analysis and simple rupee per-minute pricing in one place, with an annual plan that has no monthly minimum.
+Choose Ringg AI if you need many languages, channels beyond voice, developer APIs, published security certifications or on-prem deployment. Choose Telleo if you are a sales, admissions or service team calling in Hindi, English, Hinglish or a regional Indian language and want the CRM, follow-ups, human-call analysis and simple rupee per-minute pricing in one place, with no monthly minimum.
 
 ## Side by side
 | Telleo | Ringg AI |
 
-Pricing model | Per-minute rate, billed in 30-second pulses. Monthly plans with a minimum, or an annual plan with no minimum. Telephony and analysis of AI calls included. | Published: usage-based, ₹6 per connected minute for voice agents, prorated by the second. Bundles STT, TTS, LLM, telephony and basic analytics. Pricing also involves a monthly minimum commitment; the amount is not published. |
-Entry price | Starter (trial plan, up to 3 months): ₹3,499/month minimum billing at ₹3.99/min. Annual: ₹29,999/year upfront, then ₹3.49/min from minute one, with the full CRM included. Starter and Pro do not include the CRM; Pro + CRM is ₹8,999/month. Prices exclude 18% GST. | Free credits on sign-up. Phone number ₹499 per month. Advanced analytics ₹2 per call. Their page notes final amounts may vary with exchange rates and taxes. |
+Pricing model | Per-minute rate, ₹3.99/min (₹3.49 on Enterprise), billed in 30-second pulses, after a one-time ₹5,000 setup fee. Pay as you go with no monthly minimum. Telephony and analysis of AI calls included. | Published: usage-based, ₹6 per connected minute for voice agents, prorated by the second. Bundles STT, TTS, LLM, telephony and basic analytics. Pricing also involves a monthly minimum commitment; the amount is not published. |
+Entry price | API: a one-time ₹5,000 setup fee, then ₹3.99/min, pay as you go with no monthly minimum; Enterprise ₹3.49/min. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST. | Free credits on sign-up. Phone number ₹499 per month. Advanced analytics ₹2 per call. Their page notes final amounts may vary with exchange rates and taxes. |
 Concurrency and volume | A daily call cap (default 500/day, configurable) and 30-second duplicate protection guard volume. | Per their pricing FAQ, five concurrent calls included, more in blocks of five for Rs 1,995 per block. Their docs list 10,000+ simultaneous calls as platform capacity. |
-Languages | Hindi, English and Hinglish in production. Nine more Indian languages set up with you on request. | Per their site, 20+ languages, including Hindi, English, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali and Gujarati, plus French, Spanish, Russian and Mandarin. |
+Languages | Hindi, English, Hinglish and 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. | Per their site, 20+ languages, including Hindi, English, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali and Gujarati, plus French, Spanish, Russian and Mandarin. |
 Channels | Voice calls, outbound and inbound (via an IVR option), with WhatsApp template and email sends from the CRM. | Voice, chat, WhatsApp agents, a web widget and browser agents. Chat and WhatsApp agents are ₹2 per 5-minute session. |
 Telephony | Included on Telleo's lines (Plivo). Optional dedicated AI line with your own caller ID. No SIMs, dialers or telecom contracts. | Ringg's telephony is included in the per-minute price, or bring your own: Plivo, Exotel, Twilio or SIP, with Ameyo and Ozonetel guides in their docs. An integration charge may apply. |
 CRM and follow-up | Built-in CRM: leads from Meta and Google lead forms, webhooks and CSV; round-robin assignment; rules to assign, retry or stop; meetings auto-booked; WhatsApp and email sent only when the caller agreed. | Integrations listed on their site include HubSpot, Google Sheets, Calendly, Shopify, Notion and Typeform, plus webhooks, an API and WhatsApp send tools during or after a call. |
@@ -5917,12 +5827,12 @@ Best for | Indian sales, admissions and service teams calling in Hindi, English 
 - Your calls are in Hindi, English or Hinglish, and you want everyday phone Hindi with correct gendered grammar and barge-in that a quick "haan" does not break.
 - You want lead capture, assignment, retries, bookings and WhatsApp or email follow-up in the same tool as the calls.
 - You want your human team's calls transcribed and scored, not only AI calls.
-- You prefer simple rupee pricing, with an annual plan that has no monthly minimum.
+- You prefer simple rupee pricing with no monthly minimum.
 - You want a plain health verdict on every AI call that tells you what went wrong.
 
 ## Choose Ringg AI if…
 
-- You need languages beyond the three Telleo runs in production, or international ones like French or Spanish.
+- You need languages beyond the 12 Indian languages Telleo supports, or international ones like French or Spanish.
 - You want chat, WhatsApp or website agents as well as voice.
 - Your team wants an MCP server, SDKs or mobile widgets.
 - Your procurement needs published certifications such as SOC 2 Type II or ISO 27001, or on-prem deployment.
@@ -5935,7 +5845,7 @@ We read Ringg's homepage, pricing page and documentation on 25 September 2026. V
 
 ## Pricing compared
 Ringg publishes ₹6 per connected minute for voice agents, prorated by the second, with STT, TTS, LLM, telephony and basic analytics bundled. A phone number is ₹499 a month, advanced analytics is ₹2 per call, and five concurrent calls are included. Their FAQ says pricing is based on usage and a monthly minimum commitment; the minimum is not stated.
-Telleo's annual plan is ₹29,999 a year upfront, then ₹3.49 a minute from the first minute, with no monthly minimum. Monthly plans bill at ₹3.99 a minute, with a minimum of ₹3,499 (Starter, a trial plan for up to 3 months) or ₹6,999 (Pro). Telleo bills in 30-second pulses at the per-minute rate, and prices exclude 18% GST. Which works out cheaper depends on your call lengths and volume, so compare on your own pattern.
+Telleo charges a one-time ₹5,000 setup fee, then ₹3.99 a minute, pay as you go, with no monthly minimum and nothing for unanswered calls. Telleo bills in 30-second pulses, and prices exclude 18% GST. Which works out cheaper depends on your call lengths and volume, so compare on your own pattern.
 
 ## Where Telleo is different
 Telleo's work has gone into Hindi and Hinglish phone calls. The caller can interrupt, and a short "haan" or "okay" does not derail the agent. It never repeats a sentence, does not parrot answers back, and its first-person Hindi verbs match the voice's gender.
@@ -5950,10 +5860,10 @@ Book a demo
 
 ## Questions
 Is Telleo cheaper than Ringg AI? +
-On published per-minute rates, Telleo's ₹3.49 to ₹3.99 a minute (excluding GST) is lower than Ringg's ₹6 per connected minute. But Ringg prorates by the second while Telleo bills in 30-second pulses, Ringg has a monthly minimum whose amount is not published, Telleo's monthly plans have a ₹3,499 or ₹6,999 minimum, and Telleo's annual plan has a ₹29,999 upfront fee. Compare on your own call volume and call lengths.
+On published per-minute rates, Telleo's ₹3.99 a minute (excluding GST) is lower than Ringg's ₹6 per connected minute. But Ringg prorates by the second while Telleo bills in 30-second pulses, Ringg has a monthly minimum whose amount is not published, and Telleo charges a one-time ₹5,000 setup fee. Compare on your own call volume and call lengths.
 
 Does Ringg AI support Hindi? +
-Yes. Ringg's site lists Hindi among its 20+ languages. Telleo runs Hindi, English and Hinglish in production.
+Yes. Ringg's site lists Hindi among its 20+ languages. Telleo speaks Hindi, English, Hinglish and 9 regional Indian languages.
 
 Can I use my own telephony provider? +
 Ringg supports bring-your-own telephony with Plivo, Exotel, Twilio and SIP. Telleo includes telephony on its own lines, with an optional dedicated AI line on your own Plivo sub-account. Your human team can stay on Airtel IQ or Exotel.
@@ -6006,10 +5916,10 @@ Pick Vomyra if you make a lot of calls to Indian numbers and want a flat monthly
 ## Side by side
 | Telleo | Vomyra |
 
-Pricing model | Metered: per-minute rate, billed in 30-second pulses. Monthly plans with a minimum, or an annual plan with no minimum. | Published: a trial, a metered Developer plan, and Unlimited plans with no per-minute charge. Unlimited covers Indian-number calls within TRAI-permitted hours, under a fair-use policy with an eight-hour daily window. Per-second billing on every plan. Prices shown are on an annual plan. |
-Entry price | Starter (trial plan, up to 3 months): ₹3,499/month minimum billing at ₹3.99/min. Annual: ₹29,999/year upfront, then ₹3.49/min, with the full CRM included. Starter and Pro do not include the CRM; Pro + CRM is ₹8,999/month. Prices exclude 18% GST. | ₹599 for a 7-day trial with 500 credits. Developer ₹15,000/month with 2,500 minutes. Unlimited Solo ₹19,999/month, Team ₹39,999/month, Business ₹79,999/month. Concurrency 2, 2, 6 and 15 calls respectively. |
+Pricing model | Metered: ₹3.99/min (₹3.49 on Enterprise), billed in 30-second pulses, after a one-time ₹5,000 setup fee. No monthly minimum. | Published: a trial, a metered Developer plan, and Unlimited plans with no per-minute charge. Unlimited covers Indian-number calls within TRAI-permitted hours, under a fair-use policy with an eight-hour daily window. Per-second billing on every plan. Prices shown are on an annual plan. |
+Entry price | API: a one-time ₹5,000 setup fee, then ₹3.99/min, pay as you go with no monthly minimum; Enterprise ₹3.49/min. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST. | ₹599 for a 7-day trial with 500 credits. Developer ₹15,000/month with 2,500 minutes. Unlimited Solo ₹19,999/month, Team ₹39,999/month, Business ₹79,999/month. Concurrency 2, 2, 6 and 15 calls respectively. |
 Setup | No-code agent builder. Draft a script from a plain-language brief, or start from a use-case template (education-first today). | No-code. Per their site, you give your website URL and their setup agent builds a team of AI agents. |
-Languages | Hindi, English and Hinglish in production. Nine more Indian languages set up with you on request. | Per their site, 70+ languages. Their docs name Hindi, Tamil, Telugu, Kannada, Bengali, Marathi, Gujarati and Indian English, with Hinglish code-switching. |
+Languages | Hindi, English, Hinglish and 9 regional languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia. | Per their site, 70+ languages. Their docs name Hindi, Tamil, Telugu, Kannada, Bengali, Marathi, Gujarati and Indian English, with Hinglish code-switching. |
 Phone numbers and telephony | Included on Telleo's lines (Plivo). Optional dedicated AI line with your own caller ID. | Managed Indian mobile-series numbers (98 and 94), or bring your own carrier over SIP, such as Plivo, Twilio or Telnyx. Their integrations page also lists Exotel, Ozonetel and DialShree. |
 Voices and models | 80+ male and female voices across 7 speech engines, picked for Indian phone calls. Voice preview plays the exact voice before calls go out. | Choice of models including AWS Nova 2 Sonic, OpenAI GPT Realtime, Azure Voice Live, ElevenLabs and Cartesia. Voice cloning included from Unlimited Solo. |
 Channels | Phone calls, outbound and inbound (via an IVR option), plus WhatsApp template and email sends. | Phone calls, WhatsApp voice calls (per their docs), browser test calls and WhatsApp follow-up messages. |
@@ -6031,14 +5941,14 @@ Best for | Teams with modest or seasonal volume who want calling, CRM and follow
 
 - You make enough calls to Indian numbers that a flat unlimited plan beats per-minute pricing.
 - You want mobile-series (98/94) caller IDs, voice cloning or a choice of frontier speech models.
-- You need more languages than Telleo runs in production.
+- You need more languages than the 12 Indian languages Telleo supports.
 - You want to resell voice agents under your own brand. Vomyra includes white-label access on its Business plan.
 - You need an MCP server or ready integrations with Zoho CRM, HubSpot or Salesforce.
 - You want per-second billing.
 
 ## Two different pricing bets
 Vomyra's headline offer is unlimited calling: Unlimited Solo is ₹19,999 a month for one agent and two concurrent calls, covering Indian numbers within TRAI-permitted hours under a fair-use policy with an eight-hour daily window. Its pricing page says prices shown are on an annual plan.
-Telleo charges per minute. The annual plan is ₹29,999 a year upfront, then ₹3.49 a minute with no monthly minimum, so a quiet month costs nothing in usage. Comparing list prices as published, Telleo's annual plan costs less than Unlimited Solo until you use about 5,000 minutes a month. Above that, a flat plan starts to win. Telleo's prices exclude 18% GST; Vomyra's pricing page does not say either way.
+Telleo charges per minute: ₹3.99 a minute after a one-time ₹5,000 setup fee, with no monthly minimum, so a quiet month costs only the minutes used. Comparing list prices as published, Telleo costs less than Unlimited Solo until you use about 5,000 minutes a month. Above that, a flat plan starts to win. Telleo's prices exclude 18% GST; Vomyra's pricing page does not say either way.
 
 ## Where Vomyra is stronger
 Vomyra offers things Telleo does not: Indian mobile-series numbers, voice cloning, a choice of speech-to-speech models, 70+ languages, an MCP server, white-label resale, and ready connectors for Zoho CRM, HubSpot and Salesforce. It also names customers on its site, including Bikanervala, Balmer Lawrie and ANI.
@@ -6053,7 +5963,7 @@ Book a demo
 
 ## Questions
 Is Vomyra's unlimited plan cheaper than Telleo? +
-It depends on volume. Comparing list prices as published, Telleo's annual plan (₹29,999 a year plus ₹3.49 a minute) costs less than Vomyra's Unlimited Solo (₹19,999 a month, shown on an annual plan) until you use about 5,000 minutes a month. Above that, the unlimited plan works out cheaper, within its fair-use terms and two-call concurrency.
+It depends on volume. Comparing list prices as published, Telleo (₹3.99 a minute after a one-time ₹5,000 setup fee) costs less than Vomyra's Unlimited Solo (₹19,999 a month, shown on an annual plan) until you use about 5,000 minutes a month. Above that, the unlimited plan works out cheaper, within its fair-use terms and two-call concurrency.
 
 What does "unlimited" cover on Vomyra? +
 Per Vomyra's pricing page, unlimited plans cover calling to Indian numbers within TRAI-permitted hours, under a fair-use policy with an eight-hour daily calling window. Concurrency is capped at 2, 6 or 15 calls by plan, and international calls are billed per second.
@@ -6111,8 +6021,8 @@ Build your own if voice AI is part of your product, you have engineers to own it
 | Telleo | Building your own agent on Vapi, Retell AI, Pipecat or LiveKit |
 
 What you get | A finished product: agent builder, telephony, CRM, follow-up automation and call analysis. | Building blocks. Vapi and Retell host the voice pipeline; Pipecat and LiveKit Agents are open-source frameworks you run yourself. |
-Pricing model | A per-minute rate in rupees that includes telephony: ₹3.49/min on the annual plan, ₹3.99/min on monthly plans. Excludes 18% GST. | In US dollars and in parts. Vapi: $0.05/min hosting, with models passed through at cost, plus telephony. Retell: $0.07 to $0.31/min for voice agents, depending on the LLM and voice chosen. |
-Entry cost | Starter ₹3,499/month minimum billing (a trial plan, up to 3 months), Pro ₹6,999/month, or ₹29,999/year on the annual plan. The full CRM and workflow automations come with the annual plan, or with Pro + CRM at ₹8,999/month. | Vapi: $0 to start with $5 free credits; support packages from $29/month. Retell: $10 free credits and 20 free concurrent calls. Pipecat and LiveKit Agents: free and open source. |
+Pricing model | A per-minute rate in rupees that includes telephony: ₹3.99/min, pay as you go, or ₹3.49/min on Enterprise. Excludes 18% GST. | In US dollars and in parts. Vapi: $0.05/min hosting, with models passed through at cost, plus telephony. Retell: $0.07 to $0.31/min for voice agents, depending on the LLM and voice chosen. |
+Entry cost | A one-time ₹5,000 setup fee for the API, then pay-as-you-go credits with no monthly minimum. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. | Vapi: $0 to start with $5 free credits; support packages from $29/month. Retell: $10 free credits and 20 free concurrent calls. Pipecat and LiveKit Agents: free and open source. |
 Engineering effort | No code. Opening line, script, questions, outcomes and handoff numbers are set in a form. | Engineers write prompts, tools and webhooks. With a framework you also run hosting, scaling and monitoring. |
 Telephony | Included on Telleo's lines (Plivo). No SIMs, dialers or telecom contracts. | You choose the carrier and numbers. Vapi lists its own telephony/SIP as free and Twilio, Vonage and Telnyx transport fees; Retell lists Twilio and Telnyx rates by country, including India. |
 Hindi and Hinglish | In production, with the tuning done: barge-in on phone lines, no repeated sentences, no parroting, gendered Hindi grammar, phone numbers read digit by digit. | Depends on the speech-to-text, LLM and voice you pick. Interruptions, fillers like "haan" and Hindi grammar are yours to tune and test. |
@@ -6136,7 +6046,7 @@ Best for | Sales, admissions and service teams that want results from calling, n
 - You need custom tools during the call, or the voice pipeline wired deep into your own systems.
 - You want to choose specific models, voices or carriers, or host everything yourself.
 - You need compliance options such as HIPAA agreements that a platform publishes.
-- You need languages Telleo does not yet run in production.
+- You need languages beyond the 12 Indian languages Telleo supports.
 
 ## What building your own involves
 A phone agent needs speech-to-text, a language model, text-to-speech, telephony, turn-taking, hosting, and somewhere for results to go. Vapi and Retell AI host the real-time pipeline and let you choose the providers. Pipecat (BSD-2 licence, maintained by Daily) and LiveKit Agents (Apache 2.0) are open-source frameworks; you run the servers yourself, or use a hosted option such as Pipecat Cloud for Pipecat or LiveKit Cloud for LiveKit Agents.
@@ -6144,7 +6054,7 @@ In every case your team still writes the prompts, connects your data, picks a ca
 
 ## What it costs
 Vapi charges $0.05 a minute for hosting, with speech and model costs passed through at cost and telephony on top. Its pricing calculator's default example puts 1,000 minutes at $82 to $129 a month. Retell publishes $0.07 to $0.31 a minute for voice agents, $10 in free credits, $2 a month per phone number, and 20 free concurrent calls, then $8 per extra concurrent call per month.
-Pipecat and LiveKit Agents are free to use, but you pay for the AI services, telephony and servers, plus the engineering time to run them. Telleo's rate of ₹3.49 a minute on the annual plan includes telephony and analysis of AI calls, and excludes GST.
+Pipecat and LiveKit Agents are free to use, but you pay for the AI services, telephony and servers, plus the engineering time to run them. Telleo's rate of ₹3.99 a minute (₹3.49 on Enterprise) includes telephony and analysis of AI calls, and excludes GST.
 
 ## The part that takes longest
 A first working agent is quick on any of these tools. Pipecat's quickstart promises a first bot in five minutes, and Retell says you can go live in minutes. Making it hold up on real Indian phone lines is the long part: callers interrupt, say "haan" mid-sentence, go silent, or hand the phone to someone else.
@@ -6911,7 +6821,7 @@ Can AI calling replace an admissions counsellor? +
 Use it for a defined first conversation and routine follow-up. Keep academic advice, eligibility exceptions, fee negotiations and final admission decisions with your team. A useful handoff gives the counsellor the parent's question and the information already collected.
 
 Can Telleo make admissions calls in Hindi and Hinglish? +
-Hindi, English and Hinglish are in production. Other regional languages supported by the voice engines are set up with customers on request. Test your institute's course names and local place names on a real phone call before launch.
+Yes. Telleo speaks Hindi, English and Hinglish, plus 9 regional languages including Tamil, Telugu, Marathi and Bengali. Test your institute's course names and local place names on a real phone call before launch.
 
 Will the AI call back at the exact time a parent requests? +
 Telleo marks the call as a callback request, with the parent's words in the transcript. It does not automatically redial at that requested time. Assign a person to manage time-specific callbacks; a confirmed counselling meeting is a separate booking workflow.
@@ -7333,7 +7243,7 @@ Define what the agent should do when it cannot hear the caller, lacks the answer
 - Review the transcript, outcome and any booking or message the agent says it completed.
 Review misunderstood requests and failed transfers after launch. A connected inbound call is not necessarily a resolved enquiry. Use the call-quality guide to combine technical checks with a review of whether the caller got help.
 Where Telleo fits
-Telleo supports inbound AI on its calling numbers, configured human handoffs and Hindi, English and Hinglish conversations. Explore the AI receptionist workflow and agent builder to scope your first call flow.
+Telleo supports inbound AI on its calling numbers, configured human handoffs and conversations in Hindi, English, Hinglish and 9 regional Indian languages. Explore the AI receptionist workflow and agent builder to scope your first call flow.
 
 Book a demo
 
@@ -7649,9 +7559,9 @@ Pick one narrow call type (“call new website enquiries and book a counselling 
 
 ## How Telleo helps teams turn calls into next steps
 Where Telleo fits
-Telleo is an AI voice agent platform built for Indian businesses. New leads from Meta and Google lead forms, your website (by webhook) or an uploaded list can be called within about 60 seconds, inside the calling hours you set. Agents speak Hindi, English and Hinglish in production today; other Indian languages are set up with customers on request.
+Telleo is an AI voice agent platform built for Indian businesses. New leads from Meta and Google lead forms, your website (by webhook) or an uploaded list can be called within about 60 seconds, inside the calling hours you set. Agents speak Hindi, English, Hinglish and 9 regional Indian languages.
 You write the questions every call must answer and your own outcome list in a no-code builder. After each call Telleo records the outcome, a summary, the answers and a 1–10 lead rating, then acts on it: books the meeting on your booking page when a time was agreed, transfers hot leads live to your team, sends approved WhatsApp templates or email, retries unanswered workflow calls, and passes everything to your systems through webhooks and a REST API. Every AI call gets a transcript and a green, amber or red health check. Phone lines are included.
-Pricing starts at ₹3.49 a minute on the annual plan (CRM included) or ₹3.99 a minute on monthly plans, excluding GST; see pricing , how it works , use cases and industries . The quickest test is a real call: dial +91 80356 14126 and talk to an agent.
+API calling is ₹3.99 a minute after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), with no monthly minimum, excluding GST; see pricing , how it works , use cases and industries . The quickest test is a real call: dial +91 80356 14126 and talk to an agent.
 
 Book a demo
 
@@ -7668,7 +7578,7 @@ Is an AI voice agent the same as a chatbot? +
 No. A chatbot works in text, in a chat window, and the user can take as long as they like to reply. An AI voice agent works on an ordinary phone call: it has to understand speech over a phone line, reply within the length of a natural pause, and cope with interruptions and silence. Most voice agents also have a narrower job than a chatbot, such as qualifying a lead or confirming an appointment.
 
 Can an AI voice agent speak Hindi and Hinglish? +
-Many can, but quality varies a lot between vendors and voices. Ask which languages run in production today, not which ones the speech engine supports on paper, and test with your own leads’ accents. Telleo’s agents speak Hindi, English and Hinglish in production; other Indian languages are set up with customers on request.
+Many can, but quality varies a lot between vendors and voices. Ask which languages run in production today, not which ones the speech engine supports on paper, and test with your own leads’ accents. Telleo’s agents speak Hindi, English, Hinglish and 9 regional Indian languages: Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
 
 Can an AI voice agent book appointments and update a CRM? +
 Yes, if it is connected to a calendar or booking page and to your CRM. The agent agrees a specific day and time with the caller, books the slot, and writes the outcome, the answers it collected and a summary to the lead record. With Telleo, a meeting is booked on your booking page when a time was agreed, results are saved in Telleo’s CRM, and any other system can receive them by webhook or the Telleo API.
@@ -7744,7 +7654,7 @@ This guide explains the pricing models, what actually goes into a minute of AI c
 Model | How it works | Public example | Watch for |
 
 Bundled per minute | One rate covers speech recognition, the AI model, the voice and the phone line. | Ringg: ₹6 per connected minute, including speech-to-text, text-to-speech, the language model and telephony. Phone number ₹499 a month. | Ringg’s FAQ says pricing is based on usage and a monthly minimum commitment; the amount is not listed. |
-Per minute with a minimum or platform fee | A per-minute rate, plus a monthly minimum or yearly fee. | Telleo: ₹3.99 a minute with a ₹3,499 or ₹6,999 monthly minimum, or ₹29,999 a year plus ₹3.49 a minute. Vapi: $0.05 a minute hosting fee plus model costs; its Pro package has a $999 monthly minimum. | Whether unused minimum is lost at month end, and what the platform fee includes. |
+Per minute with a minimum, setup or platform fee | A per-minute rate, plus a monthly minimum, a one-time setup fee or a platform fee. | Telleo: ₹3.99 a minute after a one-time ₹5,000 setup fee, with no monthly minimum; ₹3.49 a minute on Enterprise. Vapi: $0.05 a minute hosting fee plus model costs; its Pro package has a $999 monthly minimum. | Whether unused minimum is lost at month end, and what the platform fee includes. |
 Component pricing | You pay separately for the platform, speech-to-text, the language model, the voice and telephony. | Retell: $0.07 to $0.31 a minute pay-as-you-go, built from $0.055 voice infrastructure plus voice, model and telephony choices. Vapi passes model costs through at cost. | Dollar billing, forex charges, and whether Indian numbers and telephony are available. |
 Monthly bundle or “unlimited” | A fixed monthly fee for a set number of minutes, or for unlimited minutes under fair use. | Vomyra: Developer ₹15,000 a month with 2,500 minutes; Unlimited Solo ₹19,999 a month. Prices shown are for annual plans. | Fair-use rules, calling windows and the cap on simultaneous calls. |
 
@@ -7779,11 +7689,11 @@ If the agent sends a WhatsApp after the call, that message is usually a template
 
 ### Billing pulses
 A pulse is the smallest unit you are billed for. Take one call that lasts 2 minutes 5 seconds:
-Billing unit | Minutes billed | At ₹4 a minute |
+Billing unit | Minutes billed | At ₹3.99 a minute |
 
-Per second | 2.08 | ₹8.33 |
-30-second pulse | 2.5 | ₹10 |
-Per minute, rounded up | 3 | ₹12 |
+Per second | 2.08 | ₹8.31 |
+30-second pulse | 2.5 | ₹9.98 |
+Per minute, rounded up | 3 | ₹11.97 |
 
 On that call, per-minute billing costs 44% more than per-second billing. Plivo bills Indian telephony in 30-second pulses; Retell tracks calls to the nearest second; Vomyra bills per second. Across thousands of short calls, the billing unit can matter as much as the rate.
 
@@ -7804,28 +7714,28 @@ Here is the full arithmetic using Telleo’s public prices, because we know exac
 The business: a coaching institute gets 1,500 new enquiries a month and calls every one, with retries for unanswered numbers.
 
 - 1,000 leads are reached across all attempts. Assume each conversation lasts 2 minutes 40 seconds; Telleo bills in 30-second pulses, so each bills as 3 minutes (six pulses). That is 3,000 minutes.
-- 300 more calls reach voicemail or are cut short. To be safe, we assume each bills as 1 minute: 300 minutes.
+- 300 more calls reach voicemail or are cut short. To be safe, we assume each bills as 1 minute (two pulses): 300 minutes.
 - Total: 3,300 billable minutes.
 
-### Example A: a steady month on the Pro plan
+### Example A: a steady busy month
 Line | Arithmetic | Amount |
 
-First 1,750 minutes | 1,750 × ₹3.99 | ₹6,982.50 |
-Minutes beyond 1,750 | 1,550 × ₹3.49 | ₹5,409.50 |
-Usage (above the ₹6,999 minimum, so the minimum does not apply) | | ₹12,392.00 |
-GST at 18% | ₹12,392 × 0.18 | ₹2,230.56 |
-Total for the month | | ₹14,622.56 |
+Calling minutes | 3,300 × ₹3.99 | ₹13,167.00 |
+GST at 18% | ₹13,167 × 0.18 | ₹2,370.06 |
+Total for the month | | ₹15,537.06 |
 
-That is about ₹12.39 per lead reached before GST (₹12,392 ÷ 1,000). DLT registration is on top, once a year. If you are comparing with a per-second vendor, use the actual talk time instead: 1,000 calls of 160 seconds plus 300 calls of about 15 seconds is roughly 2,742 minutes, so per-minute rounding adds about 20% here.
+That is ₹13.17 per lead reached before GST (₹13,167 ÷ 1,000). The one-time ₹5,000 setup fee is added in the first month only, and DLT registration is on top, once a year. If you are comparing with a per-second vendor, use the actual talk time instead: 1,000 calls of 160 seconds plus 300 calls of about 15 seconds is roughly 2,742 minutes, so 30-second rounding adds about 20% here.
 
-### Example B: a seasonal year, Pro vs Annual
+### Example B: a seasonal year
 If your calling is seasonal, the picture changes. Say the same institute has four busy months at 3,300 minutes and eight quiet months at 300 minutes.
-Plan | Arithmetic | Year total |
+Line | Arithmetic | Amount |
 
-Pro, monthly | 4 × ₹12,392 busy months + 8 × ₹6,999 minimum (300 × ₹3.99 = ₹1,197, below the minimum) | ₹1,05,560 |
-Annual | ₹29,999 upfront + 15,600 minutes × ₹3.49 (₹54,444) | ₹84,443 |
+One-time setup | | ₹5,000 |
+Busy months | 4 × 3,300 minutes × ₹3.99 | ₹52,668 |
+Quiet months | 8 × 300 minutes × ₹3.99 | ₹9,576 |
+First year, before GST | | ₹67,244 |
 
-The annual plan is ₹21,117 cheaper over the year, before GST, because quiet months cost nothing beyond the minutes used. With steady, high volume the gap closes: both plans charge ₹3.49 for every minute past 1,750, so at 3,300 minutes every month the annual plan works out to about ₹14,017 a month with the upfront fee spread over twelve months, against ₹12,392 on Pro. Check what each plan includes on the pricing page before you choose.
+With no monthly minimum, a quiet month costs only the minutes used: ₹1,197 here. The setup fee does not repeat, so the same calling pattern costs ₹62,244 in the second year. On a plan with a monthly minimum, each quiet month would cost the minimum instead, so price your quiet months on every quote. Details are on the pricing page .
 
 ## How to compare two quotes
 
@@ -7845,7 +7755,7 @@ How are ring-outs, busy and voicemail billed? Is unused minimum carried forward?
 Run a small paid pilot and compare the real invoice with your estimate. Differences point straight at the terms you misunderstood.
 
 Where Telleo fits
-Telleo prices in rupees, per minute. Starter is ₹3,499 a month minimum at ₹3.99 a minute (a trial plan for up to three months); Pro is ₹6,999 a month minimum at ₹3.99, with ₹3.49 a minute beyond 1,750 minutes; Pro + CRM is ₹8,999 a month with no annual lock-in; the Annual plan is ₹29,999 a year with ₹3.49 a minute from the first minute and no minimum. All prices exclude 18% GST.
+Telleo prices in rupees. API calling has a one-time ₹5,000 setup fee, then you pay as you go at ₹3.99 a minute, billed in 30-second pulses. There is no monthly minimum, and unanswered calls cost nothing. Higher volumes get ₹3.49 a minute on Enterprise. All prices exclude 18% GST.
 Phone lines are included, analysis of every AI call is included at no extra charge, and calls stop when your balance runs out, so a bill cannot run away overnight. Details are on the pricing page .
 
 Book a demo
@@ -7864,10 +7774,10 @@ Book a demo
 
 ## Frequently asked questions
 What does AI calling cost per minute in India? +
-On public pages checked on 25 September 2026, India-priced rates ranged from ₹3.49 to ₹6 a minute as listed (Telleo ₹3.49–₹3.99 excluding GST; Ringg ₹6 per connected minute, with tax treatment not stated). Monthly minimums, phone numbers and billing units change the real figure, so model your own call profile.
+On public pages checked on 25 September 2026, India-priced rates ranged from ₹3.49 to ₹6 a minute as listed (Telleo ₹3.99 excluding GST after a one-time ₹5,000 setup fee, ₹3.49 on Enterprise; Ringg ₹6 per connected minute, with tax treatment not stated). Setup fees, monthly minimums, phone numbers and billing units change the real figure, so model your own call profile.
 
 Are unanswered calls charged? +
-It depends on the vendor. Ask each one how it bills calls that ring out, are busy, or are picked up by voicemail, and whether a connected call has a minimum charge. Ringg, for example, prices per connected minute.
+It depends on the vendor. Ask each one how it bills calls that ring out, are busy, or are picked up by voicemail, and whether a connected call has a minimum charge. Ringg, for example, prices per connected minute; Telleo does not charge for unanswered calls.
 
 Is “unlimited” AI calling really unlimited? +
 Not in practice. Unlimited plans come with a fair-use policy, a daily calling window and a cap on simultaneous calls. Multiply concurrent calls by hours in the window to get the real ceiling on minutes.
@@ -8345,7 +8255,7 @@ Do not call | Incomplete
 Read the script aloud, then call the agent yourself and be a difficult caller: interrupt, go silent, answer two questions at once, say “kal shaam”. After launch, check the first 30 to 50 calls for wrong dispositions and the turn where callers drop off. For how the pieces work on a live call, see what an AI voice agent is .
 Where Telleo fits
 In Telleo’s no-code agent builder , the parts of this guide map to its fields: opening line, persona and script (which holds the role, the questions to ask, facts, objection answers, handoff rules, closing and never list), extraction questions (what the post-call analysis pulls out; the live agent asks what is in the script), dispositions, handoff numbers, maximum call length and booking page. The agent knows the lead’s name and form fields through placeholders like {{leadName}}.
-AI-assisted scripting can draft a script from a plain-language brief, score it against a live-call rubric, apply suggested fixes, and revise it from real post-call feedback. Agents speak Hindi, English and Hinglish in production, with Hindi written in Devanagari and English business words kept in English. See the voices and languages .
+AI-assisted scripting can draft a script from a plain-language brief, score it against a live-call rubric, apply suggested fixes, and revise it from real post-call feedback. Agents speak Hindi, English, Hinglish and 9 regional Indian languages, with Hindi written in Devanagari and English business words kept in English. See the voices and languages .
 
 Book a demo
 
@@ -8743,7 +8653,7 @@ Call on speakerphone from a noisy street. When it can’t hear you, does it reco
 A score of 16 or more out of 20 on both runs means the agent is ready for a pilot with real leads. Anything below that needs fixing before your customers hear it. Whatever the score, listen to the recordings afterwards. Things you missed live are obvious on replay.
 Where Telleo fits
 Telleo’s agents are built for these problems. Hindi is written in Devanagari with English business words in English. First-person verbs match the voice’s gender. When the caller’s gender is unknown, the agent says “<name> ji” instead of guessing. It speaks everyday phone Hindi. A short “haan”, “achha”, “okay” or “hello” while the agent is talking doesn’t derail it, and the “yes” still counts. Numbers are spoken as words and phone numbers digit by digit.
-You can hear any of the 80+ voices across 7 speech engines before you choose (see voices and languages ). Hindi, English and Hinglish are in production. Other Indian languages are set up on request. Run the test above on our live line: +91 80356 14126.
+You can hear any of the 80+ voices across 7 speech engines before you choose (see voices and languages ). Agents speak Hindi, English and Hinglish, plus 9 regional Indian languages. Run the test above on our live line: +91 80356 14126.
 
 Book a demo
 
@@ -8899,7 +8809,7 @@ Score each answer 0, 1 or 2. Ask for evidence, not adjectives.# | Question | A g
 20 | Pilot metric and exit? | Agreed metric, export, notice terms | Lock-in with no export |
 
 Where Telleo fits
-Our own answers, briefly. You can call a live Telleo agent now on +91 80356 14126. Telephony is included. Billing is in 30-second pulses at a per-minute rate, from ₹3.49 a minute, with plan minimums on the monthly plans and none on the annual plan. DLT registration is ₹5,900 a year at actuals. Post-call analysis of AI calls is free. The full table is on the pricing page .
+Our own answers, briefly. You can call a live Telleo agent now on +91 80356 14126. Telephony is included. Billing is in 30-second pulses at ₹3.99 a minute (₹3.49 on Enterprise), after a one-time ₹5,000 setup fee, with no monthly minimum and nothing charged for unanswered calls. DLT registration is ₹5,900 a year at actuals. Post-call analysis of AI calls is free. The full table is on the pricing page .
 Leads come in from Meta and Google lead forms, CSV and anything that can send a webhook, and outcomes can go out by webhook. We don’t have native integrations with third-party CRMs. Every AI call has a transcript, an outcome from your own list and a green, amber or red health verdict. Health verdicts and diagnostics are admin-only, and full phone numbers can be restricted by role. Ask us all 20 questions. See also our security page .
 
 Book a demo

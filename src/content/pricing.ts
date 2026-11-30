@@ -1,11 +1,9 @@
 /**
- * Public price list. Mirrors vacademy.io/voice (Sept 2026) — change both together.
- * All prices exclude 18% GST.
+ * Public price list. All prices exclude 18% GST.
  *
- * Telleo is sold two ways (docs/PRODUCT_FACTS.md §12). These plans are the API plans. The Dashboard
- * plans are Evalezy's, kept in the platform database and read live (lib/productOffer.ts).
- * `buyKey` is the plan's id in the app (product.telleo plans in the platform database): keep them equal,
- * or the Buy button opens the wrong checkout. An API plan's id starts with "api-".
+ * Telleo is sold two ways (docs/PRODUCT_FACTS.md §12). These are the API plans: a one-time setup fee,
+ * then ₹3.99 a minute; Enterprise ₹3.49 a minute (owner, 2026-11-30). The Dashboard plans are Evalezy's, kept in the platform database and
+ * read live (lib/productOffer.ts). `buyKey` is a plan's id in the app; the API plan has none (sales-led setup).
  */
 export type Track = "dashboard" | "api";
 
@@ -25,75 +23,46 @@ export interface Plan {
   footnote?: string;
 }
 
+/** API pricing (owner, 2026-11-30): a one-time setup fee, then pay as you go per minute. */
+export const API_SETUP_FEE = 5000;
+/** API rate per minute of AI calling, in rupees. */
+export const API_RATE_PER_MIN = 3.99;
+/** Enterprise (volume) rate per minute, in rupees. */
+export const ENTERPRISE_RATE_PER_MIN = 3.49;
+
 export const PLANS: Plan[] = [
   {
-    key: "starter",
-    buyKey: "api-starter",
-    name: "Starter",
-    price: "₹3,499",
-    cadence: "/month minimum billing",
+    key: "api",
+    name: "API",
+    price: "₹5,000",
+    cadence: "one-time setup",
     rate: "₹3.99/min",
-    rateNote: "About 875 minutes covered",
-    blurb: "Try AI calling on one list or one campaign before you scale.",
+    rateNote: "Pay as you go · no monthly minimum",
+    blurb: "Place AI calls from your own CRM, app or website. Pay once to set up, then only for the minutes you use.",
     features: [
-      "AI voice agents, outbound and inbound",
+      "API keys and signed webhooks",
+      "Single calls or batches of up to 1,000",
       "Telephony included, no SIMs or dialers",
-      "Lead import and export",
-      "Recordings, transcripts and call history",
-      "Call analysis on every AI call",
-    ],
-    cta: "Start with Starter",
-    footnote: "Entry plan, up to 3 months",
-  },
-  {
-    key: "pro",
-    buyKey: "api-pro",
-    name: "Pro",
-    price: "₹6,999",
-    cadence: "/month minimum billing",
-    rate: "₹3.99/min",
-    rateNote: "About 1,750 minutes covered · ₹3.49/min beyond",
-    blurb: "For teams running AI calls every day alongside human callers.",
-    features: [
-      "Everything in Starter",
-      "Direct click-to-call for your team",
-      "Full voice dashboard",
-      "Advanced call controls",
-      "Volume rate beyond 1,750 minutes",
-    ],
-    cta: "Choose Pro",
-  },
-  {
-    key: "annual",
-    buyKey: "api-annual",
-    name: "Annual",
-    price: "₹29,999",
-    cadence: "/year, paid upfront",
-    rate: "₹3.49/min",
-    rateNote: "Flat from the first minute · no monthly minimum",
-    blurb: "The whole machine at our best rate. Pay nothing for minutes in quiet months.",
-    features: [
-      "Everything in Pro",
-      "Full CRM with pipelines and workflows",
-      "Pure pay-per-use calling",
-      "Our best published per-minute rate",
+      "Outcome, transcript and recording link on every call",
+      "Free test mode before you go live",
+      "Pay-as-you-go balance, top up any time",
     ],
     cta: "Talk to sales",
     highlight: true,
-    footnote: "Recommended",
+    footnote: "Setup + per minute",
   },
   {
     key: "enterprise",
     name: "Enterprise",
     price: "Custom",
     cadence: "",
-    rate: "Volume rates",
-    rateNote: "For large or multi-team calling",
+    rate: "₹3.49/min",
+    rateNote: "Volume rate for large or multi-team calling",
     blurb: "High-volume or multi-team calling on a dedicated line.",
     features: [
-      "Everything in Annual",
+      "Everything in API",
       "Dedicated AI calling line and caller ID",
-      "Volume per-minute pricing",
+      "₹3.49 a minute volume rate",
       "Agents built with our team",
     ],
     cta: "Contact us",
@@ -119,21 +88,11 @@ export const API_PLANS = PLANS;
 /** The free trial every sign-up gets, dashboard or API (PRODUCT_FACTS §12). */
 export const FREE_TRIAL = "7-day free trial with 50 credits, about 10 minutes of AI calling";
 
-/** Monthly CRM + voice option sits between Pro and Annual. */
-export const CRM_MONTHLY = {
-  name: "Pro + CRM, monthly",
-  price: "₹8,999/month",
-  detail: "₹6,999 voice minimum + ₹2,000 CRM, ₹3.99/min, no annual lock-in",
-};
-
 export const PRICING_NOTES = [
   "All prices exclude 18% GST.",
+  "API: a one-time setup fee of ₹5,000, then ₹3.99 a minute, pay as you go. Enterprise volumes: ₹3.49 a minute.",
+  "Calls are billed in 30-second pulses of conversation at the per-minute rate, so a 20-second call costs half a minute. Unanswered calls cost nothing.",
   "DLT / PE registration, required for commercial calling in India, is ₹5,900 a year, charged at actuals.",
-  "Calls are billed in 30-second pulses of conversation at the per-minute rate, so a 20-second call costs half a minute.",
   "Rates are for our standard voices. A few premium voice engines are priced differently; we confirm the rate before you pick one.",
-  "On monthly plans, minutes beyond 1,750 in a month are billed at ₹3.49.",
   "AI call analysis is included on AI calls. Analysis of your team's human calls is billed per minute of recording.",
 ];
-
-export const RATE_ANNUAL = 3.49;
-export const RATE_MONTHLY = 3.99;

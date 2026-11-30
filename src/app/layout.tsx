@@ -19,11 +19,11 @@ const GTM_ID = "GTM-5C4DDJ6W";
 const GA4_ID = "G-5PTM41JPLC";
 
 const DESCRIPTION =
-  "Telleo's AI voice agents call new leads in about a minute, qualify them, book meetings and hand hot leads to your team, in Hindi, English and Hinglish.";
+  "Telleo's AI voice agents call new leads in about a minute, qualify them, book meetings and hand hot leads to your team, in Hindi, English, Hinglish and regional Indian languages.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: "Telleo: AI Voice Agents in Hindi, English & Hinglish", template: "%s | Telleo" },
+  title: { default: "Telleo: AI Voice Agents in Hindi, English, Hinglish & Regional Languages", template: "%s | Telleo" },
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   manifest: "/site.webmanifest",
@@ -37,13 +37,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: "en_IN",
     title: "Telleo: AI voice agents that call, qualify and book",
-    description: "Every lead called in about 60 seconds, in Hindi, English and Hinglish. Outcomes written to your CRM. From ₹3.49 a minute.",
+    description: "Every lead called in about 60 seconds, in Hindi, English, Hinglish and regional languages. Outcomes written to your CRM. From ₹3.49 a minute.",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Telleo AI voice agents" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Telleo: AI voice agents that call, qualify and book",
-    description: "Every lead called in about 60 seconds, in Hindi, English and Hinglish. From ₹3.49 a minute.",
+    description: "Every lead called in about 60 seconds, in Hindi, English, Hinglish and regional languages. From ₹3.49 a minute.",
     images: ["/og.png"],
   },
   icons: {
