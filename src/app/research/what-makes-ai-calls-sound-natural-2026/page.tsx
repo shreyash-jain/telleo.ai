@@ -50,13 +50,13 @@ export default function Page() {
         <>
           <strong className="text-ink">Disclosure.</strong> These are Telleo&apos;s own calls, measured by Telleo. They describe how
           one company&apos;s agents behaved in one week. They are not an industry benchmark, and they say nothing about sales
-          results. We have included the number that got worse. No caller or customer is identified. Questions? Write to{" "}
+          results. We have included what did not improve. No caller or customer is identified. Questions? Write to{" "}
           <a href={`mailto:${SALES_EMAIL}`} className="font-semibold underline">{SALES_EMAIL}</a>.
         </>
       }
       dataset={{
         name: "AI call quality, December 2026",
-        description: `Daily rates of repeated lines, stray half-words and long silences in ${CALLS_CAMPAIGN} Hindi AI calls (3–9 December 2026), before-and-after rates, and how 1,000 callers replied to a multiple-choice question.`,
+        description: `Daily rates of repeated lines and stray half-words in ${CALLS_CAMPAIGN} Hindi AI calls (3–9 December 2026), before-and-after rates including long silences timed from 2,000 recordings, and how 1,000 callers replied to a multiple-choice question.`,
         csv: QUALITY_CSV,
         keywords: ["AI call quality", "Hindi voice AI", "AI calling data", "voice agent dead air", "conversation design", "Hinglish"],
       }}
@@ -68,7 +68,7 @@ export default function Page() {
         <KeyStat value="7.0% → 4.0%" label="of calls had a repeated line, before and after we changed how the agent asks a second time." />
         <KeyStat value="1 in 15 → 1 in 2,935" label="calls had a stray half-word. One full stop, in “B.Tech”, caused it." />
         <KeyStat value="3.9% → 0.8%" label="of calls had the agent start the same reply again and again." />
-        <KeyStat value="1.3% → 4.2%" label="of calls had a long silence. This got worse, and it is what we are fixing next." />
+        <KeyStat value="7.3% → 7.2%" label="of calls had an avoidable long silence, timed from 2,000 recordings. No real change, though our own counter said it had tripled." />
       </div>
 
       <h2 id="the-question">Callers say “haan” to questions they didn&apos;t follow</h2>
@@ -181,16 +181,24 @@ export default function Page() {
         after the goodbye lets the call end. A real question still keeps it open.
       </p>
 
-      <h2 id="worse">What got worse: long silences</h2>
+      <h2 id="silences">The silence increase that wasn&apos;t real</h2>
       <p>
-        Calls where the caller waited 3.5 seconds or more for the agent rose from 1.3% to 4.2% in the same week. The jump came
-        overnight, between 5 and 6 December. That was just after we released a change that listens again to short answers the
-        agent missed the first time. That change recovered 1,695 replies between 4 and 9 December. We suspect it is also behind
-        the extra silences, but we have not proved it.
+        Our automatic check said long silences had jumped, from 1.3% of calls to 4.2%, right after a release on 5–6 December. The
+        first version of this page reported that as a step backwards. Then we measured the recordings themselves.
       </p>
       <p>
-        We are publishing this because it is the most useful lesson of the week: a fix for one problem can cause another, and
-        you only see it if you measure both.
+        We took 1,000 random calls from before the release and 1,000 from after it, and timed every stretch where nobody was
+        speaking. Silences of 3.5 seconds or more that the agent could have avoided were in 7.3% of calls before and 7.2% after.
+        Nothing had changed for callers. The release had changed what the counter counted: it began to record some pauses it used
+        to skip.
+      </p>
+      <p>
+        There were two lessons for us. Check an alarming number against the audio before you act on it. And 7% is still too many, so
+        shorter pauses are what we are working on next.
+      </p>
+      <p className="text-sm">
+        <strong>Correction, 10 December 2026:</strong> an earlier version said long silences had got worse. The recordings show they
+        had not.
       </p>
 
       <h2 id="before-after">Before and after</h2>
@@ -200,7 +208,7 @@ export default function Page() {
           ["Agent repeated a line", "7.0%", "4.0%", "3,469 and 10,248"],
           ["Agent kept restarting the same reply", "3.9%", "0.8%", "3,469 and 10,248"],
           ["Stray half-word", "6.8%", "0.03%", "10,833 and 2,935"],
-          ["Long silence (3.5 seconds or more)", "1.3%", "4.2%", "3,469 and 10,248"],
+          ["Avoidable long silence (3.5 seconds or more)", "7.3%", "7.2%", "1,000 and 1,000 recordings"],
         ]}
       />
 
@@ -212,7 +220,7 @@ export default function Page() {
         <li><strong>Ask differently the second time.</strong> Search your transcripts for identical sentences within one call.</li>
         <li><strong>Treat “Hello?” as a line check.</strong> Confirm you are there, then ask again in fewer words.</li>
         <li><strong>Listen for abbreviations.</strong> Full stops inside names can break a sentence in two.</li>
-        <li><strong>Track silences after every change,</strong> even when the change was about something else.</li>
+        <li><strong>Check your counter against the audio.</strong> When a number jumps after a release, time a sample of recordings before you believe it.</li>
       </ul>
       <p>
         Our guide on <Link href="/blog/measure-ai-call-quality/">measuring AI call quality</Link> covers the metrics and a weekly
@@ -223,8 +231,9 @@ export default function Page() {
       <h2 id="method">Method and limits</h2>
       <ul>
         <li><strong>Calls.</strong> {CALLS_ALL} AI calls between 3 and 9 December 2026 (India time) that were answered and where the person spoke. {CALLS_CAMPAIGN} came from one Hindi admissions campaign. Unless we say otherwise, the percentages are for that campaign, so one agent is compared with itself.</li>
-        <li><strong>Before and after.</strong> Repeated lines, restarted replies and silences are split at the evening of 4 December. Stray half-words are split at 9 December, when that fix went live.</li>
-        <li><strong>Repeated lines, restarted replies and silences</strong> are counted automatically on every call. A long silence is a wait of 3.5 seconds or more for the agent, not time the caller spent thinking. Stray half-words and bare “Hello?”s were counted from transcripts.</li>
+        <li><strong>Before and after.</strong> Repeated lines and restarted replies are split at the evening of 4 December. Stray half-words are split at 9 December, when that fix went live.</li>
+        <li><strong>Repeated lines and restarted replies</strong> are counted automatically on every call. Stray half-words and bare “Hello?”s were counted from transcripts.</li>
+        <li><strong>Silences</strong> were timed from 2,000 recordings of calls lasting 20 seconds to 3 minutes: 1,000 from 3–4 December and 1,000 from 7–9 December. We count pauses of 3.5 seconds or more that end when the agent speaks. We leave out the 8-second wait the agent gives a silent caller before asking if they are there. The margin is about 2 points either way.</li>
         <li><strong>Smaller samples.</strong> The 203, 128 and 96 call counts come from shorter windows within or just before this period. The 1,695 recovered replies cover all campaigns.</li>
         <li><strong>Limits.</strong> This was not a controlled experiment. We released several changes in one week, so a change in a number can have more than one cause. Speech recognition makes mistakes, especially with dialect and background noise. One campaign in one region does not represent every caller in India.</li>
       </ul>

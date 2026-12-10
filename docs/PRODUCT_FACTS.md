@@ -258,5 +258,7 @@ All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) �
   It publishes aggregate quality data from 14,442 AI calls, 3–9 Dec 2026. Numbers and method are in
   `src/content/research/callQuality.ts`; quote them only with their dates and only as call quality.
 - They are not outcome, conversion or customer results. Never name the customer or the campaign's location.
-- Keep the parts that went the wrong way (long silences up from 1.3% to 4.2%; repeats back up on 9 December).
+- Keep the parts that did not improve (avoidable long silences 7.3% → 7.2%, timed from 2,000 recordings; repeats back
+  up on 9 December). The first version said silences rose from 1.3% to 4.2%. That was our counter changing, not the calls;
+  corrected the same day, and the correction note stays on the page.
 - The 10 December changes have no live results yet.

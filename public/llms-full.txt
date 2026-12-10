@@ -2509,7 +2509,7 @@ Downloadable research for Indian sales, admissions and support teams: how AI cal
 Call quality
 
 ## What 14,442 AI calls taught us about sounding natural
-A week of our own Hindi and Hinglish calls, checked for repeated lines, stray words and long silences. Why callers say “haan” to questions they didn’t follow, what we fixed, and what got worse. Free CSV.
+A week of our own Hindi and Hinglish calls, checked for repeated lines, stray words and long silences. Why callers say “haan” to questions they didn’t follow, what we fixed, and the alarm that turned out to be false. Free CSV.
 Updated 10 December 2026
 Read the report
 First reply to “Which course: BBA, BCA, Polytechnic or B.Tech?”
@@ -2870,7 +2870,7 @@ Telleo Research · Call quality
 # What 14,442 AI Calls Taught Us About Sounding Natural
 We checked a week of our own Hindi and Hinglish AI calls for the things that give a machine away: repeated lines, stray words, missed answers and long silences. Much of the confusion came from how the agent asked, and what it did when the answer was only “haan”.
 By the Telleo research team · Published 10 December 2026 · Updated 10 December 2026 · Download the data (CSV)
-Disclosure. These are Telleo's own calls, measured by Telleo. They describe how one company's agents behaved in one week. They are not an industry benchmark, and they say nothing about sales results. We have included the number that got worse. No caller or customer is identified. Questions? Write to hello@telleo.ai .
+Disclosure. These are Telleo's own calls, measured by Telleo. They describe how one company's agents behaved in one week. They are not an industry benchmark, and they say nothing about sales results. We have included what did not improve. No caller or customer is identified. Questions? Write to hello@telleo.ai .
 
 ## Key findings
 15 in 100
@@ -2888,8 +2888,8 @@ calls had a stray half-word. One full stop, in “B.Tech”, caused it.
 3.9% → 0.8%
 of calls had the agent start the same reply again and again.
 
-1.3% → 4.2%
-of calls had a long silence. This got worse, and it is what we are fixing next.
+7.3% → 7.2%
+of calls had an avoidable long silence, timed from 2,000 recordings. No real change, though our own counter said it had tripled.
 
 ## Callers say “haan” to questions they didn't follow
 The agent in this campaign asked people which course they wanted: “BBA, BCA, Polytechnic या B.Tech?” To anyone who works in admissions, that is a simple question. We took a random 1,000 calls that reached it and sorted the first reply.
@@ -2987,9 +2987,11 @@ It affected 736 of 10,833 calls before the fix and 1 of 2,935 after it. If your 
 ## End the call once
 On one day, 96 of 1,996 calls had two goodbyes. In some, the conversation had started up again. In others, the agent wished the caller a good day, the caller politely said “haan”, and the agent took that as a new turn and said goodbye again. Since 10 December, a plain “haan”, “achha” or “okay” after the goodbye lets the call end. A real question still keeps it open.
 
-## What got worse: long silences
-Calls where the caller waited 3.5 seconds or more for the agent rose from 1.3% to 4.2% in the same week. The jump came overnight, between 5 and 6 December. That was just after we released a change that listens again to short answers the agent missed the first time. That change recovered 1,695 replies between 4 and 9 December. We suspect it is also behind the extra silences, but we have not proved it.
-We are publishing this because it is the most useful lesson of the week: a fix for one problem can cause another, and you only see it if you measure both.
+## The silence increase that wasn't real
+Our automatic check said long silences had jumped, from 1.3% of calls to 4.2%, right after a release on 5–6 December. The first version of this page reported that as a step backwards. Then we measured the recordings themselves.
+We took 1,000 random calls from before the release and 1,000 from after it, and timed every stretch where nobody was speaking. Silences of 3.5 seconds or more that the agent could have avoided were in 7.3% of calls before and 7.2% after. Nothing had changed for callers. The release had changed what the counter counted: it began to record some pauses it used to skip.
+There were two lessons for us. Check an alarming number against the audio before you act on it. And 7% is still too many, so shorter pauses are what we are working on next.
+Correction, 10 December 2026: an earlier version said long silences had got worse. The recordings show they had not.
 
 ## Before and after
 What went wrong | Before | After | Calls compared |
@@ -2997,7 +2999,7 @@ What went wrong | Before | After | Calls compared |
 Agent repeated a line | 7.0% | 4.0% | 3,469 and 10,248 |
 Agent kept restarting the same reply | 3.9% | 0.8% | 3,469 and 10,248 |
 Stray half-word | 6.8% | 0.03% | 10,833 and 2,935 |
-Long silence (3.5 seconds or more) | 1.3% | 4.2% | 3,469 and 10,248 |
+Avoidable long silence (3.5 seconds or more) | 7.3% | 7.2% | 1,000 and 1,000 recordings |
 
 ## Seven checks for any AI calling setup
 
@@ -3007,14 +3009,15 @@ Long silence (3.5 seconds or more) | 1.3% | 4.2% | 3,469 and 10,248 |
 - Ask differently the second time. Search your transcripts for identical sentences within one call.
 - Treat “Hello?” as a line check. Confirm you are there, then ask again in fewer words.
 - Listen for abbreviations. Full stops inside names can break a sentence in two.
-- Track silences after every change, even when the change was about something else.
+- Check your counter against the audio. When a number jumps after a release, time a sample of recordings before you believe it.
 Our guide on measuring AI call quality covers the metrics and a weekly listening routine. Every Telleo call gets an automatic green, amber or red health check , which is where most of these numbers come from.
 
 ## Method and limits
 
 - Calls. 14,442 AI calls between 3 and 9 December 2026 (India time) that were answered and where the person spoke. 13,717 came from one Hindi admissions campaign. Unless we say otherwise, the percentages are for that campaign, so one agent is compared with itself.
-- Before and after. Repeated lines, restarted replies and silences are split at the evening of 4 December. Stray half-words are split at 9 December, when that fix went live.
-- Repeated lines, restarted replies and silences are counted automatically on every call. A long silence is a wait of 3.5 seconds or more for the agent, not time the caller spent thinking. Stray half-words and bare “Hello?”s were counted from transcripts.
+- Before and after. Repeated lines and restarted replies are split at the evening of 4 December. Stray half-words are split at 9 December, when that fix went live.
+- Repeated lines and restarted replies are counted automatically on every call. Stray half-words and bare “Hello?”s were counted from transcripts.
+- Silences were timed from 2,000 recordings of calls lasting 20 seconds to 3 minutes: 1,000 from 3–4 December and 1,000 from 7–9 December. We count pauses of 3.5 seconds or more that end when the agent speaks. We leave out the 8-second wait the agent gives a silent caller before asking if they are there. The margin is about 2 points either way.
 - Smaller samples. The 203, 128 and 96 call counts come from shorter windows within or just before this period. The 1,695 recovered replies cover all campaigns.
 - Limits. This was not a controlled experiment. We released several changes in one week, so a change in a number can have more than one cause. Speech recognition makes mistakes, especially with dialect and background noise. One campaign in one region does not represent every caller in India.
 The data is free to reuse under CC BY 4.0 with a link to this page. Download the CSV .

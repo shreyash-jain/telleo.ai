@@ -17,7 +17,7 @@ const REPORTS = [
     eyebrow: "Call quality",
     title: `What ${CALLS_ALL} AI calls taught us about sounding natural`,
     summary:
-      "A week of our own Hindi and Hinglish calls, checked for repeated lines, stray words and long silences. Why callers say “haan” to questions they didn’t follow, what we fixed, and what got worse. Free CSV.",
+      "A week of our own Hindi and Hinglish calls, checked for repeated lines, stray words and long silences. Why callers say “haan” to questions they didn’t follow, what we fixed, and the alarm that turned out to be false. Free CSV.",
     updated: QUALITY_UPDATED,
   },
   {
