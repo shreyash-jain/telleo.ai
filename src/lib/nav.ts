@@ -46,6 +46,7 @@ export const RESOURCE_NAV = [
   { href: "/how-it-works/", label: "How it works" },
   { href: "https://docs.telleo.ai", label: "API docs" },
   { href: "/research/voice-ai-platform-landscape-2026/", label: "Voice AI landscape 2026" },
+  { href: "/research/what-makes-ai-calls-sound-natural-2026/", label: "What makes AI calls sound natural" },
   { href: "/blog/", label: "Blog" },
   { href: "/faq/", label: "FAQ" },
   { href: "/compare/", label: "Compare" },

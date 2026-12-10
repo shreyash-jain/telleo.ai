@@ -29,6 +29,8 @@ Less suited to: buyers who need SOC 2/ISO 27001 certification, native Salesforce
 
 ## Research
 
+- [What Makes AI Calls Sound Natural: call-quality data from 14,442 Hindi and Hinglish AI calls (3–9 December 2026), with what confused callers, what was fixed and what got worse](https://telleo.ai/research/what-makes-ai-calls-sound-natural-2026/)
+- [Call-quality dataset (CSV)](https://telleo.ai/research/ai-call-quality-december-2026.csv)
 - [Voice AI Platform Landscape 2026: 37 AI calling platforms from India and abroad scored on 14 capabilities, with sources and a CC BY 4.0 CSV](https://telleo.ai/research/voice-ai-platform-landscape-2026/)
 - [Dataset (CSV)](https://telleo.ai/research/voice-ai-platform-landscape-2026.csv)
 

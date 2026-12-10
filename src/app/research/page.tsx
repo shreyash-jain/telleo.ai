@@ -3,14 +3,23 @@ import { ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/ui";
 import { JsonLd } from "@/components/JsonLd";
 import { pageMetadata } from "@/components/PageShell";
-import { LandscapeMap, Legend } from "@/components/research/charts";
+import { BarChart, LandscapeMap, Legend } from "@/components/research/charts";
 import { fmt } from "@/components/research/ResearchShell";
 import { LANDSCAPE_SLUG, OTHERS, RESEARCH_UPDATED, VENDORS, capCount, landscapeMapPoints } from "@/content/research/landscape";
+import { CALLS_ALL, QUALITY_SLUG, QUALITY_UPDATED } from "@/content/research/callQuality";
 import { SITE } from "@/lib/site";
 
 export const metadata = pageMetadata("/research/");
 
 const REPORTS = [
+  {
+    href: `/research/${QUALITY_SLUG}/`,
+    eyebrow: "Call quality",
+    title: `What ${CALLS_ALL} AI calls taught us about sounding natural`,
+    summary:
+      "A week of our own Hindi and Hinglish calls, checked for repeated lines, stray words and long silences. Why callers say “haan” to questions they didn’t follow, what we fixed, and what got worse. Free CSV.",
+    updated: QUALITY_UPDATED,
+  },
   {
     href: `/research/${LANDSCAPE_SLUG}/`,
     eyebrow: "Platform landscape",
@@ -39,8 +48,8 @@ export default function Page() {
         <p className="eyebrow mt-8">Telleo Research</p>
         <h1 className="h-display mt-3 max-w-3xl text-4xl text-ink md:text-[3.1rem]">Research on AI voice calling</h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
-          Sourced, downloadable research on the AI calling market for Indian sales, admissions and support teams. Every
-          score links to the vendor&apos;s own pages, the method is published, and the data is free to reuse under CC BY 4.0.
+          Downloadable research for Indian sales, admissions and support teams: how AI calls really go, and how the
+          platforms compare. Every report publishes its method, and the data is free to reuse under CC BY 4.0.
         </p>
 
         <div className="mt-12 grid gap-6">
@@ -60,15 +69,32 @@ export default function Page() {
                 </span>
               </div>
               <div aria-hidden="true" className="pointer-events-none hidden md:block">
-                <Legend keys={["telleo", "india", "global"]} />
-                <LandscapeMap
-                  ariaLabel="Preview of the Voice AI Platform Map"
-                  xLabel="Conversation coverage"
-                  yLabel="Business-workflow coverage"
-                  zones={["Workflow-first", "Full-stack", "Point tools", "Conversation-first"]}
-                  points={landscapeMapPoints({ Telleo: "below-left" })}
-                  minWidthClass="min-w-0"
-                />
+                {r.href.includes(QUALITY_SLUG) ? (
+                  <div className="rounded-2xl border border-line bg-paper p-5">
+                    <p className="mb-4 text-sm font-semibold text-ink">First reply to “Which course: BBA, BCA, Polytechnic or B.Tech?”</p>
+                    <BarChart
+                      ariaLabel="Preview: first reply to the course question"
+                      max={20}
+                      rows={[
+                        { label: "Just “haan”", value: 18.2, series: "india", display: "18%" },
+                        { label: "Silent or hung up", value: 17.8, series: "india", display: "18%" },
+                        { label: "Named a course", value: 14.9, series: "telleo", display: "15%" },
+                      ]}
+                    />
+                  </div>
+                ) : (
+                  <>
+                    <Legend keys={["telleo", "india", "global"]} />
+                    <LandscapeMap
+                      ariaLabel="Preview of the Voice AI Platform Map"
+                      xLabel="Conversation coverage"
+                      yLabel="Business-workflow coverage"
+                      zones={["Workflow-first", "Full-stack", "Point tools", "Conversation-first"]}
+                      points={landscapeMapPoints({ Telleo: "below-left" })}
+                      minWidthClass="min-w-0"
+                    />
+                  </>
+                )}
               </div>
             </Link>
           ))}

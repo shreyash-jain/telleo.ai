@@ -63,7 +63,8 @@ out) · **dispositions** (your own outcome list) · handoff numbers · max call 
 
 - **Barge-in that works on phone lines.** The caller can interrupt. A short "haan / achha / okay / hello"
   while the agent is talking does **not** derail it — the agent carries on and the "yes" still counts.
-- **Never repeats itself** — a sentence already said in the call is not said again.
+- **Built not to repeat itself** — a sentence already said in the call is blocked from being said again. Do NOT say
+  "never": our own report (section 13) measured a repeated line in 4.0% of calls, 4–9 Dec 2026.
 - **Doesn't parrot answers back** ("okay, so you scored ninety-four…") — the most obvious AI tell. The one
   exception is on purpose: a phone number or a booked day/time is read back once.
 - **Correct Hindi grammar:** first-person verbs match the voice's gender (*kar rahi hoon / kar raha hoon*);
@@ -74,7 +75,8 @@ out) · **dispositions** (your own outcome list) · handoff numbers · max call 
 - **Sounds like a phone call:** telephone-band voice shaping plus a faint room tone, so it does not sound like
   a studio recording.
 - If it cannot hear the caller twice, it closes politely instead of apologising in a loop.
-- If the caller speaks right after the goodbye, the call stays open (a grace window).
+- If the caller says something real right after the goodbye, the call stays open (a grace window). A plain "haan",
+  "achha" or "okay" lets it end (10 Dec 2026).
 - **The live voice pipeline runs on servers in Mumbai**, next to the Indian phone network.
 
 ## 4. After every call
@@ -249,3 +251,12 @@ All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) �
     ₹5,000 one-time setup, then ₹3.99 a minute (Enterprise ₹3.49). There is no self-serve "Buy" for the API;
     the site offers the free trial and "talk to sales about setup".
 - "Buy" on the site signs the visitor up and opens that plan's checkout; such an account gets no free trial.
+
+## 13. Call-quality report with our own data (added 2026-12-10, owner's request)
+
+- `/research/what-makes-ai-calls-sound-natural-2026/` is the ONE exception to "never claim call volumes" (section 8).
+  It publishes aggregate quality data from 14,442 AI calls, 3–9 Dec 2026. Numbers and method are in
+  `src/content/research/callQuality.ts`; quote them only with their dates and only as call quality.
+- They are not outcome, conversion or customer results. Never name the customer or the campaign's location.
+- Keep the parts that went the wrong way (long silences up from 1.3% to 4.2%; repeats back up on 9 December).
+- The 10 December changes have no live results yet.

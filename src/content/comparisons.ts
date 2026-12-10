@@ -465,7 +465,7 @@ export const COMPARISONS: Comparison[] = [
       {
         heading: "Where Telleo is different",
         body: [
-          "Telleo's work has gone into Hindi and Hinglish phone calls. The caller can interrupt, and a short \"haan\" or \"okay\" does not derail the agent. It never repeats a sentence, does not parrot answers back, and its first-person Hindi verbs match the voice's gender.",
+          "Telleo's work has gone into Hindi and Hinglish phone calls. The caller can interrupt, and a short \"haan\" or \"okay\" does not derail the agent. It is built not to repeat a sentence, does not parrot answers back, and its first-person Hindi verbs match the voice's gender.",
           "After the call, outcome rules assign, retry or stop; a meeting agreed on the call is booked; and WhatsApp or email goes out only if the caller said yes. Call intelligence also covers human calls on Plivo, Exotel or Airtel click-to-call, or uploaded recordings, with rep scores against your rubric and coaching tips.",
         ],
       },
@@ -861,7 +861,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "The part that takes longest",
         body: [
           "A first working agent is quick on any of these tools. Pipecat's quickstart promises a first bot in five minutes, and Retell says you can go live in minutes. Making it hold up on real Indian phone lines is the long part: callers interrupt, say \"haan\" mid-sentence, go silent, or hand the phone to someone else.",
-          "Telleo's agents already handle barge-in on phone lines, never repeat a sentence, avoid parroting answers back, match Hindi verbs to the voice's gender and close politely if they cannot hear the caller twice. Every AI call also gets a health verdict, so problems like long silences or a failed transfer show up in plain words.",
+          "Telleo's agents already handle barge-in on phone lines, block repeated sentences, avoid parroting answers back, match Hindi verbs to the voice's gender and close politely if they cannot hear the caller twice. Every AI call also gets a health verdict, so problems like long silences or a failed transfer show up in plain words.",
         ],
       },
     ],

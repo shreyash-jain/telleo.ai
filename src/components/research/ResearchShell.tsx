@@ -19,7 +19,7 @@ export type DatasetMeta = {
  * retired FAQ rich results in 2026).
  */
 export function ResearchShell({
-  slug, eyebrow, title, dek, published, updated, sources, dataset, children,
+  slug, eyebrow, title, dek, published, updated, sources, dataset, disclosure, children,
 }: {
   slug: string;
   eyebrow: string;
@@ -29,6 +29,8 @@ export function ResearchShell({
   updated: string;
   sources: Source[];
   dataset?: DatasetMeta;
+  /** Replaces the vendor-comparison disclosure on reports that are not about vendors. */
+  disclosure?: React.ReactNode;
   children: React.ReactNode;
 }) {
   const url = `${SITE}/research/${slug}/`;
@@ -44,7 +46,9 @@ export function ResearchShell({
       inLanguage: "en",
       author: { "@id": `${SITE}/#org` },
       publisher: { "@id": `${SITE}/#org` },
-      citation: sources.map((s) => ({ "@type": "CreativeWork", name: s.title, publisher: s.publisher, url: s.url })),
+      ...(sources.length > 0 && {
+        citation: sources.map((s) => ({ "@type": "CreativeWork", name: s.title, publisher: s.publisher, url: s.url })),
+      }),
     },
   ];
   if (dataset) {
@@ -85,29 +89,35 @@ export function ResearchShell({
         </p>
 
         <div role="note" className="mt-6 rounded-xl border border-amber/40 bg-amber-50 p-4 text-sm leading-relaxed text-slate-700">
-          <strong className="text-ink">Disclosure.</strong> Telleo publishes this report and sells AI voice agents, so we are one
-          of the vendors in this market. Telleo is scored with the same rubric as everyone else, from its own public product
-          pages. Every vendor row links to its sources, the method is published below, and anything we could not verify is
-          marked as not documented rather than guessed. Spot an error? Write to{" "}
-          <a href={`mailto:${SALES_EMAIL}`} className="font-semibold underline">{SALES_EMAIL}</a> with a link and we will correct it.
+          {disclosure ?? (
+            <>
+              <strong className="text-ink">Disclosure.</strong> Telleo publishes this report and sells AI voice agents, so we are one
+              of the vendors in this market. Telleo is scored with the same rubric as everyone else, from its own public product
+              pages. Every vendor row links to its sources, the method is published below, and anything we could not verify is
+              marked as not documented rather than guessed. Spot an error? Write to{" "}
+              <a href={`mailto:${SALES_EMAIL}`} className="font-semibold underline">{SALES_EMAIL}</a> with a link and we will correct it.
+            </>
+          )}
         </div>
 
         <div className="research-prose mt-10">{children}</div>
 
-        <section aria-labelledby="sources" className="mt-14 border-t border-line pt-8">
-          <h2 id="sources" className="text-2xl font-extrabold tracking-tight text-ink">Sources</h2>
-          <ol className="mt-4 space-y-2 text-sm text-slate-600">
-            {sources.map((s) => (
-              <li key={s.id} id={`src-${s.id}`} className="scroll-mt-24">
-                <span className="font-mono text-xs text-slate-500">[{s.id}]</span>{" "}
-                <a href={s.url} rel="noopener nofollow" target="_blank" className="text-ink underline underline-offset-2 hover:text-brand-700">
-                  {s.title}
-                </a>{" "}
-                — {s.publisher} <span className="text-xs text-slate-500">({s.type})</span>
-              </li>
-            ))}
-          </ol>
-        </section>
+        {sources.length > 0 && (
+          <section aria-labelledby="sources" className="mt-14 border-t border-line pt-8">
+            <h2 id="sources" className="text-2xl font-extrabold tracking-tight text-ink">Sources</h2>
+            <ol className="mt-4 space-y-2 text-sm text-slate-600">
+              {sources.map((s) => (
+                <li key={s.id} id={`src-${s.id}`} className="scroll-mt-24">
+                  <span className="font-mono text-xs text-slate-500">[{s.id}]</span>{" "}
+                  <a href={s.url} rel="noopener nofollow" target="_blank" className="text-ink underline underline-offset-2 hover:text-brand-700">
+                    {s.title}
+                  </a>{" "}
+                  — {s.publisher} <span className="text-xs text-slate-500">({s.type})</span>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
       </article>
     </main>
   );

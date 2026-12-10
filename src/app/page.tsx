@@ -51,7 +51,7 @@ const PILLARS = [
 const HUMAN = [
   { t: "It lets people say “haan”", d: "A “haan”, “achha” or “okay” while the agent is talking doesn't derail it. It carries on, and the yes still counts.", ex: "Caller: “haan…” → agent keeps going" },
   { t: "It never parrots answers back", d: "No “Okay, so you scored ninety-four.” It moves to the next question. Phone numbers and booked times are read back once, on purpose.", ex: "“बहुत बढ़िया score है, अब…”" },
-  { t: "It never repeats itself", d: "A sentence already said in the call is not said again, so callers never hear the same pitch twice.", ex: "Same line twice → blocked" },
+  { t: "Built not to repeat itself", d: "A sentence already said in the call is blocked from being said again. When it has to ask twice, it uses shorter, different words.", ex: "Same line twice → blocked" },
   { t: "Hindi grammar that fits the voice", d: "A female voice says “कर रही हूँ”, a male voice “कर रहा हूँ”. Unsure of the caller's gender? It says “Rahul जी”, never a guess.", ex: "मैं आपकी मदद कर रही हूँ" },
   { t: "Everyday phone Hindi", d: "“Enquiry”, not “पूछताछ”. It speaks the Hinglish your customers speak, not a textbook.", ex: "आपका demo confirm हो गया" },
   { t: "It sounds like a phone line", d: "Telephone-band voice shaping and a faint room tone, so it sounds like a calling desk, not a studio recording.", ex: "Sounds like a calling desk" },

@@ -1,6 +1,6 @@
 # Telleo — full site text
 
-Generated 2026-11-30 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
+Generated 2026-12-10 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
 
 
 ---
@@ -259,8 +259,8 @@ Caller: “haan…” → agent keeps going
 No “Okay, so you scored ninety-four.” It moves to the next question. Phone numbers and booked times are read back once, on purpose.
 “बहुत बढ़िया score है, अब…”
 
-### It never repeats itself
-A sentence already said in the call is not said again, so callers never hear the same pitch twice.
+### Built not to repeat itself
+A sentence already said in the call is blocked from being said again. When it has to ask twice, it uses shorter, different words.
 Same line twice → blocked
 
 ### Hindi grammar that fits the voice
@@ -2505,7 +2505,19 @@ URL: https://telleo.ai/research/
 Telleo Research
 
 # Research on AI voice calling
-Sourced, downloadable research on the AI calling market for Indian sales, admissions and support teams. Every score links to the vendor's own pages, the method is published, and the data is free to reuse under CC BY 4.0.
+Downloadable research for Indian sales, admissions and support teams: how AI calls really go, and how the platforms compare. Every report publishes its method, and the data is free to reuse under CC BY 4.0.
+Call quality
+
+## What 14,442 AI calls taught us about sounding natural
+A week of our own Hindi and Hinglish calls, checked for repeated lines, stray words and long silences. Why callers say “haan” to questions they didn’t follow, what we fixed, and what got worse. Free CSV.
+Updated 10 December 2026
+Read the report
+First reply to “Which course: BBA, BCA, Polytechnic or B.Tech?”
+
+- Just “haan” 18%
+- Silent or hung up 18%
+- Named a course 15%
+
 Platform landscape
 
 ## Voice AI Platform Landscape 2026: 37 AI calling platforms compared
@@ -2843,6 +2855,169 @@ Related: Telleo compared with telecallers, IVR and other platforms · Telleo pri
 - [35] Meritto: product, pricing and documentation pages — Meritto (Vendor)
 - [36] Convin: product, pricing and documentation pages — Convin (Vendor)
 - [37] SquadStack: product, pricing and documentation pages — SquadStack (Vendor)
+
+
+---
+
+# What Makes AI Calls Sound Natural: 14,442 Calls | Telleo
+URL: https://telleo.ai/research/what-makes-ai-calls-sound-natural-2026/
+
+- Home
+- / Research
+- / What 14,442 AI Calls Taught Us About Sounding Natural
+Telleo Research · Call quality
+
+# What 14,442 AI Calls Taught Us About Sounding Natural
+We checked a week of our own Hindi and Hinglish AI calls for the things that give a machine away: repeated lines, stray words, missed answers and long silences. Much of the confusion came from how the agent asked, and what it did when the answer was only “haan”.
+By the Telleo research team · Published 10 December 2026 · Updated 10 December 2026 · Download the data (CSV)
+Disclosure. These are Telleo's own calls, measured by Telleo. They describe how one company's agents behaved in one week. They are not an industry benchmark, and they say nothing about sales results. We have included the number that got worse. No caller or customer is identified. Questions? Write to hello@telleo.ai .
+
+## Key findings
+15 in 100
+callers named a course when the agent read out four short course names. 18 in 100 just said “haan” or “theek hai”.
+
+27%
+of calls had the caller say nothing but “Hello?” at some point. It is a line check, not an answer.
+
+7.0% → 4.0%
+of calls had a repeated line, before and after we changed how the agent asks a second time.
+
+1 in 15 → 1 in 2,935
+calls had a stray half-word. One full stop, in “B.Tech”, caused it.
+
+3.9% → 0.8%
+of calls had the agent start the same reply again and again.
+
+1.3% → 4.2%
+of calls had a long silence. This got worse, and it is what we are fixing next.
+
+## Callers say “haan” to questions they didn't follow
+The agent in this campaign asked people which course they wanted: “BBA, BCA, Polytechnic या B.Tech?” To anyone who works in admissions, that is a simple question. We took a random 1,000 calls that reached it and sorted the first reply.
+First reply to “Which course: BBA, BCA, Polytechnic or B.Tech?” Share of 1,000 randomly chosen calls that reached the question
+- Just “haan” or “theek hai” 18.2%
+- Nothing more, or hung up 17.8%
+- Unclear or off topic 16.3%
+- Named a course 14.9%
+- Not interested 13.2%
+- It’s for someone else 6.7%
+- Asked something else 4.7%
+- Asked what it meant 4.6%
+- Undecided, or call later 3.6%
+Telleo, 3–9 December 2026. Replies were sorted by an AI model from the call transcripts, and we checked a sample by hand. Expect a margin of about 3 points either way.
+Show the data as a table
+First reply | Share of calls |
+
+Just “haan” or “theek hai” | 18.2% |
+Nothing more, or hung up | 17.8% |
+Unclear or off topic | 16.3% |
+Named a course | 14.9% |
+Not interested | 13.2% |
+It’s for someone else | 6.7% |
+Asked something else | 4.7% |
+Asked what it meant | 4.6% |
+Undecided, or call later | 3.6% |
+
+“Haan” to a four-way question is not an answer. We read it as I heard you, but I don't know what you asked. About 7 in 100 were not the student at all: a parent whose son would decide, or someone with children too young for college.
+Our script then did the wrong thing. It told the agent to read the same four names again. In 45% of the calls that reached this question, the agent asked it at least twice. In 4%, it asked four times or more.
+What we used to say
+“जी, बस course का नाम बता दीजिए — BBA, BCA, Polytechnic या B.Tech?”
+The same list, read out again.
+
+What we say now
+“मतलब किस चीज़ की पढ़ाई करनी है — computer की, business की, या engineering की?”
+Do you want to study computers, business or engineering? Asked at most twice.
+
+We tested both scripts on 45 real caller replies. The old one read the list out again in 27 of them, the new one in 1. It went live on 10 December, so we don't know yet whether more callers name a course. We will add that result here.
+
+## “Hello?” is a line check, not an answer
+In 27% of calls, the caller at some point said nothing but “Hello?”. Of those who replied to the opening line, 11% said only that. They want to know whether someone is there.
+Our agent used to handle this badly in two ways. Sometimes it played its opening line again, word for word. Sometimes, when it heard a voice but no clear words, it said the line had cut and asked the caller to repeat. We looked at 128 calls where that happened right after the opening. In 40 of them, the caller's next words were “Hello?”, “What?” or “Go on”. They were checking the line, not answering, so they had nothing to repeat.
+A person would say “Yes, I'm here” and ask again more simply. The agent now does the same, in shorter and different words.
+
+## Saying it the same way twice is the giveaway
+People repeat themselves on the phone all the time, but rarely in identical words. When we looked into 203 calls where the agent had repeated a line, over half (107) were the opening line said again after a “Hello?” or “Who is this?”. Another 54 were the agent's own “Can you hear me?”, said twice.
+Calls where the agent repeated a line Share of answered calls per day, December 2026 Before the fix After the fix
+
+- 3 Dec 8.2%
+- 4 Dec 6.2%
+- 5 Dec 3.7%
+- 6 Dec 3.7%
+- 7 Dec 3.5%
+- 8 Dec 3.2%
+- 9 Dec 5.3%
+Telleo, 13,717 answered calls from one Hindi admissions campaign, 3–9 December 2026. The fix went live on the evening of 4 December.
+Show the data as a table
+Day | Calls | Repeated a line |
+
+3 Dec | 1,410 | 8.2% |
+4 Dec | 2,059 | 6.2% |
+5 Dec | 921 | 3.7% |
+6 Dec | 2,960 | 3.7% |
+7 Dec | 1,692 | 3.5% |
+8 Dec | 1,789 | 3.2% |
+9 Dec | 2,886 | 5.3% |
+
+Repeats came back up to 5.3% on 9 December. That is still below where we started, but the problem is not solved. The course question was one of the repeated lines, and the new script should help with it.
+
+## One full stop, 736 strange calls
+Some callers heard “ठीक है। Tech?” in the middle of a conversation. The cause was small. Software that splits a reply into sentences saw the full stop in “B.Tech” and cut there. When the first half was blocked as a repeat, the leftover “Tech?” was still spoken.
+Calls with a stray half-word Share of answered calls per day, December 2026 Before the fix After the fix
+
+- 3 Dec 8.4%
+- 4 Dec 5.9%
+- 5 Dec 4.8%
+- 6 Dec 6.1%
+- 7 Dec 7.6%
+- 8 Dec 8.0%
+- 9 Dec 0.03%
+Telleo, 13,717 answered calls from one Hindi admissions campaign, 3–9 December 2026. The fix was live for all of the calls shown for 9 December.
+Show the data as a table
+Day | Calls | Stray half-word |
+
+3 Dec | 1,410 | 8.4% |
+4 Dec | 2,059 | 5.9% |
+5 Dec | 921 | 4.8% |
+6 Dec | 2,960 | 6.1% |
+7 Dec | 1,692 | 7.6% |
+8 Dec | 1,789 | 8.0% |
+9 Dec | 2,886 | 0.03% |
+
+It affected 736 of 10,833 calls before the fix and 1 of 2,935 after it. If your agent says “M.A.”, “Dr.”, “No. 4” or “Rs. 500”, listen to a few calls for the same thing.
+
+## End the call once
+On one day, 96 of 1,996 calls had two goodbyes. In some, the conversation had started up again. In others, the agent wished the caller a good day, the caller politely said “haan”, and the agent took that as a new turn and said goodbye again. Since 10 December, a plain “haan”, “achha” or “okay” after the goodbye lets the call end. A real question still keeps it open.
+
+## What got worse: long silences
+Calls where the caller waited 3.5 seconds or more for the agent rose from 1.3% to 4.2% in the same week. The jump came overnight, between 5 and 6 December. That was just after we released a change that listens again to short answers the agent missed the first time. That change recovered 1,695 replies between 4 and 9 December. We suspect it is also behind the extra silences, but we have not proved it.
+We are publishing this because it is the most useful lesson of the week: a fix for one problem can cause another, and you only see it if you measure both.
+
+## Before and after
+What went wrong | Before | After | Calls compared |
+
+Agent repeated a line | 7.0% | 4.0% | 3,469 and 10,248 |
+Agent kept restarting the same reply | 3.9% | 0.8% | 3,469 and 10,248 |
+Stray half-word | 6.8% | 0.03% | 10,833 and 2,935 |
+Long silence (3.5 seconds or more) | 1.3% | 4.2% | 3,469 and 10,248 |
+
+## Seven checks for any AI calling setup
+
+- Count the “haan”s. If many callers say only yes to a question with options, the question is the problem.
+- Read your options to someone outside your industry. If they hesitate, use plain words.
+- Set a limit. Ask for the same thing twice at most, then move on or hand over to a person.
+- Ask differently the second time. Search your transcripts for identical sentences within one call.
+- Treat “Hello?” as a line check. Confirm you are there, then ask again in fewer words.
+- Listen for abbreviations. Full stops inside names can break a sentence in two.
+- Track silences after every change, even when the change was about something else.
+Our guide on measuring AI call quality covers the metrics and a weekly listening routine. Every Telleo call gets an automatic green, amber or red health check , which is where most of these numbers come from.
+
+## Method and limits
+
+- Calls. 14,442 AI calls between 3 and 9 December 2026 (India time) that were answered and where the person spoke. 13,717 came from one Hindi admissions campaign. Unless we say otherwise, the percentages are for that campaign, so one agent is compared with itself.
+- Before and after. Repeated lines, restarted replies and silences are split at the evening of 4 December. Stray half-words are split at 9 December, when that fix went live.
+- Repeated lines, restarted replies and silences are counted automatically on every call. A long silence is a wait of 3.5 seconds or more for the agent, not time the caller spent thinking. Stray half-words and bare “Hello?”s were counted from transcripts.
+- Smaller samples. The 203, 128 and 96 call counts come from shorter windows within or just before this period. The 1,695 recovered replies cover all campaigns.
+- Limits. This was not a controlled experiment. We released several changes in one week, so a change in a number can have more than one cause. Speech recognition makes mistakes, especially with dialect and background noise. One campaign in one region does not represent every caller in India.
+The data is free to reuse under CC BY 4.0 with a link to this page. Download the CSV .
 
 
 ---
@@ -5848,7 +6023,7 @@ Ringg publishes ₹6 per connected minute for voice agents, prorated by the seco
 Telleo charges a one-time ₹5,000 setup fee, then ₹3.99 a minute, pay as you go, with no monthly minimum and nothing for unanswered calls. Telleo bills in 30-second pulses, and prices exclude 18% GST. Which works out cheaper depends on your call lengths and volume, so compare on your own pattern.
 
 ## Where Telleo is different
-Telleo's work has gone into Hindi and Hinglish phone calls. The caller can interrupt, and a short "haan" or "okay" does not derail the agent. It never repeats a sentence, does not parrot answers back, and its first-person Hindi verbs match the voice's gender.
+Telleo's work has gone into Hindi and Hinglish phone calls. The caller can interrupt, and a short "haan" or "okay" does not derail the agent. It is built not to repeat a sentence, does not parrot answers back, and its first-person Hindi verbs match the voice's gender.
 After the call, outcome rules assign, retry or stop; a meeting agreed on the call is booked; and WhatsApp or email goes out only if the caller said yes. Call intelligence also covers human calls on Plivo, Exotel or Airtel click-to-call, or uploaded recordings, with rep scores against your rubric and coaching tips.
 
 ## Where Ringg is stronger
@@ -6058,7 +6233,7 @@ Pipecat and LiveKit Agents are free to use, but you pay for the AI services, tel
 
 ## The part that takes longest
 A first working agent is quick on any of these tools. Pipecat's quickstart promises a first bot in five minutes, and Retell says you can go live in minutes. Making it hold up on real Indian phone lines is the long part: callers interrupt, say "haan" mid-sentence, go silent, or hand the phone to someone else.
-Telleo's agents already handle barge-in on phone lines, never repeat a sentence, avoid parroting answers back, match Hindi verbs to the voice's gender and close politely if they cannot hear the caller twice. Every AI call also gets a health verdict, so problems like long silences or a failed transfer show up in plain words.
+Telleo's agents already handle barge-in on phone lines, block repeated sentences, avoid parroting answers back, match Hindi verbs to the voice's gender and close politely if they cannot hear the caller twice. Every AI call also gets a health verdict, so problems like long silences or a failed transfer show up in plain words.
 
 See it on your own calls
 A 20-minute demo on your script. Compare for yourself.
@@ -8926,7 +9101,7 @@ The funnel tells you where leads drop out. These signals tell you why. Most can 
 
 - Dead air. Silence where the caller expects a reply. Measure the gap between the end of the caller’s speech and the start of the agent’s reply. Track the longest gap per call. Callers on a phone line assume a long silence means the call dropped, and start saying “hello?”.
 - Talk-over and barge-in handling. Look for both voices at once. There are two failures: the agent keeps talking after a real interruption, or it stops mid-sentence for every “haan”. Both show up when you listen.
-- Repeated questions and repeated lines. The agent asks something it already asked, or repeats a sentence. Search transcripts for duplicate agent sentences in the same call.
+- Repeated questions and repeated lines. The agent asks something it already asked, or repeats a sentence. Search transcripts for duplicate agent sentences in the same call. Our study of 14,442 AI calls shows what this looks like in practice.
 - Missed answers. The caller answered but the field is empty, or it holds the wrong value. Compare the transcript with the captured fields on a sample. Short answers are the riskiest. In the Voice of India speech-recognition benchmark, word error rates for clips under two seconds were far higher than for clips over five seconds (for example 18.74% against 10.45% for Amazon’s system).
 - Voicemail and IVR mistakes. Calls marked “not interested” where only a machine spoke, or the agent talking to a voicemail greeting. These inflate your failure rate and waste minutes.
 - Early hang-ups. The share of connected calls that end within the first few seconds after the opening line. This is the clearest test of your opening.

@@ -1,0 +1,39 @@
+section,item,value,unit,calls,note
+daily,2026-12-03 repeated_line,8.2,% of calls,1410,one Hindi admissions campaign
+daily,2026-12-03 stray_half_word,8.4,% of calls,1410,one Hindi admissions campaign
+daily,2026-12-03 long_silence,2.0,% of calls,1410,one Hindi admissions campaign
+daily,2026-12-04 repeated_line,6.2,% of calls,2059,one Hindi admissions campaign
+daily,2026-12-04 stray_half_word,5.9,% of calls,2059,one Hindi admissions campaign
+daily,2026-12-04 long_silence,0.8,% of calls,2059,one Hindi admissions campaign
+daily,2026-12-05 repeated_line,3.7,% of calls,921,one Hindi admissions campaign
+daily,2026-12-05 stray_half_word,4.8,% of calls,921,one Hindi admissions campaign
+daily,2026-12-05 long_silence,1.3,% of calls,921,one Hindi admissions campaign
+daily,2026-12-06 repeated_line,3.7,% of calls,2960,one Hindi admissions campaign
+daily,2026-12-06 stray_half_word,6.1,% of calls,2960,one Hindi admissions campaign
+daily,2026-12-06 long_silence,4.0,% of calls,2960,one Hindi admissions campaign
+daily,2026-12-07 repeated_line,3.5,% of calls,1692,one Hindi admissions campaign
+daily,2026-12-07 stray_half_word,7.6,% of calls,1692,one Hindi admissions campaign
+daily,2026-12-07 long_silence,4.3,% of calls,1692,one Hindi admissions campaign
+daily,2026-12-08 repeated_line,3.2,% of calls,1789,one Hindi admissions campaign
+daily,2026-12-08 stray_half_word,8.0,% of calls,1789,one Hindi admissions campaign
+daily,2026-12-08 long_silence,4.8,% of calls,1789,one Hindi admissions campaign
+daily,2026-12-09 repeated_line,5.3,% of calls,2886,one Hindi admissions campaign
+daily,2026-12-09 stray_half_word,0.03,% of calls,2886,one Hindi admissions campaign
+daily,2026-12-09 long_silence,5.0,% of calls,2886,one Hindi admissions campaign
+before_after,repeated_line before,7.0,% of calls,3469,before the fix
+before_after,repeated_line after,4.0,% of calls,10248,after the fix
+before_after,restarted_reply before,3.9,% of calls,3469,before the fix
+before_after,restarted_reply after,0.8,% of calls,10248,after the fix
+before_after,long_silence before,1.3,% of calls,3469,before the fix
+before_after,long_silence after,4.2,% of calls,10248,after the fix
+before_after,stray_half_word before,6.8,% of calls,10833,before the fix
+before_after,stray_half_word after,0.03,% of calls,2935,after the fix
+first_reply_to_course_question,just yes or ok,18.2,% of replies,1000,random sample
+first_reply_to_course_question,silent or hung up,17.8,% of replies,1000,random sample
+first_reply_to_course_question,unclear or off topic,16.3,% of replies,1000,random sample
+first_reply_to_course_question,named a course,14.9,% of replies,1000,random sample
+first_reply_to_course_question,not interested,13.2,% of replies,1000,random sample
+first_reply_to_course_question,for someone else,6.7,% of replies,1000,random sample
+first_reply_to_course_question,asked something else,4.7,% of replies,1000,random sample
+first_reply_to_course_question,asked what it meant,4.6,% of replies,1000,random sample
+first_reply_to_course_question,undecided or call later,3.6,% of replies,1000,random sample

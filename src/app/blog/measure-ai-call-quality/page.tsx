@@ -131,7 +131,9 @@ export default function Page() {
         </li>
         <li>
           <strong>Repeated questions and repeated lines.</strong> The agent asks something it already asked, or repeats
-          a sentence. Search transcripts for duplicate agent sentences in the same call.
+          a sentence. Search transcripts for duplicate agent sentences in the same call. Our{" "}
+          <Link href="/research/what-makes-ai-calls-sound-natural-2026/">study of 14,442 AI calls</Link> shows what this looks
+          like in practice.
         </li>
         <li>
           <strong>Missed answers.</strong> The caller answered but the field is empty, or it holds the wrong value.
