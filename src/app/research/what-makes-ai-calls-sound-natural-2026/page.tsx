@@ -113,7 +113,23 @@ export default function Page() {
       </div>
       <p>
         We tested both scripts on 45 real caller replies. The old one read the list out again in 27 of them, the new one in 1.
-        It went live on 10 December, so we don&apos;t know yet whether more callers name a course. We will add that result here.
+        It went live on 10 December.
+      </p>
+      <h3 id="first-results">First results, 10 December</h3>
+      <p>
+        We compared the first 1,881 calls on the new script with the 2,873 calls from the day before.
+      </p>
+      <DataTable
+        head={["When the course question came up", "Old", "New"]}
+        rows={[
+          ["Agent read the full list out again", "46%", "0.6%"],
+          ["Caller said what they want to study, when asked more than once", "22%", "28%"],
+          ["Caller said what they want to study, all calls", "26%", "28%"],
+        ]}
+      />
+      <p>
+        Plain words helped the people who were lost: more of them answered the second time. Across all calls the gain is 2 points,
+        which is within the margin of error. This is one day against another, so treat it as an early sign, not proof.
       </p>
 
       <h2 id="hello">“Hello?” is a line check, not an answer</h2>
@@ -176,9 +192,10 @@ export default function Page() {
 
       <h2 id="goodbye">End the call once</h2>
       <p>
-        On one day, 96 of 1,996 calls had two goodbyes. In some, the conversation had started up again. In others, the agent wished
-        the caller a good day, the caller politely said “haan”, and the agent took that as a new turn and said goodbye again. Since 10 December, a plain “haan”, “achha” or “okay”
-        after the goodbye lets the call end. A real question still keeps it open.
+        Sometimes the agent wished the caller a good day, the caller politely said “haan”, and the agent took that as a new turn and
+        said goodbye again. It is a small thing, and it sounds exactly like a machine. Since 10 December, a plain “haan”, “achha” or
+        “okay” after the goodbye lets the call end. A real question still keeps it open. The second goodbye went from 20 of 2,873
+        calls on 9 December to none of the next 1,881.
       </p>
 
       <h2 id="silences">The silence increase that wasn&apos;t real</h2>
@@ -208,6 +225,7 @@ export default function Page() {
           ["Agent repeated a line", "7.0%", "4.0%", "3,469 and 10,248"],
           ["Agent kept restarting the same reply", "3.9%", "0.8%", "3,469 and 10,248"],
           ["Stray half-word", "6.8%", "0.03%", "10,833 and 2,935"],
+          ["Second goodbye after a plain “haan”", "0.7%", "0%", "2,873 and 1,881"],
           ["Avoidable long silence (3.5 seconds or more)", "7.3%", "7.2%", "1,000 and 1,000 recordings"],
         ]}
       />
@@ -234,7 +252,8 @@ export default function Page() {
         <li><strong>Before and after.</strong> Repeated lines and restarted replies are split at the evening of 4 December. Stray half-words are split at 9 December, when that fix went live.</li>
         <li><strong>Repeated lines and restarted replies</strong> are counted automatically on every call. Stray half-words and bare “Hello?”s were counted from transcripts.</li>
         <li><strong>Silences</strong> were timed from 2,000 recordings of calls lasting 20 seconds to 3 minutes: 1,000 from 3–4 December and 1,000 from 7–9 December. We count pauses of 3.5 seconds or more that end when the agent speaks. We leave out the 8-second wait the agent gives a silent caller before asking if they are there. The margin is about 2 points either way.</li>
-        <li><strong>Smaller samples.</strong> The 203, 128 and 96 call counts come from shorter windows within or just before this period. The 1,695 recovered replies cover all campaigns.</li>
+        <li><strong>Smaller samples.</strong> The 203 and 128 call counts come from shorter windows within or just before this period. The 1,695 recovered replies cover all campaigns.</li>
+        <li><strong>First results, 10 December.</strong> “All calls” means calls where the agent read out the four course names. An AI model judged from the transcript whether the caller said what they want to study: 336 of 1,299 with the old script and 232 of 831 with the new one. For those asked more than once, 141 of 647 and 130 of 467. The margin is about 4 points for all calls and 5 points for those asked more than once.</li>
         <li><strong>Limits.</strong> This was not a controlled experiment. We released several changes in one week, so a change in a number can have more than one cause. Speech recognition makes mistakes, especially with dialect and background noise. One campaign in one region does not represent every caller in India.</li>
       </ul>
       <p>

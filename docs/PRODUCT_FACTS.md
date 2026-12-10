@@ -261,4 +261,6 @@ All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) �
 - Keep the parts that did not improve (avoidable long silences 7.3% → 7.2%, timed from 2,000 recordings; repeats back
   up on 9 December). The first version said silences rose from 1.3% to 4.2%. That was our counter changing, not the calls;
   corrected the same day, and the correction note stays on the page.
-- The 10 December changes have no live results yet.
+- 10 December results (9 Dec vs the first 1,881 calls on the new script): list re-read 46% → 0.6%; caller says what they
+  want to study when asked more than once 22% → 28%; all calls 26% → 28% (within the margin, never claim it as a gain);
+  second goodbye after a plain "haan" 20 of 2,873 → 0 of 1,881. One day against another, so "early sign" only.

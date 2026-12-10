@@ -30,3 +30,11 @@ first_reply_to_course_question,for someone else,6.7,% of replies,1000,random sam
 first_reply_to_course_question,asked something else,4.7,% of replies,1000,random sample
 first_reply_to_course_question,asked what it meant,4.6,% of replies,1000,random sample
 first_reply_to_course_question,undecided or call later,3.6,% of replies,1000,random sample
+script_test,read list again old script,46.2,% of calls,1300,9 December
+script_test,read list again new script,0.6,% of calls,892,10 December
+script_test,said what to study when asked more than once old script,21.8,% of calls,647,9 December
+script_test,said what to study when asked more than once new script,27.8,% of calls,467,10 December
+script_test,said what to study all old script,25.9,% of calls,1299,9 December
+script_test,said what to study all new script,27.9,% of calls,831,10 December
+script_test,second goodbye after plain yes before,0.7,% of calls,2873,9 December
+script_test,second goodbye after plain yes after,0,% of calls,1881,10 December
