@@ -119,14 +119,20 @@ export default function Page() {
       <p>
         We compared the first 1,881 calls on the new script with the 2,873 calls from the day before.
       </p>
-      <DataTable
-        head={["When the course question came up", "Old", "New"]}
-        rows={[
+      <dl className="mt-5 divide-y divide-line rounded-2xl border border-line bg-white px-4 sm:px-5">
+        {[
           ["Agent read the full list out again", "46%", "0.6%"],
           ["Caller said what they want to study, when asked more than once", "22%", "28%"],
           ["Caller said what they want to study, all calls", "26%", "28%"],
-        ]}
-      />
+        ].map(([what, before, after]) => (
+          <div key={what} className="flex items-center justify-between gap-4 py-3">
+            <dt className="text-[0.95rem] leading-snug text-ink">{what}</dt>
+            <dd className="shrink-0 whitespace-nowrap text-right font-bold tabular-nums text-ink">
+              <span className="font-medium text-slate-500">{before}</span> → {after}
+            </dd>
+          </div>
+        ))}
+      </dl>
       <p>
         Plain words helped the people who were lost: more of them answered the second time. Across all calls the gain is 2 points,
         which is within the margin of error. This is one day against another, so treat it as an early sign, not proof.

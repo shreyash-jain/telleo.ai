@@ -2931,12 +2931,9 @@ We tested both scripts on 45 real caller replies. The old one read the list out 
 
 ### First results, 10 December
 We compared the first 1,881 calls on the new script with the 2,873 calls from the day before.
-When the course question came up | Old | New |
-
-Agent read the full list out again | 46% | 0.6% |
-Caller said what they want to study, when asked more than once | 22% | 28% |
-Caller said what they want to study, all calls | 26% | 28% |
-
+Agent read the full list out again46% → 0.6%
+Caller said what they want to study, when asked more than once22% → 28%
+Caller said what they want to study, all calls26% → 28%
 Plain words helped the people who were lost: more of them answered the second time. Across all calls the gain is 2 points, which is within the margin of error. This is one day against another, so treat it as an early sign, not proof.
 
 ## “Hello?” is a line check, not an answer
