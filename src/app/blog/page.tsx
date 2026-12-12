@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Clock } from "lucide-react";
 import { PageShell, pageMetadata } from "@/components/PageShell";
 import { JsonLd } from "@/components/JsonLd";
-import { POSTS, postPath } from "@/content/posts";
+import { POSTS, postDate, postDateLabel, postPath } from "@/content/posts";
 import { SITE } from "@/lib/site";
 
 export const metadata = pageMetadata("/blog/");
@@ -30,14 +30,14 @@ export default function BlogIndex() {
           "@type": "Blog",
           name: "The Telleo Blog",
           url: `${SITE}/blog/`,
-          blogPost: POSTS.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: `${SITE}${postPath(p.slug)}`, datePublished: p.published })),
+          blogPost: POSTS.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: `${SITE}${postPath(p.slug)}`, datePublished: p.published, dateModified: postDate(p) })),
         }}
       />
       <section className="wrap py-16 md:py-20">
         {lead && (
           <Link href={postPath(lead.slug)} className={`card card-hover group grid overflow-hidden bg-gradient-to-br md:grid-cols-[1.4fr_1fr] ${CAT_TINT[lead.category] ?? ""}`}>
             <div className="p-8 md:p-10">
-              <p className="eyebrow">{lead.category}</p>
+              <p className="eyebrow">{lead.category} <span className="font-medium normal-case tracking-normal text-slate-500">· <time dateTime={postDate(lead)}>{postDateLabel(lead)}</time></span></p>
               <h2 className="mt-3 text-3xl font-extrabold leading-tight tracking-tight text-ink group-hover:text-brand-700">{lead.title}</h2>
               <p className="mt-4 text-lg leading-relaxed text-slate-600">{lead.description}</p>
               <p className="mt-6 inline-flex items-center gap-1 font-bold text-brand-700">Read the guide <ArrowRight className="h-4 w-4" /></p>
@@ -57,7 +57,11 @@ export default function BlogIndex() {
               <p className="eyebrow">{p.category}</p>
               <h2 className="mt-3 text-xl font-extrabold leading-snug text-ink group-hover:text-brand-700">{p.title}</h2>
               <p className="mt-3 flex-1 text-slate-600">{p.description}</p>
-              <p className="mt-5 flex items-center gap-1.5 text-sm text-slate-500"><Clock className="h-3.5 w-3.5" /> {p.readMinutes} min read</p>
+              <p className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500">
+                <time dateTime={postDate(p)}>{postDateLabel(p)}</time>
+                <span aria-hidden>·</span>
+                <span className="inline-flex items-center gap-1.5"><Clock className="h-3.5 w-3.5" /> {p.readMinutes} min read</span>
+              </p>
             </Link>
           ))}
         </div>

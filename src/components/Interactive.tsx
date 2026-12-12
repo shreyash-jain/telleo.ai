@@ -28,14 +28,15 @@ export function RotatingWords({ words, className = "" }: { words: string[]; clas
   );
 }
 
-const SAMPLE_SRC = "/audio/telleo-sample-call-admissions-2.mp3";
+/** The real admissions call, with the student’s name beeped (same call as /call-recordings/#admissions-father-hinglish). */
+const SAMPLE_SRC = "/recordings/admissions-father-hinglish.mp3";
 
 /** Compact player for the real recorded call. */
 export function SamplePlayer({ dark = true }: { dark?: boolean }) {
   const ref = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const [t, setT] = useState(0);
-  const [d, setD] = useState(313);
+  const [d, setD] = useState(299);
 
   const toggle = () => {
     const a = ref.current;

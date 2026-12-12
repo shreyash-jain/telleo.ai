@@ -66,8 +66,12 @@ The React component is `src/components/Logo.tsx`.
    Meta pixel and Ads tags on telleo.ai. Add a hostname condition or use a separate container.
 7. **Confirm**: the Enterprise tier (no public price), the demo promise ("we'll set up an agent around your use
    case and call your phone"), and how TRAI's Sept 2026 A2P declaration is handled for customers' AI calls.
-8. The sample recording `public/audio/telleo-sample-call-admissions-2.mp3` is a real Shiksha Nation admissions
-   call (5:12). It names the institute and a child ("Srishti"); confirm you have permission to publish it.
+8. **Real call recordings** (`public/recordings/`, shown on the home page and `/call-recordings/`) are five real
+   production calls, redacted: every spoken name, email and phone number is beeped and long silences shortened
+   (pipeline and audit steps: `scripts/recordings/README.md`). Two are Shiksha Nation admissions calls and name the
+   institute and its fees; confirm the client is happy to be heard. The old unredacted hero sample
+   (`public/audio/telleo-sample-call-admissions-2.mp3`, which said a child's name) was removed on 2026-12-12; the hero
+   player now plays the redacted version of the same call.
 
 ## Search and AI-assistant visibility (checked 2026-11-02)
 

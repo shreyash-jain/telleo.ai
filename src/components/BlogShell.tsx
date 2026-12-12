@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Clock, Lightbulb, AlertTriangle, Info } from "lucide-react";
-import { POSTS, findPost, postPath } from "@/content/posts";
+import { POSTS, findPost, formatPostDate, postDate, postDateLabel, postPath } from "@/content/posts";
 import type { Faq, Source } from "@/content/types";
 import { SITE, TEST_LINE, TEST_LINE_DISPLAY, bookHref } from "@/lib/site";
 import { seoMetadata } from "@/lib/seo";
 import { Breadcrumbs, CtaBand, FaqList } from "./ui";
 import { JsonLd } from "./JsonLd";
 
-const fmt = (d: string) =>
-  new Date(`${d}T00:00:00Z`).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const fmt = formatPostDate;
 
 export function postMetadata(slug: string): Metadata {
   const p = findPost(slug);
@@ -71,7 +70,13 @@ export function BlogShell({
           <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500">
             <span>By the Telleo team</span>
             <span aria-hidden>·</span>
-            <time dateTime={p.updated ?? p.published}>{p.updated ? `Updated ${fmt(p.updated)}` : fmt(p.published)}</time>
+            <span>Published <time dateTime={p.published}>{fmt(p.published)}</time></span>
+            {p.updated && (
+              <>
+                <span aria-hidden>·</span>
+                <span>Updated <time dateTime={p.updated}>{fmt(p.updated)}</time></span>
+              </>
+            )}
             <span aria-hidden>·</span>
             <span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5" /> {p.readMinutes} min read</span>
           </p>
@@ -125,6 +130,7 @@ export function BlogShell({
                 <Link key={r.slug} href={postPath(r.slug)} className="card card-hover group p-6">
                   <p className="eyebrow">{r.category}</p>
                   <p className="mt-2 font-bold leading-snug text-ink group-hover:text-brand-700">{r.title}</p>
+                  <p className="mt-2 text-sm text-slate-500"><time dateTime={postDate(r)}>{postDateLabel(r)}</time></p>
                   <p className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-brand-700">Read <ArrowRight className="h-3.5 w-3.5" /></p>
                 </Link>
               ))}

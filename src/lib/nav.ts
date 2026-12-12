@@ -42,6 +42,8 @@ export const COMPARE_NAV = [
 ] as const;
 
 export const RESOURCE_NAV = [
+  { href: "/try-ai-call/", label: "Try a live AI call" },
+  { href: "/call-recordings/", label: "Real call recordings" },
   { href: "/engine-v2/", label: "What's new: Engine v2" },
   { href: "/how-it-works/", label: "How it works" },
   { href: "https://docs.telleo.ai", label: "API docs" },
