@@ -1,10 +1,12 @@
 /**
- * "Try the AI call" (exhibition QR page). The form saves the visitor as a lead in the
- * "Telleo – Try AI call (Exhibition)" list on the Telleo demo institute, using the same open
- * lead endpoint as leadSubmit.ts. No phone is asked: the backend matches the next inbound
- * call to the oldest form waiting from the last few minutes, writes the caller's number onto
- * the lead, and answers as the admission counsellor of the organisation they typed, in the
- * language they picked. So the visitor should dial right after submitting.
+ * "Try the AI call" (/try-ai-call/, linked from the home page and the exhibition QR). The
+ * form saves the visitor as a lead in the "Telleo – Try AI call (Exhibition)" list on the
+ * Telleo demo institute, using the same open lead endpoint as leadSubmit.ts. The number the
+ * visitor will call from is then sent to the demo's own caller endpoint (not with the lead,
+ * where it would trip the one-lead-per-person check and break "try another language"). The
+ * backend gives an inbound call the waiting form with the caller's number, never anyone
+ * else's; forms with no number fall back to the oldest waiting one. It then answers as the
+ * admission counsellor of the organisation they typed, in the language they picked.
  * Browser-side, like leadSubmit.ts.
  */
 import { TEST_LINE, TEST_LINE_DISPLAY } from "./site";
@@ -22,6 +24,15 @@ const FIELD = {
   organisation: "c750cc32-a2ad-4521-bc5e-d140aae43b0d",
   language: "53958528-8be4-4f95-9168-c3d26e8897e4",
 } as const;
+
+/** Digits of a phone the visitor typed, as +<digits>; 10 digits are taken as an Indian mobile. Null if not a phone. */
+export function normalisePhone(raw: string): string | null {
+  let d = raw.replace(/\D/g, "");
+  if (d.length === 11 && d.startsWith("0")) d = d.slice(1);
+  if (d.length === 10) return /^[6-9]/.test(d) ? `+91${d}` : null;
+  if (d.length >= 11 && d.length <= 15 && !raw.trim().startsWith("0")) return `+${d}`;
+  return null;
+}
 
 export const DIAL_NUMBER = TEST_LINE;
 export const DIAL_DISPLAY = TEST_LINE_DISPLAY;
@@ -54,7 +65,7 @@ export type SubmitResult =
 
 const isLeadId = (s: string) => /^[0-9a-f-]{32,36}$/i.test(s.trim());
 
-/** Saves the visitor as a lead (no phone: the call supplies it). */
+/** Saves the visitor as a lead (the number they will call from goes to setDemoCaller). */
 export async function submitDemoLead(input: {
   name: string;
   organisation: string;
@@ -88,6 +99,23 @@ export async function submitDemoLead(input: {
     return { ok: false, error: "network" };
   } catch {
     return { ok: false, error: "network" };
+  }
+}
+
+/**
+ * Records the number the visitor will call from on their waiting demo lead, so their call
+ * finds their form. False if not accepted (or an older backend without the endpoint): the
+ * call then falls back to the oldest waiting form, as before.
+ */
+export async function setDemoCaller(leadId: string, phone: string): Promise<boolean> {
+  try {
+    const res = await fetch(
+      `${API_BASE}/admin-core-service/open/v1/ai-demo-call/lead/${encodeURIComponent(leadId)}/caller`,
+      { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ phone }) },
+    );
+    return res.ok;
+  } catch {
+    return false;
   }
 }
 

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "01",
+  "slug": "real-estate-owner-hinglish",
+  "keep": [
+   [
+    0,
+    66.8
+   ],
+   [
+    284.5,
+    387.9
+   ]
+  ],
+  "turnsFrom": "tx",
+  "mute": [],
+  "textFix": [
+   [
+    "Tellio",
+    "Telleo"
+   ]
+  ]
+ },
+ {
+  "id": "06",
+  "slug": "admissions-grandmother-hindi",
+  "mute": [
+   [
+    1,
+    38.5,
+    39.75,
+    "name"
+   ],
+   [
+    1,
+    40.85,
+    41.8,
+    "name"
+   ]
+  ],
+  "textFix": [
+   [
+    "math की fees",
+    "MIP की fees"
+   ],
+   [
+    "fees for math",
+    "fees for MIP"
+   ],
+   [
+    "ठीक तो बात है",
+    "fees तो बहुत है"
+   ],
+   [
+    "That is fine.",
+    "The fee is quite high."
+   ],
+   [
+    "QOT",
+    "QT"
+   ]
+  ]
+ },
+ {
+  "id": "07",
+  "slug": "crm-demo-booking-english",
+  "mute": [
+   [
+    1,
+    228.4,
+    231.5,
+    "email"
+   ],
+   [
+    1,
+    233.6,
+    237.0,
+    "phone"
+   ],
+   [
+    1,
+    163.75,
+    164.95,
+    "name"
+   ]
+  ],
+  "textFix": [
+   [
+    "Womb Sales",
+    "Voom Sales"
+   ],
+   [
+    "WoomSales",
+    "Voom Sales"
+   ]
+  ],
+  "dropTurns": [
+   "Hi [name], I am Arushi"
+  ]
+ },
+ {
+  "id": "08",
+  "slug": "english-to-hindi-switch",
+  "mute": [
+   [
+    1,
+    258.7,
+    261.0,
+    "email"
+   ]
+  ],
+  "textFix": [
+   [
+    "Womb Sales",
+    "Voom Sales"
+   ],
+   [
+    "WoomSales",
+    "Voom Sales"
+   ],
+   [
+    "Woomsales",
+    "Voom Sales"
+   ]
+  ]
+ },
+ {
+  "id": "00",
+  "slug": "admissions-father-hinglish",
+  "mute": [],
+  "textFix": [
+   [
+    "शिक्षानिधि में",
+    "Shiksha Nation में"
+   ],
+   [
+    "In Shikshanidhi,",
+    "At Shiksha Nation,"
+   ]
+  ]
+ }
+]

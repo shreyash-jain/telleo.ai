@@ -1,0 +1,8 @@
+# Working folders: raw recordings and unredacted transcripts. Never commit these.
+src/
+tx/
+seg/
+out/
+verify_tx/
+# Names heard on the calls, for emit.py's leak check.
+pii_terms.txt

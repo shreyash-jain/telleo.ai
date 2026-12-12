@@ -8,6 +8,8 @@ import { HeroCallDemo } from "@/components/HeroCallDemo";
 import { RotatingWords, SamplePlayer } from "@/components/Interactive";
 import { RoiCalculator } from "@/components/RoiCalculator";
 import { SampleCalls } from "@/components/SampleCalls";
+import { RealCalls } from "@/components/RealCalls";
+import { TryAiCallPromo } from "@/components/TryAiCallPromo";
 import { PricingCards } from "@/components/Pricing";
 import { DemoForm } from "@/components/DemoForm";
 import { Clients } from "@/components/Clients";
@@ -15,7 +17,7 @@ import { BuilderMock, HealthLog, IntelligenceCard, OutcomeFlow } from "@/compone
 import { Check, CheckList, FaqList, Icon, SectionHeading } from "@/components/ui";
 import { USE_CASES } from "@/content/useCases";
 import { INDUSTRIES } from "@/content/industries";
-import { POSTS, postPath } from "@/content/posts";
+import { POSTS, formatPostDate, postPath } from "@/content/posts";
 import { LandscapeMap, Legend } from "@/components/research/charts";
 import {
   HOME_MAP_LABELS, LANDSCAPE_CSV, LANDSCAPE_SLUG, OTHERS, PHONE_MAP_LABELS, TELLEO, VENDORS, capCount, landscapeMapPoints,
@@ -137,6 +139,12 @@ export default function Home() {
                 <PhoneCall className="h-4 w-4 text-brand" /> Talk to our AI: {TEST_LINE_DISPLAY}
               </a>
             </div>
+            <p className="mt-4 text-sm text-slate-400">
+              <Link href="/try-ai-call/" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 hover:decoration-brand" data-track="try_ai_call_hero">
+                Try a free AI call in your language
+              </Link>{" "}
+              · हिन्दी, தமிழ், తెలుగు, বাংলা, मराठी and 5 more
+            </p>
             <div className="mt-6 max-w-md">
               <SamplePlayer />
             </div>
@@ -180,13 +188,30 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ───────────── Try a live AI call (/try-ai-call/) ───────────── */}
+      <TryAiCallPromo />
+
+      {/* ───────────── Real recorded calls ───────────── */}
+      <section id="real-calls" className="scroll-mt-20 border-b border-line bg-white">
+        <div className="wrap py-20 md:py-28">
+          <SectionHeading
+            eyebrow="Real call recordings"
+            title="Real calls. Real callers. Hindi, Hinglish and English."
+            lede="Recorded Telleo calls with people who enquired: objections, a mid-call switch from English to Hindi, and a booked next step every time. Personal details are beeped out."
+          />
+          <div className="mt-10">
+            <RealCalls compact />
+          </div>
+        </div>
+      </section>
+
       {/* ───────────── Sample calls ───────────── */}
       <section id="sample-calls" className="scroll-mt-20 border-b border-line bg-paper">
         <div className="wrap py-20 md:py-28">
           <SectionHeading
             eyebrow="Sample calls"
             title="Hear Telleo on your kind of call."
-            lede="Four everyday calls, each in Hinglish, English and Bengali. Pick one and follow the transcript as it plays."
+            lede="Four everyday scripted calls, each in Hinglish, English and Bengali, voiced by Telleo’s own voices. Pick one and follow the transcript as it plays."
           />
           <div className="mt-10">
             <SampleCalls />
@@ -645,7 +670,11 @@ export default function Home() {
                   {posts.map((p) => (
                     <li key={p.slug}>
                       <Link href={postPath(p.slug)} className="group flex items-start gap-2 font-semibold text-ink hover:text-brand-700">
-                        <Sparkles className="mt-1 h-4 w-4 shrink-0 text-brand-700" /> {p.title}
+                        <Sparkles className="mt-1 h-4 w-4 shrink-0 text-brand-700" />
+                        <span>
+                          {p.title}
+                          <time dateTime={p.published} className="mt-0.5 block text-xs font-medium text-slate-500">{formatPostDate(p.published)}</time>
+                        </span>
                       </Link>
                     </li>
                   ))}

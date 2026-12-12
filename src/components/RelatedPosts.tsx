@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { POSTS, postPath } from "@/content/posts";
+import { POSTS, postDate, postDateLabel, postPath } from "@/content/posts";
 
 /** Link a product, industry or use-case page to its supporting editorial guides. */
 export function RelatedPosts({ path }: { path: string }) {
@@ -15,6 +15,7 @@ export function RelatedPosts({ path }: { path: string }) {
             <Link key={post.slug} href={postPath(post.slug)} className="card card-hover p-6">
               <p className="eyebrow">{post.category}</p>
               <p className="mt-2 font-bold leading-snug text-ink">{post.title}</p>
+              <p className="mt-2 text-sm text-slate-500"><time dateTime={postDate(post)}>{postDateLabel(post)}</time></p>
             </Link>
           ))}
         </div>

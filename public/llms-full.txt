@@ -1,6 +1,6 @@
 # Telleo — full site text
 
-Generated 2026-12-10 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
+Generated 2026-12-12 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
 
 
 ---
@@ -15,8 +15,9 @@ call every lead. qualify buyers. book the demo. chase payments. answer your line
 In Hinglish, too.
 Telleo is an AI telecaller that phones every new enquiry in about 60 seconds, holds a natural conversation in Hindi, English or Hinglish, captures the answers you need, books the meeting or hands the hot lead to your team, and writes the outcome into your CRM.
 Book a demo Talk to our AI: +91 80356 14126
+Try a free AI call in your language · हिन्दी, தமிழ், తెలుగు, বাংলা, मराठी and 5 more
 Hear a real AI admissions call
-5:13
+4:59
 
 - Telephony included
 - No code
@@ -112,10 +113,89 @@ Built for teams that live on the phone
 - Travel & hospitality
 - Recruitment
 
+Try it live, free
+
+## Hear an AI admission counsellor for your institute, in your language.
+Type your institute’s name, pick one of 10 languages and your phone dials. A Telleo agent picks up as your institute’s admission counsellor, so you hear exactly what an enquiring parent would. About a minute, no sign-up.
+Try a live AI call Or just call +91 80356 14126
+
+Pick a language to start
+
+- English Live demo
+- Hinglish Live demo
+- हिन्दी Hindi
+- தமிழ் Tamil
+- മലയാളം Malayalam
+- ಕನ್ನಡ Kannada
+- తెలుగు Telugu
+- मराठी Marathi
+- বাংলা Bengali
+- ગુજરાતી Gujarati
+
+Real call recordings
+
+## Real calls. Real callers. Hindi, Hinglish and English.
+Recorded Telleo calls with people who enquired: objections, a mid-call switch from English to Hindi, and a booked next step every time. Personal details are beeped out.
+
+Recorded calls
+English Hindi 3:55 Caller switches from English to Hindi mid-call Hinglish 2:47 Real estate owner asks about site visits, then books a demo English 3:47 Sceptical prospect, English, demo booked Hindi 4:46 Grandmother asks about fees, agent offers a lower-cost course Hinglish 4:58 Parent enquiry: qualified, fees explained, callback booked
+Real calls made by Telleo AI agents. Names, emails and phone numbers are beeped out, and long silences shortened.
+
+Caller switches from English to Hindi mid-call
+AI agent Arushi · B2B software (sales CRM) · Demo booked
+0:00 / 3:55
+
+Tap a line to jump there Hide English translation
+
+- Caller · 0:00 Hello.
+- Caller · 0:02 Hello
+- AI agent · 0:03 Hello, am I speaking with name beeped ? This is Arushi from Vacademy.
+- Caller · 0:04 Hello.
+- Caller · 0:08 Yes, this is name beeped .
+- AI agent · 0:09 Good afternoon name beeped , I'm Arushi, Voom Sales AI calling a... Voom Sales brings lead capture, AI calling, WhatsApp and follow-up automation into one CRM, helping teams respond sooner and keep track of enquiries. May I take two minutes to understand how your team handles new leads?
+- Caller · 0:29 Um. Yes, currently we are using some tools
+- AI agent · 0:34 Where do most of your inquiries come from, Meta ads, Google lead forms, your website, referrals, or walk-ins?
+- Caller · 0:41 All of this you have mentioned already
+- AI agent · 0:45 Roughly how many new inquiries arrive each month? And how many people handle them?
+- Caller · 0:51 Around 3 to 4,000 and we have 20 counselors.
+- AI agent · 0:55 You have a good volume of leads and a sizable team. How quickly does a new inquiry usually receive its first call?
+- Caller · 1:02 Within like 30 minutes, uh, yeah.
+- AI agent · 1:06 That's a good response So with 3 to 4,000 inquiries and 20 counselors, what would you most like to improve response time, qualification, follow-up, or visibility?
+- Caller · 1:18 मैं समझ नहीं पा रहा हूँ आप क्या बोल रहे हैं। I am not able to understand what you are saying.
+- AI agent · 1:21 I can clarify. I mean, what is the biggest challenge for your team right now?
+- Caller · 1:24 आप हिंदी में बात कर सकते हैं क्या? Can you speak in Hindi?
+- AI agent · 1:27 ज़रूर मैं हिंदी में बात कर सकती हूँ। आपकी टीम के लिए अभी सबसे बड़ी चुनौती क्या है? Sure, I can speak in Hindi. What is the biggest challenge for your team right now?
+- Caller · 1:32 हूँ हूँ चुनौती lead ढूंढना Mm-hmm. The challenge is finding leads
+- AI agent · 1:36 क्या आप leads को सही counsellor तक पहुँचाने में या उनके follow-ups को track करने में कोई चुनौती महसूस करते हैं? Do you feel any challenge in getting leads to the right counsellor or tracking their follow-ups?
+- Caller · 1:44 नहीं मैंने बताया तो मेरे को lead ढूंढने में ही problems आती हैं। No, as I told you, I face problems in finding leads itself.
+- AI agent · 1:48 leads को सही counselor तक पहुँचाने में और उनके follow-ups को manage करने में दिक्कत आती है? Voom Sales में leads को score किया difficulty in routing leads to the right counselor and managing their follow-ups? In Voom Sales, leads are scored
+- Caller · 1:54 नहीं, leads leads ढूंढने में problem आती है काउंसलर को पहुंचाने में नहीं No, leads leads There is a problem in finding them, not in delivering them to the counselor.
+- AI agent · 2:01 leads को ढूंढने में दिक्कत आती है, counselor तक पहुँचाने में नहीं। क्या आप मुझे बता सकती हैं कि leads ढूंढने में किस तरह की समस्या आती है? Difficulty comes in finding leads, not in delivering them to counselors. Could you tell me what kind of problems come in finding leads?
+- Caller · 2:10 Leads नहीं मिल पा रही हमको। We are not able to get leads.
+- AI agent · 2:12 लीड्स की उपलब्धता में कमी है? Voom Sales Meta lead ads, Google lead forms, website forms और webhook से लीड्स को एक जगह लाता है। क्या आप अपने inquiry workflow के हिसाब से इसका डेमो देखना चाहेंगी? There is a shortage in the availability of leads? Voom Sales brings leads to one place from Meta lead ads, Google lead forms, website forms, and webhook. Would you like to see its demo according to your inquiry workflow?
+- Caller · 2:24 नहीं आपने पर solution तो बताया ही नहीं। No, but you haven't given any solution yet.
+- AI agent · 2:27 माफ़ कीजिएगा मैं आपकी बात पूरी तरह समझ नहीं पाई। क्या आप कृपया दोहरा सकती हैं? Excuse me, I could not understand you completely. Could you please repeat?
+- Caller · 2:32 अपने solutions तो बताए नहीं मेरे को कि कैसे मैं leads search कर सकता हूँ how I can identify more leads You didn't tell me your solutions as to how I can search for leads, how I can identify more leads.
+- AI agent · 2:40 Voom Sales सीधे leads generate नहीं करता है, बल्कि यह आपके मौजूदा sources जैसे Meta और Google से आने वाली leads को एक CRM में व्यवस्थित करता है। इससे आप अपनी मौजूदा leads को बेहतर तरीके से manage कर पाती हैं। Voom Sales does not generate leads directly, rather it organizes leads coming from your existing sources like Meta and Google into a CRM. This allows you to manage your existing leads in a better way.
+- Caller · 2:53 Okay. Thank you.
+- AI agent · 2:55 क्या आप अपने inquiry workflow के हिसाब से इसका एक 30 minute का free walkthrough देखना चाहेंगी? हमारी business team आपको दिखाएगी कि lead capture, routing, AI calling और follow-ups आपके लिए कैसे काम कर सकते हैं? Would you like to see a free 30-minute walkthrough of this according to your inquiry workflow? Our business team will show you how lead capture, routing, AI calling, and follow-ups can work for you.
+- Caller · 3:09 हां sure Yes sure
+- AI agent · 3:10 23 अक्टूबर को सुबह 11:00 बजे या सोमवार 26 अक्टूबर को दोपहर 3:00 बजे का समय आपके लिए सुविधाजनक रहेगा? Would 11:00 AM on October 23rd or 3:00 PM on Monday, October 26th be convenient for you?
+- Caller · 3:18 हम्म्, कल का रख सकते हैं। Hmm, we can keep it for tomorrow.
+- AI agent · 3:22 ठीक है, तो कल शुक्रवार 23 अक्टूबर को सुबह 11:00 बजे, क्या यह समय आपके लिए ठीक रहेगा? Alright, so tomorrow, Friday, October 23rd at 11:00 AM, will this time be suitable for you?
+- Caller · 3:28 हाँ, ठीक रहेगा। Yes, that will be fine.
+- AI agent · 3:30 बहुत बढ़िया, तो मैं आपके लिए शुक्रवार, 23 अक्टूबर को सुबह 11:00 बजे का डेमो बुक कर रही हूँ। आपके work email email beeped पर मैं invite भेज दूँ? Great, so I am booking a demo for you on Friday, October 23rd at 11:00 AM. Should I send an invite to your work email email beeped ?
+- Caller · 3:40 हाँ, भेज दीजिए। Yes, please send it.
+- AI agent · 3:42 और क्या इसी नंबर पर WhatsApp पर भी confirmation भेजना ठीक रहेगा? And would it be fine to send the confirmation on WhatsApp to this number as well?
+- Caller · 3:47 हम्म। हाँ, भेज सकते हैं आप। Hmm. Yes, you can send it.
+- AI agent · 3:50 ठीक है, हमारी बिजनेस टीम आपको invite और confirmation भेजेगी। आपके समय के लिए धन्यवाद। Alright, our business team will send you the invite and confirmation. Thank you for your time.
+Long silences shortened. The caller's name and work email are beeped. Phone-line audio (8 kHz), as the carrier records it.
+All recordings with full transcripts and key moments
+
 Sample calls
 
 ## Hear Telleo on your kind of call.
-Four everyday calls, each in Hinglish, English and Bengali. Pick one and follow the transcript as it plays.
+Four everyday scripted calls, each in Hinglish, English and Bengali, voiced by Telleo’s own voices. Pick one and follow the transcript as it plays.
 
 Use case
 Lead qualification Qualify a fresh enquiry and book the next step. Appointment booking Turn an enquiry into a confirmed visit with a time. Payment reminder Remind, agree a date and send a payment link. Feedback survey Collect a rating and the reason behind it.
@@ -537,10 +617,10 @@ FAQ
 More in the full FAQ .
 From the blog
 
-- AI Calling for Recruitment: A Candidate Screening Guide
-- AI Calling for Car Dealerships: Book Better Test Drives
-- AI Event Confirmation Calls: Scripts and Attendance
-- AI Customer Feedback Calls: A Survey Script and Workflow
+- AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each12 December 2026
+- AI Calling for Recruitment: A Candidate Screening Guide13 October 2026
+- AI Calling for Car Dealerships: Book Better Test Drives13 October 2026
+- AI Event Confirmation Calls: Scripts and Attendance13 October 2026
 All guides
 
 Will callers know they are talking to an AI? +
@@ -689,9 +769,14 @@ We register DLT with you and you choose the calling windows. TRAI's September 20
 
 ## From the blog
 Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
+Guides
 Sales Call Quality Scorecard: A Practical Coaching Guide
+13 October 2026
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -858,10 +943,13 @@ Yes. Your team can keep calling on Exotel or Airtel IQ, or use Telleo's own clic
 ## From the blog
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 Guides
 AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -1010,10 +1098,13 @@ Every agent follows built-in rules on top of your script: one question at a time
 ## From the blog
 Playbooks
 AI Calling for Recruitment: A Candidate Screening Guide
+13 October 2026
 Playbooks
 AI Calling for Admissions: A Follow-Up Playbook
+10 October 2026
 Guides
 AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -1148,10 +1239,13 @@ Meta lead ads, Google lead forms, any website form via webhook, CSV or Excel imp
 ## From the blog
 Playbooks
 AI Event Confirmation Calls: Scripts and Attendance
+13 October 2026
 Playbooks
 AI Appointment Reminder Calls: Scripts and Workflows
+10 October 2026
 Guides
 AI Calling CRM Integration: A Webhook Workflow Guide
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -1287,10 +1381,13 @@ It infers the rep and the lead from what is said; there is no separate voice-bas
 ## From the blog
 Playbooks
 AI Customer Feedback Calls: A Survey Script and Workflow
+13 October 2026
 Guides
 Sales Call Quality Scorecard: A Practical Coaching Guide
+13 October 2026
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -1419,8 +1516,10 @@ Yes. Search and filter the call log by outcome, date, team, counsellor and more,
 ## From the blog
 Guides
 Sales Call Quality Scorecard: A Practical Coaching Guide
+13 October 2026
 Voice AI
 How to Measure AI Call Quality: Metrics That Matter
+25 September 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -1450,7 +1549,7 @@ Hinglish · female voice Telleo agent · transcript
 - AI agent जी ज़रूर। बस इतना जानना था, बेटी के लिए online batch चाहिए या offline?Of course. I just wanted to know, would your daughter prefer an online or offline batch?
 
 Hear a real AI admissions call
-5:13
+4:59
 
 The voice library
 
@@ -1601,10 +1700,13 @@ Yes. Alongside Hindi, English and Hinglish, Telleo agents speak Tamil, Telugu, M
 ## From the blog
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Playbooks
 How to Write an AI Calling Script (With Templates)
+25 September 2026
 Voice AI
 Hinglish Voice AI: How to Judge Call Quality
+25 September 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -1639,7 +1741,7 @@ Engine v2 · interruption handled Telleo agent · transcript
 - AI agent Fees program के हिसाब से है, बत्तीस से पचास हज़ार के बीच। Weekend या weekday, क्या ठीक रहेगा?It depends on the program, between 32 and 50 thousand. Weekend or weekday, which suits you?
 
 Hear a real AI admissions call
-5:13
+4:59
 
 What changed on the call
 
@@ -1864,10 +1966,13 @@ It is limited to your own outcome list and only records answers that were actual
 ## From the blog
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Guides
 AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 Guides
 AI Calling CRM Integration: A Webhook Workflow Guide
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -1983,17 +2088,456 @@ How do we pay for calls? +
 Calls draw on your account balance, and dialling stops if the balance runs out, so a bill can never run away. Top up to resume.
 
 ## From the blog
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
+25 September 2026
 Compliance
 TRAI and DLT Rules for AI Calling: 2026 Guide
-Guides
-AI Calling Vendor Checklist: 20 Questions to Ask
+25 September 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
 
 Book a demo Call +91 80356 14126
+
+
+---
+
+# AI Call Recordings: Real Calls in Hindi & English | Telleo
+URL: https://telleo.ai/call-recordings/
+
+- Home
+- / Real call recordings
+
+Real call recordings
+
+# Hear real Telleo AI calls in Hindi, Hinglish and English.
+Five real calls made by Telleo AI agents: admission enquiries, a real estate owner, and B2B prospects who push back, including one who switches from English to Hindi mid-call. Follow the transcript as it plays. Names, emails and phone numbers are beeped out.
+Book a demo Talk to our AI: +91 80356 14126
+
+Recorded calls
+English Hindi 3:55 Caller switches from English to Hindi mid-call B2B software (sales CRM) · Demo booked Hinglish 2:47 Real estate owner asks about site visits, then books a demo Real estate · Demo booked English 3:47 Sceptical prospect, English, demo booked B2B software (sales CRM) · Demo booked Hindi 4:46 Grandmother asks about fees, agent offers a lower-cost course Education (online coaching) · Advisor callback booked Hinglish 4:58 Parent enquiry: qualified, fees explained, callback booked Education (online coaching) · Advisor callback booked
+Real calls made by Telleo AI agents. Names, emails and phone numbers are beeped out, and long silences shortened.
+
+Caller switches from English to Hindi mid-call
+AI agent Arushi · B2B software (sales CRM) · Demo booked
+0:00 / 3:55
+
+- 1:24 Caller asks: “आप हिंदी में बात कर सकते हैं क्या?”
+- 1:27 Agent switches to Hindi
+- 2:40 Honest answer: it does not generate leads
+- 3:22 Demo booked for the next day
+Tap a line to jump there Hide English translation
+
+- Caller · 0:00 Hello.
+- Caller · 0:02 Hello
+- AI agent · 0:03 Hello, am I speaking with name beeped ? This is Arushi from Vacademy.
+- Caller · 0:04 Hello.
+- Caller · 0:08 Yes, this is name beeped .
+- AI agent · 0:09 Good afternoon name beeped , I'm Arushi, Voom Sales AI calling a... Voom Sales brings lead capture, AI calling, WhatsApp and follow-up automation into one CRM, helping teams respond sooner and keep track of enquiries. May I take two minutes to understand how your team handles new leads?
+- Caller · 0:29 Um. Yes, currently we are using some tools
+- AI agent · 0:34 Where do most of your inquiries come from, Meta ads, Google lead forms, your website, referrals, or walk-ins?
+- Caller · 0:41 All of this you have mentioned already
+- AI agent · 0:45 Roughly how many new inquiries arrive each month? And how many people handle them?
+- Caller · 0:51 Around 3 to 4,000 and we have 20 counselors.
+- AI agent · 0:55 You have a good volume of leads and a sizable team. How quickly does a new inquiry usually receive its first call?
+- Caller · 1:02 Within like 30 minutes, uh, yeah.
+- AI agent · 1:06 That's a good response So with 3 to 4,000 inquiries and 20 counselors, what would you most like to improve response time, qualification, follow-up, or visibility?
+- Caller · 1:18 मैं समझ नहीं पा रहा हूँ आप क्या बोल रहे हैं। I am not able to understand what you are saying.
+- AI agent · 1:21 I can clarify. I mean, what is the biggest challenge for your team right now?
+- Caller · 1:24 आप हिंदी में बात कर सकते हैं क्या? Can you speak in Hindi?
+- AI agent · 1:27 ज़रूर मैं हिंदी में बात कर सकती हूँ। आपकी टीम के लिए अभी सबसे बड़ी चुनौती क्या है? Sure, I can speak in Hindi. What is the biggest challenge for your team right now?
+- Caller · 1:32 हूँ हूँ चुनौती lead ढूंढना Mm-hmm. The challenge is finding leads
+- AI agent · 1:36 क्या आप leads को सही counsellor तक पहुँचाने में या उनके follow-ups को track करने में कोई चुनौती महसूस करते हैं? Do you feel any challenge in getting leads to the right counsellor or tracking their follow-ups?
+- Caller · 1:44 नहीं मैंने बताया तो मेरे को lead ढूंढने में ही problems आती हैं। No, as I told you, I face problems in finding leads itself.
+- AI agent · 1:48 leads को सही counselor तक पहुँचाने में और उनके follow-ups को manage करने में दिक्कत आती है? Voom Sales में leads को score किया difficulty in routing leads to the right counselor and managing their follow-ups? In Voom Sales, leads are scored
+- Caller · 1:54 नहीं, leads leads ढूंढने में problem आती है काउंसलर को पहुंचाने में नहीं No, leads leads There is a problem in finding them, not in delivering them to the counselor.
+- AI agent · 2:01 leads को ढूंढने में दिक्कत आती है, counselor तक पहुँचाने में नहीं। क्या आप मुझे बता सकती हैं कि leads ढूंढने में किस तरह की समस्या आती है? Difficulty comes in finding leads, not in delivering them to counselors. Could you tell me what kind of problems come in finding leads?
+- Caller · 2:10 Leads नहीं मिल पा रही हमको। We are not able to get leads.
+- AI agent · 2:12 लीड्स की उपलब्धता में कमी है? Voom Sales Meta lead ads, Google lead forms, website forms और webhook से लीड्स को एक जगह लाता है। क्या आप अपने inquiry workflow के हिसाब से इसका डेमो देखना चाहेंगी? There is a shortage in the availability of leads? Voom Sales brings leads to one place from Meta lead ads, Google lead forms, website forms, and webhook. Would you like to see its demo according to your inquiry workflow?
+- Caller · 2:24 नहीं आपने पर solution तो बताया ही नहीं। No, but you haven't given any solution yet.
+- AI agent · 2:27 माफ़ कीजिएगा मैं आपकी बात पूरी तरह समझ नहीं पाई। क्या आप कृपया दोहरा सकती हैं? Excuse me, I could not understand you completely. Could you please repeat?
+- Caller · 2:32 अपने solutions तो बताए नहीं मेरे को कि कैसे मैं leads search कर सकता हूँ how I can identify more leads You didn't tell me your solutions as to how I can search for leads, how I can identify more leads.
+- AI agent · 2:40 Voom Sales सीधे leads generate नहीं करता है, बल्कि यह आपके मौजूदा sources जैसे Meta और Google से आने वाली leads को एक CRM में व्यवस्थित करता है। इससे आप अपनी मौजूदा leads को बेहतर तरीके से manage कर पाती हैं। Voom Sales does not generate leads directly, rather it organizes leads coming from your existing sources like Meta and Google into a CRM. This allows you to manage your existing leads in a better way.
+- Caller · 2:53 Okay. Thank you.
+- AI agent · 2:55 क्या आप अपने inquiry workflow के हिसाब से इसका एक 30 minute का free walkthrough देखना चाहेंगी? हमारी business team आपको दिखाएगी कि lead capture, routing, AI calling और follow-ups आपके लिए कैसे काम कर सकते हैं? Would you like to see a free 30-minute walkthrough of this according to your inquiry workflow? Our business team will show you how lead capture, routing, AI calling, and follow-ups can work for you.
+- Caller · 3:09 हां sure Yes sure
+- AI agent · 3:10 23 अक्टूबर को सुबह 11:00 बजे या सोमवार 26 अक्टूबर को दोपहर 3:00 बजे का समय आपके लिए सुविधाजनक रहेगा? Would 11:00 AM on October 23rd or 3:00 PM on Monday, October 26th be convenient for you?
+- Caller · 3:18 हम्म्, कल का रख सकते हैं। Hmm, we can keep it for tomorrow.
+- AI agent · 3:22 ठीक है, तो कल शुक्रवार 23 अक्टूबर को सुबह 11:00 बजे, क्या यह समय आपके लिए ठीक रहेगा? Alright, so tomorrow, Friday, October 23rd at 11:00 AM, will this time be suitable for you?
+- Caller · 3:28 हाँ, ठीक रहेगा। Yes, that will be fine.
+- AI agent · 3:30 बहुत बढ़िया, तो मैं आपके लिए शुक्रवार, 23 अक्टूबर को सुबह 11:00 बजे का डेमो बुक कर रही हूँ। आपके work email email beeped पर मैं invite भेज दूँ? Great, so I am booking a demo for you on Friday, October 23rd at 11:00 AM. Should I send an invite to your work email email beeped ?
+- Caller · 3:40 हाँ, भेज दीजिए। Yes, please send it.
+- AI agent · 3:42 और क्या इसी नंबर पर WhatsApp पर भी confirmation भेजना ठीक रहेगा? And would it be fine to send the confirmation on WhatsApp to this number as well?
+- Caller · 3:47 हम्म। हाँ, भेज सकते हैं आप। Hmm. Yes, you can send it.
+- AI agent · 3:50 ठीक है, हमारी बिजनेस टीम आपको invite और confirmation भेजेगी। आपके समय के लिए धन्यवाद। Alright, our business team will send you the invite and confirmation. Thank you for your time.
+Long silences shortened. The caller's name and work email are beeped. Phone-line audio (8 kHz), as the carrier records it.
+
+What to listen for
+
+## Four things that separate a good AI call from a robocall.
+
+### Language on the caller's terms
+Hindi, Hinglish and English as people actually speak them, and a switch from English to Hindi the moment a caller asks.
+
+### Push-back, handled
+“You should have briefed first”, “why would I talk to a human?”, “fees तो बहुत है”. Listen to how the agent answers instead of repeating its script.
+
+### One job, then a booking
+Each call qualifies, answers questions and ends with a specific slot agreed: a demo or an advisor callback.
+
+### Honest when it doesn't know
+The agents decline to guess a price or a batch start date and hand those to a person instead.
+
+Want the numbers behind calls like these? What 14,442 AI calls taught us about sounding natural .
+
+The calls
+
+## Every recording, with a full transcript.
+
+B2B software (sales CRM) · English → Hindi · 3:55
+
+## Caller switches from English to Hindi mid-call
+A sales AI agent calls a business that handles 3,000 to 4,000 enquiries a month. When the caller struggles with English and asks for Hindi, the agent switches on the spot, says honestly that the product does not generate leads, and still books a 30-minute walkthrough.
+Outcome: Demo booked
+AI agent: Arushi
+Recorded: 22 October 2026
+
+- 1:24 Caller asks: “आप हिंदी में बात कर सकते हैं क्या?”
+- 1:27 Agent switches to Hindi
+- 2:40 Honest answer: it does not generate leads
+- 3:22 Demo booked for the next day
+Read the full transcript (42 lines)
+
+- 0:00 Caller: Hello.
+- 0:02 Caller: Hello
+- 0:03 AI agent: Hello, am I speaking with [name beeped]? This is Arushi from Vacademy.
+- 0:04 Caller: Hello.
+- 0:08 Caller: Yes, this is [name beeped].
+- 0:09 AI agent: Good afternoon [name beeped], I'm Arushi, Voom Sales AI calling a... Voom Sales brings lead capture, AI calling, WhatsApp and follow-up automation into one CRM, helping teams respond sooner and keep track of enquiries. May I take two minutes to understand how your team handles new leads?
+- 0:29 Caller: Um. Yes, currently we are using some tools
+- 0:34 AI agent: Where do most of your inquiries come from, Meta ads, Google lead forms, your website, referrals, or walk-ins?
+- 0:41 Caller: All of this you have mentioned already
+- 0:45 AI agent: Roughly how many new inquiries arrive each month? And how many people handle them?
+- 0:51 Caller: Around 3 to 4,000 and we have 20 counselors.
+- 0:55 AI agent: You have a good volume of leads and a sizable team. How quickly does a new inquiry usually receive its first call?
+- 1:02 Caller: Within like 30 minutes, uh, yeah.
+- 1:06 AI agent: That's a good response So with 3 to 4,000 inquiries and 20 counselors, what would you most like to improve response time, qualification, follow-up, or visibility?
+- 1:18 Caller: मैं समझ नहीं पा रहा हूँ आप क्या बोल रहे हैं। I am not able to understand what you are saying.
+- 1:21 AI agent: I can clarify. I mean, what is the biggest challenge for your team right now?
+- 1:24 Caller: आप हिंदी में बात कर सकते हैं क्या? Can you speak in Hindi?
+- 1:27 AI agent: ज़रूर मैं हिंदी में बात कर सकती हूँ। आपकी टीम के लिए अभी सबसे बड़ी चुनौती क्या है? Sure, I can speak in Hindi. What is the biggest challenge for your team right now?
+- 1:32 Caller: हूँ हूँ चुनौती lead ढूंढना Mm-hmm. The challenge is finding leads
+- 1:36 AI agent: क्या आप leads को सही counsellor तक पहुँचाने में या उनके follow-ups को track करने में कोई चुनौती महसूस करते हैं? Do you feel any challenge in getting leads to the right counsellor or tracking their follow-ups?
+- 1:44 Caller: नहीं मैंने बताया तो मेरे को lead ढूंढने में ही problems आती हैं। No, as I told you, I face problems in finding leads itself.
+- 1:48 AI agent: leads को सही counselor तक पहुँचाने में और उनके follow-ups को manage करने में दिक्कत आती है? Voom Sales में leads को score किया difficulty in routing leads to the right counselor and managing their follow-ups? In Voom Sales, leads are scored
+- 1:54 Caller: नहीं, leads leads ढूंढने में problem आती है काउंसलर को पहुंचाने में नहीं No, leads leads There is a problem in finding them, not in delivering them to the counselor.
+- 2:01 AI agent: leads को ढूंढने में दिक्कत आती है, counselor तक पहुँचाने में नहीं। क्या आप मुझे बता सकती हैं कि leads ढूंढने में किस तरह की समस्या आती है? Difficulty comes in finding leads, not in delivering them to counselors. Could you tell me what kind of problems come in finding leads?
+- 2:10 Caller: Leads नहीं मिल पा रही हमको। We are not able to get leads.
+- 2:12 AI agent: लीड्स की उपलब्धता में कमी है? Voom Sales Meta lead ads, Google lead forms, website forms और webhook से लीड्स को एक जगह लाता है। क्या आप अपने inquiry workflow के हिसाब से इसका डेमो देखना चाहेंगी? There is a shortage in the availability of leads? Voom Sales brings leads to one place from Meta lead ads, Google lead forms, website forms, and webhook. Would you like to see its demo according to your inquiry workflow?
+- 2:24 Caller: नहीं आपने पर solution तो बताया ही नहीं। No, but you haven't given any solution yet.
+- 2:27 AI agent: माफ़ कीजिएगा मैं आपकी बात पूरी तरह समझ नहीं पाई। क्या आप कृपया दोहरा सकती हैं? Excuse me, I could not understand you completely. Could you please repeat?
+- 2:32 Caller: अपने solutions तो बताए नहीं मेरे को कि कैसे मैं leads search कर सकता हूँ how I can identify more leads You didn't tell me your solutions as to how I can search for leads, how I can identify more leads.
+- 2:40 AI agent: Voom Sales सीधे leads generate नहीं करता है, बल्कि यह आपके मौजूदा sources जैसे Meta और Google से आने वाली leads को एक CRM में व्यवस्थित करता है। इससे आप अपनी मौजूदा leads को बेहतर तरीके से manage कर पाती हैं। Voom Sales does not generate leads directly, rather it organizes leads coming from your existing sources like Meta and Google into a CRM. This allows you to manage your existing leads in a better way.
+- 2:53 Caller: Okay. Thank you.
+- 2:55 AI agent: क्या आप अपने inquiry workflow के हिसाब से इसका एक 30 minute का free walkthrough देखना चाहेंगी? हमारी business team आपको दिखाएगी कि lead capture, routing, AI calling और follow-ups आपके लिए कैसे काम कर सकते हैं? Would you like to see a free 30-minute walkthrough of this according to your inquiry workflow? Our business team will show you how lead capture, routing, AI calling, and follow-ups can work for you.
+- 3:09 Caller: हां sure Yes sure
+- 3:10 AI agent: 23 अक्टूबर को सुबह 11:00 बजे या सोमवार 26 अक्टूबर को दोपहर 3:00 बजे का समय आपके लिए सुविधाजनक रहेगा? Would 11:00 AM on October 23rd or 3:00 PM on Monday, October 26th be convenient for you?
+- 3:18 Caller: हम्म्, कल का रख सकते हैं। Hmm, we can keep it for tomorrow.
+- 3:22 AI agent: ठीक है, तो कल शुक्रवार 23 अक्टूबर को सुबह 11:00 बजे, क्या यह समय आपके लिए ठीक रहेगा? Alright, so tomorrow, Friday, October 23rd at 11:00 AM, will this time be suitable for you?
+- 3:28 Caller: हाँ, ठीक रहेगा। Yes, that will be fine.
+- 3:30 AI agent: बहुत बढ़िया, तो मैं आपके लिए शुक्रवार, 23 अक्टूबर को सुबह 11:00 बजे का डेमो बुक कर रही हूँ। आपके work email [email beeped] पर मैं invite भेज दूँ? Great, so I am booking a demo for you on Friday, October 23rd at 11:00 AM. Should I send an invite to your work email [email beeped]?
+- 3:40 Caller: हाँ, भेज दीजिए। Yes, please send it.
+- 3:42 AI agent: और क्या इसी नंबर पर WhatsApp पर भी confirmation भेजना ठीक रहेगा? And would it be fine to send the confirmation on WhatsApp to this number as well?
+- 3:47 Caller: हम्म। हाँ, भेज सकते हैं आप। Hmm. Yes, you can send it.
+- 3:50 AI agent: ठीक है, हमारी बिजनेस टीम आपको invite और confirmation भेजेगी। आपके समय के लिए धन्यवाद। Alright, our business team will send you the invite and confirmation. Thank you for your time.
+
+Long silences shortened. The caller's name and work email are beeped.
+
+Real estate · Hinglish · 2:47
+
+## Real estate owner asks about site visits, then books a demo
+Telleo's own sales agent calls a real estate business owner. It tailors the pitch to site visits, answers whether the demo is free, handles the push-back “why would I talk to a human?”, and books a demo for Monday at 5:30 pm.
+Outcome: Demo booked
+AI agent: Vaani
+
+- 0:31 Caller: it’s a real estate business
+- 0:36 Agent tailors the pitch to site visits
+- 1:46 Push-back: “why would I talk to a human?”
+- 2:41 Demo booked for Monday 5:30 pm
+Read the full transcript (23 lines)
+
+- 0:02 AI agent: Hello this is Vani from Telleo में आपका स्वागत है। मैं आपको शार्ट में बताती हूँ कि AI कॉलिंग आपके बिज़नेस में कहाँ-कहाँ काम आती है। Hello, this is Vani from Telleo, welcome. Let me briefly explain where AI calling can be useful in your business.
+- 0:12 Caller: Yeah, of course, tell me.
+- 0:17 AI agent: Telleo के AI एजेंट्स आपके बिज़नेस की फोन कॉल्स खुद करते हैं और रिसीव भी करते हैं। बिल्कुल एक ट्रेंड टेलीकॉलर की तरह, हिंदी, इंग्लिश या हिंग्लिश में। Telleo's AI agents make and receive phone calls for your business automatically, just like a trained telecaller, in Hindi, English, or Hinglish.
+- 0:25 Caller: अच्छा-अच्छा। Okay, okay.
+- 0:28 AI agent: आपका बिज़नेस क्या करता है? What does your business do?
+- 0:31 Caller: जी, मेरा जो बिज़नेस है, यह एक रियल एस्टेट का बिज़नेस है। Yes, my business is a real estate business.
+- 0:36 AI agent: जैसे ही कोई इन्क्वायरी आती है, Facebook, Google या वेबसाइट से, AI एक मिनट के अंदर कॉल करता है। वह सवाल पूछ कर सीरियस लोगों को अलग करता है और साइट विज़िट बुक कर देता है। As soon as an inquiry comes in from Facebook, Google, or the website, the AI calls within a minute. It asks questions to filter serious leads and books a site visit.
+- 0:48 Caller: रियल एस्टेट प्रोजेक्ट के लिए साइट विज़िट बुक करने का काम अच्छे से कर पाएगा? Will it be able to properly book site visits for real estate projects?
+- 0:55 AI agent: जी बिल्कुल। सिर्फ नए लोग नहीं, पुराने कस्टमर्स को भी EMI रिमाइंडर्स, रिन्युअल, अपॉइंटमेंट कन्फर्मेशन, और सर्विस के बाद फीडबैक कॉल सब AI कर लेता है। Yes, absolutely. Not just new people, but for existing customers too, the AI handles EMI reminders, renewals, appointment confirmations, and post-service feedback calls.
+- 1:09 Caller: हेलो? Hello?
+- 1:10 AI agent: जी मैं यहीं हूँ। मैं पूछ रही थी कि डेमो के लिए आज, कल या इस हफ्ते में कब ठीक रहेगा? Yes, I am right here. I was asking when would be best for the demo: today, tomorrow, or this week?
+- 1:16 Caller: Uh is the demo free, or there are any kinds of charges?
+- 1:22 AI agent: डेमो बिल्कुल फ्री है। हमारी टीम आपकी स्क्रिप्ट बनाकर आपको रियल कॉल पर सुनाएगी। The demo is completely free. Our team will prepare your script and let you hear it on a live call.
+- 1:30 Caller: And uh the person who will call me uh that would be a human or AI?
+- 1:42 AI agent: जी हाँ, हमारी टीम से एक ह्यूमन आपसे बात करेगी। Yes, a human from our team will speak with you.
+- 1:46 Caller: No, why would I talk to a human when I'm uh like hiring an AI for my work?
+- 1:55 AI agent: यह डेमो आपको यह समझने में मदद करेगा कि AI आपके बिज़नेस में कैसे काम करेगा। हमारी टीम आपकी स्क्रिप्ट बनाएगी और आपको दिखाएगी कि AI कैसे बात करता है। This demo will help you understand how the AI will work in your business. Our team will create your script and show you how the AI converses.
+- 2:06 Caller: No, if uh I'm hiring an AI for my work, then I would like to talk to an AI and listen the speech from the AI, right? Why would I talk to a human being?
+- 2:18 AI agent: जी बिल्कुल। डेमो में हमारी टीम आपको AI की आवाज सुनाएगी और आपकी स्क्रिप्ट बनाएगी। कल सुबह या शाम कब ठीक रहेगा? Yes, absolutely. In the demo, our team will let you hear the AI voice and build your script. Tomorrow morning or evening, when would work?
+- 2:25 Caller: Um not tomorrow, you know, call me on Monday.
+- 2:32 AI agent: ठीक है, मंडे को किस समय कॉल करें, सुबह या शाम? Alright, what time should we call on Monday, morning or evening?
+- 2:35 Caller: Uh around uh 5:30.
+- 2:40 AI agent: ठीक है, मंडे को शाम 5:30 बजे का डेमो बुक कर रही हूँ। आपका नाम और बिज़नेस का नाम बता सकती हैं? Alright, I am booking the demo for Monday at 5:30 PM. Could you share your name and your business name?
+
+Two excerpts from an 8-minute call: the first minute, then the booking. The pricing discussion and the time the caller put the agent on hold are cut, and long silences shortened.
+
+B2B software (sales CRM) · English · 3:47
+
+## Sceptical prospect, English, demo booked
+The caller is impatient: “you should have briefed first”. The agent apologises, explains the product, answers questions on AI workflows and lead scoring, declines to guess a price, and confirms a walkthrough on Monday at 2 pm.
+Outcome: Demo booked
+AI agent: Arushi
+Recorded: 22 October 2026
+
+- 0:43 Push-back: “you should have briefed first”
+- 0:52 Agent apologises and explains
+- 2:48 Won’t quote a price it can’t stand behind
+- 3:16 Walkthrough confirmed
+Read the full transcript (32 lines)
+
+- 0:00 Caller: Hello
+- 0:02 AI agent: Am I speaking with [name beeped]? This is Arushi from Voom Sales.
+- 0:07 Caller: Hi, this is [name beeped]
+- 0:09 AI agent: Good afternoon [name beeped]. I am Voom Sales' AI calling assistant. We help sales teams handle inquiries faster. May I take two minutes
+- 0:18 Caller: Yes, sir.
+- 0:20 AI agent: Great. Where do most of your inquiries come from, Meta ads, Google Lead forms, your website, referrals, or walk
+- 0:28 Caller: Um, sorry, I'm not sure what this call about?
+- 0:33 AI agent: This call is about Voom Sales. We help sales teams manage leads, AI calling, WhatsApp, and follow-up automation in one CRM.
+- 0:43 Caller: So you should have briefed first like what is Voom Sales and what you are doing. You directly start like Mm, what uh like where the lead comes from? So you should have briefed first like what is Voom Sales and what you are doing. You directly start like Mm, what, uh, like where the lead comes from?
+- 0:52 AI agent: My apologies [name beeped]. Voom Sales is a CRM that helps businesses like yours manage their sales leads more efficiently. I was asking about your lead sources to understand how we might best help your team.
+- 1:05 Caller: So do you have any AI integration in it?
+- 1:10 AI agent: Yes we do. Voom Sales has an AI calling assistant that can call new leads within minutes, ask qualification questions, and capture product interest, budget, and timeline.
+- 1:22 Caller: Not about uh calling, any AI integration in CRM so that I can identify their interest and some automation workflows I can do?
+- 1:32 AI agent: Yes absolutely You can describe a workflow in English and review the draft before activating it. For example, an eligible new lead can trigger an AI call, then branch into a WhatsApp follow up or a retry based on the outcome.
+- 1:48 Caller: Okay, and what about like lead scores and identifying the valid lead or not, and everything?
+- 1:57 AI agent: Voom Sales provides configurable scoring from 0 to 100 with hot, warm, and cold tiers. It also flags duplicates against original
+- 2:06 Caller: What else feature it has?
+- 2:09 AI agent: It also has a two way WhatsApp inbox, templates and a bot builder. Conversations sit alongside calls on the lead time
+- 2:16 Caller: Uh I think it's like uh I have called you and I am just taking out the information, you are not explaining anything.
+- 2:25 AI agent: Apologies, I am here to answer your questions and explain how Voom Sales can help. Would it be useful to see this against your own inquiry workflow?
+- 2:36 Caller: Sure.
+- 2:37 AI agent: Our business team can run a free 30-minute walkthrough covering lead capture, routing, AI calling, and follow-ups relevant to you. Would tomorrow, Friday 20
+- 2:46 Caller: Can you help me about the pricing?
+- 2:48 AI agent: Our business team will confirm pricing against your team size, lead volume, calling usage, and required integration I don't want to quote a number that excludes something you need
+- 3:00 Caller: Okay. Thank you.
+- 3:01 AI agent: Would a walkthrough at Friday, 23 October at 11:00 a.m. or Monday, 26 October at 2:00 p.m. help us scope that properly?
+- 3:13 Caller: Yes, we can do on Monday, 26th.
+- 3:16 AI agent: Excellent. To confirm, that's Monday, 26th October at 2:00 PM. May our business team send the invite to [email beeped]? [email beeped] and would you like a WhatsApp confirmation to [phone beeped]
+- 3:32 Caller: Okay. Yes.
+- 3:33 AI agent: Thank you [name beeped]. Our business team will send the agreed invite and conf- We'll focus on your lead management
+- 3:39 Caller: Thank you.
+- 3:44 AI agent: You are welcome [name beeped]. Have a great day.
+
+Long silences shortened. The caller's name, email and phone number are beeped.
+
+Education (online coaching) · Hindi · 4:46
+
+## Grandmother asks about fees, agent offers a lower-cost course
+An admissions agent for an online coaching institute reaches a Class 10 student's grandmother. She explains he struggles to study on his own; the agent qualifies, explains the programme and fees, answers “fees तो बहुत है” with a more affordable course, and books an advisor callback for 2:30 pm the next day.
+Outcome: Advisor callback booked
+AI agent: Shreya
+
+- 0:44 Grandmother explains the problem
+- 3:02 Fees explained
+- 3:37 Objection: “fees तो बहुत है”
+- 4:40 Callback booked for 2:30 pm
+Read the full transcript (52 lines)
+
+- 0:00 Caller: हेलो Hello
+- 0:01 AI agent: नमस्ते। जी मैं श्रेया बोल रही हूँ Shiksha Nation से। आपने अपने बच्चे के लिए live classes की inquiry की थी, उसी के बारे में 2 मिनट बात करनी थी। क्या मैं जान सकती हूँ कि मैं बच्चे के माता-पिता में से किससे बात कर रही हूँ? Hello. Yes, I am Shreya speaking from Shiksha Nation. You had enquired about live classes for your child, I needed to talk for 2 minutes regarding that. May I know which of the child's parents I am speaking with?
+- 0:08 Caller: जी, नमस्ते। Yes, hello.
+- 0:10 Caller: जी Yes
+- 0:14 Caller: दादी थी। It was grandmother.
+- 0:16 AI agent: शिक्षा Nation में हम At Shiksha Nation, we
+- 0:16 Caller: मम्मी आ अम्मा से Mummy, come. With grandmother
+- 0:19 AI agent: आपसे बात करके अच्छा लगा। शिक्षा नेशन में हम day 1 से concept clarity पर काम करते हैं ताकि बच्चे पूरे confidence से अच्छे marks ला सकें। क्या मैं बच्चे का नाम और वो अभी किस class में पढ़ रहा है, जान सकती हूँ? It was nice talking to you. At Shiksha Nation, we work on concept clarity from day 1 so that children can get good marks with full confidence. May I know the child's name and which class he is currently studying in?
+- 0:31 Caller: 10th में, 10th में [name beeped]। In 10th, in 10th, [name beeped].
+- 0:35 AI agent: [name beeped] क्लास 10th में हैं? क्या मैं जान सकती हूँ कि [name beeped] के previous class में कितने marks आए थे? So that मुझे उसकी performance के बारे में थोड़ा idea मिल सके? Is [name beeped] in class 10th? May I know how many marks [name beeped] got in the previous class? So that I can get some idea about his performance.
+- 0:44 Caller: उसको समझ में नहीं आता, पढ़ता है उसको समझ में नहीं आता कि आगे क्या करूं। जो tuition में बता देते हैं या coaching में, वही समझता है आगे पढ़ना ही नहीं जानता। मार्क्स भी बहुत कम आए हैं He doesn't understand, he studies, he doesn't understand what to do next. He only understands what they tell him in tuition or coaching, he doesn't know how to study beyond that. Marks have also been very low.
+- 0:58 AI agent: यह इस स्टेज पर बहुत कॉमन है, जनरली कम मार्क्स आने के दो मेजर रीज़ंस होते हैं। या तो बच्चे के कॉन्सेप्ट्स प्रॉपर्ली क्लियर नहीं होते, या फिर जब बच्चा सेल्फ स्टडी करने बैठता है तो उसके डाउट्स समय पर क्लियर नहीं हो पाते। क्या [name beeped] के साथ भी ऐसा ही है, मैम? This is very common at this stage. Generally, there are two major reasons for getting low marks. Either the child's concepts are not properly clear, or when the child sits down for self-study, their doubts are not cleared in time. Is it the same with [name beeped] as well, ma'am?
+- 1:03 Caller: अं Um.
+- 1:07 Caller: बोलिए। Please speak.
+- 1:09 Caller: हूँ। Yes.
+- 1:14 Caller: हाँ। Yes.
+- 1:15 AI agent: समझ सकती हूँ। मैम, generally जब parents किसी coaching से जुड़ते हैं तो उनकी तीन-चार basic expectations होती हैं। पहली faculty अच्छे हों और बच्चे के concepts properly clear करें और दूसरी regular tests हों और parents के साथ proper reports share हों, सही है ना मैम? I can understand. Ma'am, generally when parents join any coaching, they have three to four basic expectations. First, the faculty should be good and clear the child's concepts properly, and second, there should be regular tests and proper reports should be shared with the parents, right ma'am?
+- 1:20 Caller: इधर आओ Come here.
+- 1:26 Caller: हाँ जी। Yes.
+- 1:30 Caller: हाँ वो proper report तो share होती है हमारे कोचिंग वाले भी करते हैं पर ये खुद ही नहीं पढ़ता है बताइए इसलिए मैंने करा था मैंने कहा शायद कुछ सीखे वो ऑनलाइन पढ़ के हाँ, हेलो। Yes, that proper report is shared, our coaching people also do it, but he doesn't study himself, tell me. That's why I did it, I thought maybe he would learn something. Studying online Yes, hello.
+- 1:49 AI agent: तीसरी expectation होती है कि बच्चे के डाउट समय पर solve हों और चौथी कोचिंग affordable भी हो। क्या मैम इसके अलावा आपकी कोई specific expectation है? The third expectation is that the child's doubts are solved on time, and the fourth is that the coaching should also be affordable. Ma'am, apart from this, do you have any specific expectation?
+- 1:52 Caller: हाँ जी। Yes.
+- 1:58 Caller: नहीं नहीं यही है कि ठीक से पढ़ने लगे और नंबर-वंबर सही आए इसके। No, no It's just that he starts studying properly and scores good marks.
+- 2:06 AI agent: जी मैम बिल्कुल, हमारे यहां 50+ full-time faculties हैं और हर faculty class के बाद 3-4 घंटे खुद तैयारी करते हैं। यह आपके काम का लगेगा मैम? Yes ma'am, absolutely, we have 50+ full-time faculties here, and each faculty prepares by themselves for 3-4 hours after class. Does this sound useful to you, ma'am?
+- 2:10 Caller: उसका नाम है His name is
+- 2:15 Caller: हां, बोलिए। हूँ। Yes, speak. Yes.
+- 2:18 AI agent: हर test के बाद एक detailed report आती है, सिर्फ marks नहीं, यह भी कि गलती कहाँ हुई। इससे बच्चे को instantly पता चल जाता है कि वह बाकी students के comparison में कहाँ stand करता है। और बताऊँ ma'am? After every test, a detailed report is generated, not just the marks, but also where the mistake occurred. Through this, the child immediately gets to know where he stands in comparison to other students. Should I tell more, ma'am?
+- 2:22 Caller: अच्छा Okay.
+- 2:30 Caller: हाँ हाँ उसका चार्ज वगैरह क्या है? कैसे पढ़ाते हैं? क्या करते हैं? Yes yes What are its charges etc.? How do you teach? What do you do?
+- 2:37 Caller: हेलो Hello.
+- 2:37 AI agent: मैम [name beeped] की current academic profile को देखते हुए मुझे लगता है कि हमारा marks improvement program उसके लिए सबसे उपयुक्त रहेगा क्योंकि इस stage पर focus पहले concepts मजबूत करने पर होना चाहिए। इस program के बारे में और जानना चाहेंगी मैम? Ma'am, looking at [name beeped]'s current academic profile, I feel that our marks improvement program would be most suitable for him because at this stage, the focus should first be on strengthening concepts. Would you like to know more about this program, ma'am?
+- 2:45 Caller: अच्छा। Okay.
+- 2:53 Caller: नहीं, यही है कि पढ़ने लगे बच्चा मेरा। बाकी इसकी मतलब कैसे क्या फीस वगैरह है? क्या है? No, just that my child should start studying. Apart from this, I mean how, what is the fee etc.? What is it?
+- 3:02 AI agent: मैम MIP की fees लगभग 32,000 से 50,000 के बीच रहती है। Final amount scholarship quiz के result के बाद तय होता है, उसमें course fees पर 40% तक scholarship भी मिल सकती है। Ma'am, the fees for MIP is usually between 32,000 to 50,000. The final amount is decided after the scholarship quiz result, in that you can get up to a 40% scholarship on the course fees as well.
+- 3:14 Caller: अच्छा, साल का Year मतलब साल का? Alright, for the year? Year, meaning for a year?
+- 3:20 AI agent: यह पूरे साल की फीस है और मैम EMI भी हो जाती है, आठ monthly installments तक, 0% interest पर। This is the fee for the whole year, and ma'am, EMI is also available, up to eight monthly installments at 0% interest.
+- 3:26 Caller: अच्छा अच्छा। Okay, okay.
+- 3:29 AI agent: इस call के बाद मैं आपको sample report, dashboard का video, course brochure और कुछ demo videos share कर दूंगी। क्या यह number WhatsApp पर है? After this call, I will share the sample report, dashboard video, course brochure, and some demo videos with you. Is this number on WhatsApp?
+- 3:29 Caller: जी Yes
+- 3:37 Caller: हाँ WhatsApp पर है। fees तो बहुत है Yes, it is on WhatsApp. The fee is quite high.
+- 3:42 AI agent: समझ सकती हूँ मैम, इसीलिए हमारा QT प्रोग्राम है, अच्छी टीचिंग अफ़ोर्डेबल प्राइस पर। फ़ीस लगभग 21,000 से 30,000 और कोर्स फ़ीस पर 40% तक स्कॉलरशिप भी मिल सकती है। I can understand ma'am, that's why we have our QT program, good teaching at an affordable price. The fee is around 21,000 to 30,000 and you can also get up to a 40% scholarship on the course fee.
+- 3:44 Caller: हूँ हूँ। Yeah yeah.
+- 3:54 Caller: scholarship मतलब हमें कुल कितने देने होंगे? scholarship, meaning how much in total will we have to pay?
+- 3:58 AI agent: मैम 15 questions का एक छोटा quiz है, सिर्फ 15 मिनट लगते हैं। क्या मैं scholarship quiz का link भी WhatsApp कर दूँ? Ma'am, it's a short 15-question quiz, it takes only 15 minutes. Should I also WhatsApp the scholarship quiz link?
+- 4:06 Caller: कर देना देख लेंगे हम ज्यादा पढ़े-लिखे तो हैं नहीं, पर देख लेंगे समझ लेंगे जो भी होगा। Send it, we will see, we are not that educated, but we will see and understand whatever it is.
+- 4:14 AI agent: जी ma'am बिल्कुल, [name beeped] से कहिएगा कि आज या ज़्यादा से ज़्यादा कल तक quiz attempt कर ले। scholarship result आने के बाद हमारे senior academic advisor आपको call करेंगे, जो final fees और आगे का process बताएंगे। कल सुबह या शाम, कौन सा time ठीक रहेगा? Yes ma'am, definitely. Please ask [name beeped] to attempt the quiz today or at the latest by tomorrow. After the scholarship result is out, our senior academic advisor will call you, who will explain the final fees and the further process. Tomorrow morning or evening, which time would be suitable?
+- 4:27 Caller: हम्म। Hmm.
+- 4:29 Caller: ये आप 2:00 बजे के करीब, 2:00-2:30 बजे। Yeah Around 2:00 o'clock, around 2:00 to 2:30.
+- 4:35 AI agent: इसी नंबर पर call आएगी। You will get a call on this number.
+- 4:36 Caller: जी मैं [name beeped] की दादी बोल रही हूं ठीक। Yes, I am [name beeped]'s grandmother speaking. Okay.
+- 4:40 AI agent: तो कल दोपहर 2:30 बजे इसी नंबर पर कॉल आएगी। आपके समय के लिए धन्यवाद, नमस्ते। So, tomorrow afternoon at 2:30 PM, a call will come on this number. Thank you for your time, goodbye.
+- 4:45 Caller: ठीक। Okay.
+
+Long silences shortened. The student's name is beeped.
+
+Education (online coaching) · Hinglish · 4:58
+
+## Parent enquiry: qualified, fees explained, callback booked
+A father who enquired about live classes for his Class 7 daughter. The agent asks about marks and study habits, recommends a programme, answers questions on fees and teachers, admits it doesn't know the batch start date instead of guessing, and books an advisor call for 10 am.
+Outcome: Advisor callback booked
+AI agent: Shreya
+Recorded: 28 September 2026
+
+- 0:56 Qualifying: last year’s marks
+- 2:50 Father asks about fees and teaching
+- 4:12 “I’ll check and tell you”, no guessing
+- 4:49 Callback booked for 10 am
+Read the full transcript (43 lines)
+
+- 0:00 Caller: Hi, if you record your name and reasons Hello
+- 0:03 AI agent: नमस्ते जी। मैं श्रेया बोल रही हूं Shiksha Nation से। आपने अपने बच्चे के लिए live classes की enquiry की थी? उसी के बारे में 2 मिनट बात करनी थी। क्या मैं जान सकती हूं कि मैं बच्चे के माता-पिता में से किससे बात कर रही हूं? Hello. I am Shreya speaking from Shiksha Nation. Did you inquire about live classes for your child? I wanted to talk for 2 minutes regarding that. May I know which of the child's parents I am speaking to?
+- 0:07 Caller: हां जी बोलिए Yes, please speak.
+- 0:18 Caller: हाँ, बच्चे का पिता बोल रहा हूँ, बोलिए। Yes, I am the child's father speaking, please tell.
+- 0:21 AI agent: Shiksha Nation में हमारा focus सिर्फ syllabus पूरा करने पर नहीं है। हम day one से बच्चों की concept clarity मजबूत करने पर काम करते हैं ताकि वो school exams में बेहतर perform करें और पूरे confidence के साथ अच्छे marks ला सकें। क्या मैं बच्चे के बारे में थोड़ा जान सकती हूं नाम क्या है? और अभी किस class में पढ़ रहा है? At Shiksha Nation, our focus is not just on completing the syllabus. We work on strengthening the children's concept clarity from day one so that they perform better in school exams and bring good marks with complete confidence. Can I know a little about the child, what is the name? And which class is he studying in right now?
+- 0:41 Caller: मैम बच्चा अभी 7th में है और उसका नाम [name beeped] है। Ma'am, the child is currently in 7th, and her name is [name beeped].
+- 0:46 AI agent: [name beeped] अभी क्लास सात में है। क्या मैं जान सकती हूँ कि [name beeped] के previous class में कितने marks आए थे? So that मुझे उसकी performance के बारे में थोड़ा idea मिल सके? [name beeped] is currently in class seven. May I know how many marks [name beeped] got in the previous class? So that I can get a little idea about her performance?
+- 0:48 Caller: हां जी Yes
+- 0:56 Caller: उन्हें ना 60 के around 63% बने थे। He got around 60, he scored 63%.
+- 1:00 AI agent: यह इस stage पर बहुत common है। generally कम marks आने के दो major reasons होते हैं, या तो बच्चे के concepts properly clear नहीं होते या फिर जब बच्चा self study करने बैठता है, तो उसके doubts समय पर clear नहीं हो पाते। क्या [name beeped] के साथ भी ऐसा ही है sir? This is very common at this stage. Generally, there are two major reasons for getting low marks, either the child's concepts are not properly clear or when the child sits for self study, their doubts are not cleared in time. Is it the same with [name beeped], sir?
+- 1:16 Caller: हाँ मैम बोल सकते हैं सही है हाँ थोड़ा पढ़ाई अभी recently कम करी है। थोड़ा मतलब उसका extracurricular activities में थोड़ा सा भी ज़्यादा ah involvement है। But हाँ मतलब she is very capable. Yes ma'am you can speak, that's right. Yes, she has studied a bit less recently. I mean, her extracurricular activities have a bit more, ah, involvement right now. But yes, I mean, she is very capable.
+- 1:30 AI agent: समझ सकती हूँ सर। आमतौर पर कम मार्क्स आने के दो-तीन कारण होते हैं। क्लास में 30-35 बच्चों के बीच कुछ बच्चों के concepts क्लियर नहीं हो पाते, और जब बच्चा खुद self study करता है, तो उसकी queries unanswered रह जाती हैं। क्या आपको लगता है कि [name beeped] के साथ भी ऐसा हो रहा है? I can understand, sir. Usually, there are two or three reasons for getting low marks. In a class among 30 to 35 children, some children's concepts do not get clear, and when the child does self study on their own, their queries remain unanswered. Do you feel that the same is happening with [name beeped] as well?
+- 1:44 Caller: अरे यार। हम्म Oh man. Hmm.
+- 1:49 Caller: हूँ, हाँ जी बोल सकते हैं। Hmm, yes, you can speak.
+- 1:52 AI agent: Generally जब parents किसी coaching से जुड़ते हैं तो उनकी 3-4 basic expectations होती हैं पहली, faculty अच्छे हों और बच्चे के concepts properly clear करें। Generally when parents join a coaching, they have 3-4 basic expectations. First, the faculty should be good and properly clear the child's concepts.
+- 2:04 Caller: ह्म्म्। Mhm.
+- 2:05 AI agent: दूसरी regular tests हों और parents के साथ proper reports share हों और तीसरी बच्चे के doubts समय पर solve हों second, regular tests should happen and proper reports should be shared with parents, and third, the child's doubts should be solved on time
+- 2:14 Caller: अच्छा, ठीक है बताइए। Okay, alright, please tell me.
+- 2:16 AI agent: एक second One second.
+- 2:18 AI agent: और चौथी coaching affordable भी हो। क्या sir, इसके अलावा आपकी कोई specific expectation है? And fourthly, coaching should be affordable too. Sir, besides this, do you have any specific expectations?
+- 2:25 Caller: नहीं अभी नहीं है expectation No, there's no expectation right now.
+- 2:28 Caller: बाकी यही है कि थोड़ा सा मतलब मार्क्स अच्छे हैं बच्चे के The rest is just that the child's marks are a bit good.
+- 2:29 AI agent: जी सर Yes sir
+- 2:33 AI agent: जी सर। [name beeped] की current academic profile को देखते हुए मुझे लगता है कि हमारा Marks Improvement Program उसके लिए सबसे उपयुक्त रहेगा क्योंकि इस stage पर focus पहले concepts मजबूत करने पर होना चाहिए। क्या आप इस program के बारे में और जानना चाहेंगे सर? Yes sir. Looking at [name beeped]'s current academic profile, I feel that our Marks Improvement Program will be most suitable for her because at this stage, the focus should first be on strengthening concepts. Would you like to know more about this program, sir?
+- 2:50 Caller: मैम fees के बारे में बताइए थोड़ा सा और यह बताइए कि थोड़ा मतलब teaching कैसा रहती है आपकी? Ma'am, please tell me a little about the fees, and tell me a bit about how your teaching is?
+- 2:56 AI agent: MIP की fees लगभग 32,000 से 50,000 के बीच रहती है। Final amount scholarship quiz के result के बाद तय होता है। उसमें course fees पर 40% तक scholarship मिल सकती है। क्या मैं इसके बारे में और detail बताऊँ sir? The fee for MIP is approximately between 32,000 to 50,000. The final amount is decided after the scholarship quiz results. In that, you can get up to 40% scholarship on the course fee. Should I share more details about this, sir?
+- 3:10 Caller: अ कैसी पढ़ाई कैसे होती है आपके यहाँ, teachers कैसे हैं, experienced हैं क्या? Um, how is the teaching done at your place, how are the teachers, are they experienced?
+- 3:16 AI agent: हमारे यहां 50 से ज्यादा full time faculties हैं और हर faculty class के बाद तीन चार घंटे खुद तैयारी करते हैं We have more than 50 full-time faculties here and every faculty prepares themselves for three to four hours after class.
+- 3:20 Caller: Sure.
+- 3:24 AI agent: दूसरे faculties के साथ discussion करके अच्छे questions तैयार करते हैं। तो [name beeped] एक faculty से नहीं, पूरी academic team से पढ़ रही है। They prepare good questions after discussions with other faculties. So [name beeped] is not learning from just one faculty, but from the entire academic team.
+- 3:33 Caller: Hmm, okay. जी Hmm, okay. Yes
+- 3:37 AI agent: [name beeped] को सिर्फ live class नहीं, faculty, tests, reports, doubt classes, और AI tool, सब एक साथ मिलता है। एक ही मकसद से concepts clear, और marks step-by-step better. क्या ये number WhatsApp पर है? [name beeped] doesn't just get live classes, faculty, tests, reports, doubt classes, and AI tool, everything comes together. With a single purpose, concepts clear, and marks step-by-step better. Is this number on WhatsApp?
+- 3:53 Caller: हां जी सर बताइए Yes sir, please tell.
+- 3:55 AI agent: ठीक है सर। मैं इस call के बाद आपको sample report, dashboard का video, course brochure और कुछ demo videos share कर दूंगी। क्या मैं scholarship quiz का link भी WhatsApp कर दूं? Alright sir. After this call, I will share the sample report, dashboard video, course brochure, and some demo videos with you. Should I also WhatsApp the link for the scholarship quiz?
+- 4:06 Caller: हाँ जी बिल्कुल कर दीजिए और मैम मुझे थोड़ा सा ये बताइए कि कब से क्लासेस स्टार्ट हो रही हैं आपकी? Yes, definitely do it and ma'am, tell me a bit about when your classes are starting?
+- 4:12 AI agent: Sir, ये detail मैं check करके आपको बता दूंगी। हमारे senior academic advisor आपको exact dates बता देंगे। [name beeped] से कहिएगा कि आज या ज्यादा से ज्यादा कल तक quiz attempt कर ले। Sir, I will check these details and let you know. Our senior academic advisor will tell you the exact dates. Please ask [name beeped] to attempt the quiz today or at the latest by tomorrow.
+- 4:24 Caller: ठीक है ठीक है मैम। Okay, okay ma'am.
+- 4:26 AI agent: scholarship result आने के बाद हमारे senior academic advisor आपको कॉल करेंगे, जो final fees और आगे का process बताएंगे। कल मंगलवार 29 सितंबर को सुबह या शाम कौन सा time ठीक रहेगा? After the scholarship result comes, our senior academic advisor will call you, who will tell you about the final fees and the further process. Tomorrow, Tuesday, September 29th, morning or evening, which time will be fine?
+- 4:41 Caller: सुबह ही ठीक है मैम। Morning is fine, ma'am.
+- 4:42 AI agent: सुबह के लिए कौन सा टाइम सही रहेगा सर? Which time would be suitable for the morning, sir?
+- 4:45 Caller: अह, सुबह इतने बजे कर लेते हैं, मैम, 10:00 बजे। Uh, let's do it in the morning at this time, ma'am, at 10:00.
+- 4:49 AI agent: तो कल मंगलवार 29 सितंबर सुबह 10:00 बजे इसी नंबर पर कॉल आएगी। आपके समय के लिए धन्यवाद। नमस्ते। So tomorrow, Tuesday, 29 September at 10:00 AM, you will get a call on this number. Thank you for your time. Goodbye.
+- 4:56 Caller: मुझे पता नहीं I don't know
+
+Long silences shortened. The student's name is beeped.
+
+These are calls from businesses using Telleo, shared to show how the agents sound, not as case studies. Results on your calls depend on your leads, your script and your offer.
+
+Now try one yourself
+
+## Hear an AI admission counsellor for your institute, in your language.
+Type your institute’s name, pick one of 10 languages and your phone dials. A Telleo agent picks up as your institute’s admission counsellor, so you hear exactly what an enquiring parent would. About a minute, no sign-up.
+Try a live AI call Or just call +91 80356 14126
+
+Pick a language to start
+
+- English Live demo
+- Hinglish Live demo
+- हिन्दी Hindi
+- தமிழ் Tamil
+- മലയാളം Malayalam
+- ಕನ್ನಡ Kannada
+- తెలుగు Telugu
+- मराठी Marathi
+- বাংলা Bengali
+- ગુજરાતી Gujarati
+
+## Frequently asked questions
+Are these real calls? +
+Yes. They are recordings of real calls made by Telleo AI agents on the phone network, to people who had enquired, chosen from calls with a clean health check and a booked next step. The sample calls on our home page are different: those are scripted and voiced end to end by Telleo’s voices.
+
+How do you protect the callers’ privacy? +
+Every name, email address and phone number spoken on these calls is replaced by a beep in the audio and shown as “beeped” in the transcript. We checked each file twice after editing, with two separate transcription passes, to make sure nothing personal is still audible.
+
+Were the recordings edited? +
+Only to protect privacy and save your time: personal details are beeped, long silences are shortened, and the real estate call is two excerpts from an eight-minute call. Nothing the agent or the caller said was re-recorded or reordered.
+
+Why does the audio sound like a phone call? +
+Because it is one. Phone networks carry narrow-band 8 kHz audio, and these are the carrier’s own recordings. Your callers hear the agent exactly like this.
+
+Can I hear Tamil, Telugu, Bengali or another language? +
+Yes, live. Telleo speaks Hindi, English, Hinglish and 9 regional Indian languages. Use the live AI call page: type your institute’s name, pick a language and your phone dials an AI admission counsellor that answers in it.
+
+Can the agent on my calls sound like this? +
+Yes. These agents were set up in Telleo’s no-code builder with a script, questions and outcomes, and a voice chosen from 80+. A 20-minute demo is the quickest way to hear your own script on a real call.
+
+## From the blog
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
+
+## Hear it on a real phone call.
+Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
+
+Book a demo Call +91 80356 14126
+
+
+---
+
+# Try a Free AI Call in Hindi, Tamil, Telugu & More | Telleo
+URL: https://telleo.ai/try-ai-call/
+
+Live demo · AI admission counsellor
+
+1/4
+Live Vaani · AI Admission Counsellor 00:00
+
+# Hear your own AI admission counsellor, live.
+First, what should she call you?
+
+Next A normal voice call to a Bengaluru number. Standard call charges apply.
 
 
 ---
@@ -2085,10 +2629,13 @@ See the playbook
 ## From the blog
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Playbooks
 Speed to Lead: Why Calling in 60 Seconds Wins
+25 September 2026
 Playbooks
 How to Write an AI Calling Script (With Templates)
+25 September 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -2185,6 +2732,7 @@ Explore recruitment
 ## From the blog
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -2227,12 +2775,15 @@ Build your own if voice AI is part of your product, you have engineers to own it
 Read the comparison
 
 ## From the blog
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
+25 September 2026
 Voice AI
 Hinglish Voice AI: How to Judge Call Quality
-Guides
-AI Calling Vendor Checklist: 20 Questions to Ask
+25 September 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -2254,107 +2805,112 @@ Blog
 Practical guides to admissions, property enquiries, lead qualification, appointment reminders and CRM workflows. Plus costs, scripts, compliance and call quality, with outside facts linked to their sources.
 Book a demo Talk to our AI: +91 80356 14126
 
-Playbooks
+Guides · 12 December 2026
 
-## AI Calling for Recruitment: A Candidate Screening Guide
-Plan AI candidate screening calls with job-related questions, an example script and recruiter handoffs. Keep missing answers separate from hiring decisions.
+## AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+Compare AI calling and human telecalling on speed, scale, cost, consistency and customer experience. Learn where a hybrid model works best.
 Read the guide
 
 Playbooks
 
+## AI Calling for Recruitment: A Candidate Screening Guide
+Plan AI candidate screening calls with job-related questions, an example script and recruiter handoffs. Keep missing answers separate from hiring decisions.
+13 October 2026· 5 min read
+Playbooks
+
 ## AI Calling for Car Dealerships: Book Better Test Drives
 Design dealership AI calls for vehicle enquiries and test drives. Includes a buyer script, availability checks, booking handoffs and a pilot review checklist.
-5 min read
+13 October 2026· 5 min read
 Playbooks
 
 ## AI Event Confirmation Calls: Scripts and Attendance
 Build an AI event confirmation workflow with attendee scripts, session checks, cancellation handling and attendance metrics for webinars and in-person events.
-5 min read
+13 October 2026· 5 min read
 Playbooks
 
 ## AI Customer Feedback Calls: A Survey Script and Workflow
 Create AI customer feedback calls with neutral survey questions, a clear scale and complaint handoffs. Includes a script and a response-quality checklist.
-5 min read
+13 October 2026· 5 min read
 Guides
 
 ## Sales Call Quality Scorecard: A Practical Coaching Guide
 Build a sales call quality scorecard with observable criteria, evidence notes and a weekly coaching routine. Learn how to review AI-assisted scores fairly.
-5 min read
+13 October 2026· 5 min read
 Guides
 
 ## Inbound vs Outbound AI Calling: Which Workflow Fits?
 Compare inbound and outbound AI calling by trigger, context, routing and success metrics. Includes practical examples and a checklist for choosing your pilot.
-5 min read
+13 October 2026· 5 min read
 Playbooks
 
 ## AI Calling for Admissions: A Follow-Up Playbook
 Plan AI admissions calls for schools and coaching institutes: enquiry questions, parent call scripts, counsellor handoffs and a practical pilot scorecard.
-5 min read
+10 October 2026· 5 min read
 Playbooks
 
 ## AI Calling for Real Estate: Qualify and Book Visits
 Build a real estate AI calling workflow with buyer qualification questions, a site visit script, project fact checks and clear handoffs to property sales reps.
-5 min read
+10 October 2026· 5 min read
 Guides
 
 ## AI Lead Qualification: Questions, Scoring and Handoffs
 Design an AI lead qualification call with useful questions, evidence-based outcomes and human handoffs. Includes a sample script and a pilot measurement plan.
-5 min read
+10 October 2026· 5 min read
 Playbooks
 
 ## AI Appointment Reminder Calls: Scripts and Workflows
 Set up AI appointment reminder calls with confirmation scripts, rescheduling rules and clear outcomes. Measure attendance without confusing it with bookings.
-5 min read
+10 October 2026· 5 min read
 Guides
 
 ## AI Receptionist for Small Business: A Setup Guide
 Plan an AI receptionist for a small business: approved answers, caller routing, human transfers, after-hours handling and a practical checklist for test calls.
-5 min read
+10 October 2026· 5 min read
 Guides
 
 ## AI Calling CRM Integration: A Webhook Workflow Guide
 Map an AI calling CRM workflow from lead capture to call outcomes, rep assignment and follow-up. Covers webhooks, field mapping, duplicate events and testing.
-5 min read
+10 October 2026· 5 min read
 Guides
 
 ## What Is an AI Voice Agent? How It Works for Indian Businesses
 Learn how AI voice agents work, qualify leads, book appointments and follow up in Hindi, English and Hinglish. Explore practical business use cases.
-10 min read
+Updated 2 November 2026· 10 min read
 Pricing
 
 ## AI Calling Cost in India: 2026 Per-Minute Guide
 AI calling in India is sold per minute, with platform fees, or as 'unlimited' bundles. What drives the cost, the hidden charges, and a worked monthly example.
-8 min read
+25 September 2026· 8 min read
 Playbooks
 
 ## Speed to Lead: Why Calling in 60 Seconds Wins
 Firms that tried to reach web leads within an hour were nearly 7x as likely to qualify them as those trying an hour later (HBR). Plus a callback playbook.
-8 min read
+25 September 2026· 8 min read
 Playbooks
 
 ## How to Write an AI Calling Script (With Templates)
 How to write a script for an AI calling agent: the opening line, one question per turn, dispositions, objections, handoffs, plus English and Hinglish templates.
-10 min read
+25 September 2026· 10 min read
 Compliance
 
 ## TRAI and DLT Rules for AI Calling: 2026 Guide
 What TRAI’s TCCCPR rules, DLT registration, 140 and 1600 number series, DND preferences and the September 2026 A2P amendment mean for AI voice calls.
-10 min read
+25 September 2026· 10 min read
 Voice AI
 
 ## Hinglish Voice AI: How to Judge Call Quality
 Why Hinglish breaks voice AI: code-switching, Devanagari vs romanised text, gendered verbs, backchannels, numbers and names. Plus a 10-point listening test.
-9 min read
+25 September 2026· 9 min read
 Guides
 
 ## AI Calling Vendor Checklist: 20 Questions to Ask
 20 questions to ask an AI calling vendor before you buy: call quality, languages, telephony, DLT, workflows, QA, billing pulse, data access and exit terms.
-8 min read
+25 September 2026· 8 min read
 Voice AI
 
 ## How to Measure AI Call Quality: Metrics That Matter
 The metrics that show whether AI calls work: connect, qualified and booking rates, cost per qualified lead, dead air, talk-over and a weekly QA routine.
-7 min read
+25 September 2026· 7 min read
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -2483,11 +3039,14 @@ More detail: pricing , security , TRAI and DLT rules .
 
 ## From the blog
 Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
+Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
-Compliance
-TRAI and DLT Rules for AI Calling: 2026 Guide
+25 September 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -3091,8 +3650,10 @@ Questions from your security or legal team: hello@telleo.ai . Privacy policy: va
 ## From the blog
 Compliance
 TRAI and DLT Rules for AI Calling: 2026 Guide
+25 September 2026
 Guides
 AI Calling Vendor Checklist: 20 Questions to Ask
+25 September 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -3165,7 +3726,7 @@ Book a demo
 - No obligation, no card
 Talk to an agent now +91 80356 14126 WhatsApp sales +91 99933 36616
 Hear a real AI admissions call
-5:13
+4:59
 
 Tell us about your calls
 We reply within one working day.
@@ -3317,10 +3878,13 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Calling for Car Dealerships: Book Better Test Drives
+13 October 2026
 Playbooks
 AI Calling for Real Estate: Qualify and Book Visits
+10 October 2026
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -3467,10 +4031,13 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Playbooks
 AI Calling for Admissions: A Follow-Up Playbook
+10 October 2026
 Guides
 AI Calling CRM Integration: A Webhook Workflow Guide
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -3616,10 +4183,13 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Calling for Car Dealerships: Book Better Test Drives
+13 October 2026
 Playbooks
 AI Calling for Real Estate: Qualify and Book Visits
+10 October 2026
 Playbooks
 AI Appointment Reminder Calls: Scripts and Workflows
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -4033,6 +4603,7 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Customer Feedback Calls: A Survey Script and Workflow
+13 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -4178,8 +4749,10 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Guides
 AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -4325,8 +4898,10 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Event Confirmation Calls: Scripts and Attendance
+13 October 2026
 Playbooks
 AI Appointment Reminder Calls: Scripts and Workflows
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -4467,8 +5042,10 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Calling for Recruitment: A Candidate Screening Guide
+13 October 2026
 Playbooks
 AI Calling for Admissions: A Follow-Up Playbook
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -4625,8 +5202,10 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Event Confirmation Calls: Scripts and Attendance
+13 October 2026
 Playbooks
 AI Calling for Admissions: A Follow-Up Playbook
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -4779,6 +5358,7 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Calling for Real Estate: Qualify and Book Visits
+10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -5346,6 +5926,7 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Customer Feedback Calls: A Survey Script and Workflow
+13 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -5487,6 +6068,7 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Calling for Car Dealerships: Book Better Test Drives
+13 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -5635,6 +6217,7 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Customer Feedback Calls: A Survey Script and Workflow
+13 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -5782,6 +6365,7 @@ Built on AI voice agents · AI telecaller · Agent builder · Automations & acti
 ## From the blog
 Playbooks
 AI Calling for Recruitment: A Candidate Screening Guide
+13 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -6290,6 +6874,229 @@ Book a demo Call +91 80356 14126
 
 ---
 
+# AI Calling vs Human Telecalling: Key Differences | Telleo
+URL: https://telleo.ai/blog/ai-calling-vs-human-telecalling/
+
+- Home
+- / Blog
+- / AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+Guides
+
+# AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+Compare AI calling and human telecalling on speed, scale, cost, consistency and customer experience. Learn where a hybrid model works best.
+By the Telleo team · Published 12 December 2026 · 11 min read
+
+## Key takeaways
+
+- AI calling wins on speed, coverage and consistency: it can call every new lead within about a minute, at any hour you allow, and asks the same questions every time.
+- Human telecallers win on judgement: negotiation, unusual objections, emotional or sensitive calls and long-term relationships.
+- Compare cost per qualified lead, not salary against per-minute price. Include salary, incentives and supervision on one side; minutes, setup and review time on the other.
+- For most Indian sales and admissions teams the answer is a hybrid: the AI agent makes the first call and the follow-ups, and hands interested leads to people with a summary.
+- Pilot on one call type, split your leads, and judge the result on contact rate, qualified leads and booked meetings.
+
+## AI calling vs human telecalling: a quick comparison
+AI calling uses an AI voice agent to make or answer phone calls and hold a real two-way conversation; human telecalling uses people on phones. AI calling is faster, cheaper per conversation at volume and perfectly consistent. Human telecallers are better at judgement, negotiation and relationships. Most teams get the best result by letting the AI agent make the first call and the repetitive follow-ups, and passing interested leads to people.
+A practical example: a coaching institute gets 40 enquiries on a Sunday evening from a Meta lead ad. With a human-only team, the first calls go out on Monday morning, by which time some parents have already spoken to two other institutes. With an AI agent, each enquiry is called within about a minute, asked which class and batch they want, and offered a counselling slot. On Monday the counsellors start with a list of booked parents and call summaries, not 40 cold numbers.
+| AI calling | Human telecalling |
+
+First call to a new lead | Within about a minute, at any hour you allow | When someone is free, in office hours |
+Volume | Scales with the list; set a daily cap | Limited by headcount and shifts |
+Consistency | Same questions and outcome list every call | Varies by person, day and mood |
+Judgement and negotiation | Weak; follows its script | Strong |
+Relationships | Not a substitute for a named person | Builds trust over many calls |
+Record keeping | Transcript, summary and outcome on every call | Depends on each caller updating the CRM |
+Cost basis | Per minute of call | Monthly salary plus overheads |
+
+## What AI calling does well
+
+### Fast first contact and repeatable qualification
+Leads cool quickly. In a Harvard Business Review study of 1.25 million leads, firms that tried to contact a lead within an hour were nearly seven times as likely to qualify it as firms that waited an hour longer, and more than 60 times as likely as firms that waited 24 hours or more. An AI agent removes the wait: a webhook or lead-ad trigger starts the call while the person still remembers filling in the form. It then asks the same qualifying questions on every call (need, budget, timeline, location) so the answers can be compared across leads. See speed to lead and AI lead qualification questions .
+
+### High-volume reminders and appointment confirmations
+Reminders are short, structured and repetitive, which is exactly the work that wears down a human team. An agent can call everyone booked for tomorrow, confirm or reschedule, and send a WhatsApp confirmation if the caller agrees. Payment and EMI reminders, event confirmations and document follow-ups work the same way. See AI appointment reminder calls and payment reminders .
+
+### Consistent summaries and call outcome tracking
+Every AI call ends with a transcript, a short summary, the answers collected and an outcome from your own list. Nobody has to remember to update the CRM, and a manager can find the calls that went wrong without listening to hundreds of them. That record is often worth as much as the calls themselves. See how to measure AI call quality .
+
+## Where human telecallers have the advantage
+
+### Complex objections, negotiation and sensitive conversations
+A good telecaller hears hesitation and changes course, offers a different batch or payment plan, and knows when to stop selling. AI agents follow a script and a fixed list of facts. They can handle common objections you write in, but they should not invent discounts, argue, or handle complaints, medical or financial specifics, or a caller in distress. Those calls belong with people.
+
+### Relationship building and judgement
+In admissions, property and lending, the sale often closes because the buyer trusts a specific person. A counsellor who remembers the parent’s concern from last week, or a relationship manager who knows the account, is not something an AI agent replaces. The agent’s job is to bring that person more qualified conversations.
+
+## Comparing cost, coverage, consistency and reporting
+| AI calling | Human telecalling |
+
+Cost | Per minute of conversation; no salary, no idle time | Salary, incentives, hiring, training, supervision, attrition |
+Coverage | Every lead in the list, inside your calling hours, including evenings and weekends you allow | Shifts, leave and breaks; leads wait in busy hours |
+Scaling | Run a bigger list; volume can drop to zero in a quiet month | Hire for the peak, carry the cost in the trough |
+Consistency | Identical opening, questions and outcomes | Depends on training and the individual |
+Languages | Several languages from one setup (Telleo: Hindi, English, Hinglish and 9 regional languages) | Whatever your team speaks |
+Reporting | Transcript, summary, answers and outcome on every call | Manual notes; sample-based call reviews |
+Best for | First calls, retries, reminders, routine qualification | Closing, negotiation, escalations, key accounts |
+
+For a fuller job-by-job breakdown, see Telleo vs an in-house telecalling team .
+
+## How to estimate AI calling costs for your business
+Comparing a monthly salary with a per-minute price tells you nothing on its own. The useful number is cost per qualified lead: everything you spend on calling in a month, divided by the leads that met your qualification rule. Three inputs drive the AI side.
+
+### Monthly call volume and answer rate
+Count new leads per month and how many attempts you make on each. Unanswered calls usually cost nothing with AI calling (check your vendor), but calls that reach voicemail or are cut after a few seconds may be billed. Your answer rate depends on your leads, not the platform: use the rate your team gets today.
+
+### Average connected-call duration
+A focused qualification call usually runs two to four minutes. Check how the vendor rounds: per second, a 30-second pulse or a full minute can change the bill by 20% or more. Telleo bills in 30-second pulses.
+
+### Platform fees, compliance costs and human handover
+Add any setup or monthly platform fee, DLT registration for commercial calling, and the time someone spends writing the script and reviewing calls, which is a few hours a week at the start. Then remember the human side does not go to zero: someone still talks to the qualified leads. Our AI calling cost guide compares vendor pricing models in detail.
+
+### A worked example
+The assumptions below are illustrations; swap in your own. The same leads and the same qualification rate are used on both sides, because the honest comparison is about cost and speed, not a promise of better conversion.
+
+- 1,000 new leads a month, about 2,400 dial attempts with retries.
+- 650 conversations, averaging 2 minutes 40 seconds (billed as 3 minutes in 30-second pulses), plus 300 short or voicemail calls billed as 1 minute.
+- 130 qualified leads (20% of conversations) on both sides.
+- Human side: one full-time telecaller on ₹16,310 a month, the average Indeed India lists for a caller. Salary only; incentives, supervision, phone and software are left out, which flatters the human side.
+Cost per qualified lead, 1,000 leads a month (illustrative)Line | AI calling (Telleo API) | One telecaller |
+
+Calling cost | (1,950 + 300) min × ₹3.99 = ₹8,977.50 | ₹16,310 salary |
+GST | 18%: ₹1,615.95 | None on salary |
+Monthly total | ₹10,593.45 | ₹16,310 + overheads |
+Per qualified lead (÷ 130) | ≈ ₹81 (≈ ₹69 before GST) | ≈ ₹125, salary only |
+One-time | ₹5,000 setup fee | Hiring and training |
+
+Two cautions. First, the telecaller in this example still has time left over, so in a real team the saving shows up as more qualified conversations per person, not one fewer person. Second, at low volume the numbers flip: if you get 150 leads a month and already employ someone with spare time, the marginal cost of their calls is close to zero. Try your own figures in the pricing calculator .
+Do not compare a salary with a per-minute price
+Compare the cost of each qualified lead, with the same qualification rule on both sides, over a full month that includes retries. Anything else will mislead you in one direction or the other.
+
+Hear the difference on a real phone line
+Call the Telleo test line and talk to an AI agent in Hindi, English or Hinglish, or book a 20-minute demo built around your own lead volume.
+
+Call +91 80356 14126 Book a demo
+
+## The hybrid model: AI for repetitive calls, people for high-value conversations
+In practice the question is not “AI or telecallers” but “which calls does each make”. The split that works for most teams:
+AI agent: volume and speed
+
+- Calls every new enquiry in about a minute
+- Asks the same qualifying questions
+- Retries unanswered numbers
+- Confirms slots and sends reminders
+
+hands over with a summary →
+Your telecallers: judgement and trust
+
+- Take the qualified, interested leads
+- Handle objections and negotiation
+- Close, and own the relationship
+- Handle upset or sensitive callers
+
+The hybrid split: the agent makes the first call and the repetitive follow-ups; people take the conversations that decide revenue.
+- 1 The agent makes the first call
+Every new enquiry is called within about a minute, inside your calling hours, and asked your qualifying questions.
+
+- 2 Outcomes decide the next step
+Interested leads are transferred live or assigned to a rep with the summary; callbacks are scheduled; unanswered numbers are retried; ‘not interested’ stops.
+
+- 3 People take the qualified conversations
+Your telecallers start the day with booked slots and warm leads instead of a cold list, and spend their time on persuasion and closing.
+
+- 4 The agent handles the follow-ups
+Reminders, confirmations and document chases go back to the agent, so nothing depends on someone remembering.
+
+You can hear what the first call sounds like in our real AI call recordings , in Hindi, Hinglish and English, including callers who push back.
+
+## How to choose the right calling workflow
+Go call type by call type and ask three questions:
+
+- Is it frequent and repetitive? First calls, reminders, confirmations and surveys usually are. Give them to the agent.
+- Does the outcome fit a short list? “Booked, callback, not interested, wrong number” works for an agent. “It depends” usually needs a person.
+- What happens if it goes wrong? A slightly awkward reminder is cheap. A mishandled complaint or a wrong price quote is not. Keep high-risk calls with people.
+Then pilot one call type. Send a fixed share of new leads to the agent, keep the rest on your current process for two weeks, listen to a sample of calls every day, and compare contact rate, qualified leads, booked meetings, transfers and complaints. See use cases for the call types teams start with.
+
+## Questions to ask before buying AI calling software
+
+- Can I hear real calls in the languages my leads speak, not only a scripted demo?
+- How is it billed? Per second, 30-second pulse or full minute? Are unanswered and voicemail calls charged? Is there a monthly minimum?
+- Can it transfer live to my team mid-call, and what happens if nobody answers?
+- Can I define the outcomes and what happens after each one?
+- Where do results go? A built-in CRM, webhooks, an API? See CRM integration .
+- How do I find bad calls without listening to all of them?
+- Calling hours, caps and consent: can I set calling windows and daily caps, and who handles DLT registration? Our TRAI and DLT guide covers the rules.
+The AI calling vendor checklist has 20 more questions, and the FAQ answers the ones buyers ask us first.
+
+## Where Telleo fits
+Where Telleo fits
+Telleo is an AI telecaller built to sit next to a human team. It calls new leads from Meta and Google lead forms, your website or an uploaded list within about 60 seconds, in Hindi, English, Hinglish and 9 regional Indian languages, and asks the questions you set in a no-code builder.
+After each call it records the outcome, a summary, the answers and a 1–10 lead rating, then transfers hot leads live or assigns them to a rep, books agreed meetings, retries unanswered workflow calls and sends approved WhatsApp templates. Your team’s own calls can be transcribed and scored too.
+API calling is ₹3.99 a minute in 30-second pulses after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), with no monthly minimum, excluding GST. See pricing , how it works or dial +91 80356 14126 to talk to an agent now.
+
+Book a demo
+
+## Sources
+
+- Harvard Business Review — Oldroyd, McElheran and Elkington, “The Short Life of Online Sales Leads” (2011) — checked 25 September 2026
+- Indeed India — Caller salary in India (average ₹16,310 a month, updated 3 July 2026) — checked 25 September 2026
+- AmbitionBox — Telecaller salaries in India — checked 25 September 2026
+
+## Frequently asked questions
+Is AI calling cheaper than hiring telecallers? +
+Often, per conversation, once volume is steady. In our worked example 1,000 leads a month cost about ₹69 per qualified lead with AI calling (before GST) against about ₹125 with one telecaller on an average salary, salary only. But it is not automatic: at low volume, a person you already employ may cost less at the margin, and an AI agent still needs someone to write the script and review calls. Work it out per qualified lead with your own numbers.
+
+Can AI replace a sales team completely? +
+No, and it should not try. An AI voice agent handles scripted, repeatable calls: first contact, qualification, booking, reminders and retries. Negotiation, custom pricing, complaints, sensitive conversations and long relationships need people. Teams that get the most from AI calling use it to give their salespeople more qualified conversations, not fewer salespeople.
+
+Can AI transfer interested prospects to a human? +
+Yes, if the platform supports live transfer. With Telleo each agent can have handoff numbers: the agent says a short bridge line and connects the caller to a person while they are still on the line. If nobody is free, outcome rules can assign the lead to a rep with the call summary so they call back.
+
+How should a business calculate cost per qualified lead? +
+Add up everything you spend on calling for a month and divide by the number of leads that met your qualification rule that month. For a human team: salaries, incentives, supervision, phones, data and software seats. For AI calling: billed minutes, any platform or setup fee spread over a sensible period, DLT registration and the hours someone spends reviewing calls. Use the same definition of ‘qualified’ for both.
+
+Will customers mind talking to an AI? +
+Some will, most mainly want a quick, useful answer. Tell callers plainly at the start that they are speaking with an AI assistant, keep the call short and on one job, and offer a person whenever they ask. You can hear how callers react in our real call recordings.
+
+Which calls should always stay with a human? +
+Complaints and escalations, negotiations and discount requests, anything medical, legal or financial beyond fixed facts, bereavement or distress, and key accounts that expect a named person. Write these rules into the agent’s script so it hands over rather than improvises.
+
+On this page
+
+- A quick comparison
+- What AI calling does well
+- Where people have the advantage
+- Cost, coverage, consistency, reporting
+- How to estimate the cost
+- The hybrid model
+- Choosing the right workflow
+- Questions to ask before buying
+- Where Telleo fits
+- FAQ
+See Telleo on a live call
+20 minutes. Bring your script; we'll show it on a real phone line.
+Book a demo
+
+## Keep reading
+Guides
+AI Calling Vendor Checklist: 20 Questions to Ask
+25 September 2026
+Read
+Pricing
+AI Calling Cost in India: 2026 Per-Minute Guide
+25 September 2026
+Read
+Compliance
+TRAI and DLT Rules for AI Calling: 2026 Guide
+25 September 2026
+Read
+
+## Hear it on a real phone call.
+Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
+
+Book a demo Call +91 80356 14126
+
+
+---
+
 # AI Calling for Recruitment: A Candidate Screening Guide | Telleo
 URL: https://telleo.ai/blog/ai-calling-for-recruitment/
 
@@ -6300,7 +7107,7 @@ Playbooks
 
 # AI Calling for Recruitment: A Candidate Screening Guide
 Plan AI candidate screening calls with job-related questions, an example script and recruiter handoffs. Keep missing answers separate from hiring decisions.
-By the Telleo team · 13 October 2026· 5 min read
+By the Telleo team · Published 13 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -6380,12 +7187,15 @@ Book a demo
 ## Keep reading
 Playbooks
 AI Calling for Admissions: A Follow-Up Playbook
+10 October 2026
 Read
 Playbooks
 How to Write an AI Calling Script (With Templates)
+25 September 2026
 Read
 Guides
 AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -6406,7 +7216,7 @@ Playbooks
 
 # AI Calling for Car Dealerships: Book Better Test Drives
 Design dealership AI calls for vehicle enquiries and test drives. Includes a buyer script, availability checks, booking handoffs and a pilot review checklist.
-By the Telleo team · 13 October 2026· 5 min read
+By the Telleo team · Published 13 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -6486,12 +7296,15 @@ Book a demo
 ## Keep reading
 Playbooks
 AI Calling for Real Estate: Qualify and Book Visits
+10 October 2026
 Read
 Playbooks
 AI Appointment Reminder Calls: Scripts and Workflows
+10 October 2026
 Read
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -6512,7 +7325,7 @@ Playbooks
 
 # AI Event Confirmation Calls: Scripts and Attendance
 Build an AI event confirmation workflow with attendee scripts, session checks, cancellation handling and attendance metrics for webinars and in-person events.
-By the Telleo team · 13 October 2026· 5 min read
+By the Telleo team · Published 13 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -6595,12 +7408,15 @@ Book a demo
 ## Keep reading
 Playbooks
 AI Appointment Reminder Calls: Scripts and Workflows
+10 October 2026
 Read
 Playbooks
 AI Calling for Admissions: A Follow-Up Playbook
+10 October 2026
 Read
 Playbooks
 Speed to Lead: Why Calling in 60 Seconds Wins
+25 September 2026
 Read
 
 ## Hear it on a real phone call.
@@ -6621,7 +7437,7 @@ Playbooks
 
 # AI Customer Feedback Calls: A Survey Script and Workflow
 Create AI customer feedback calls with neutral survey questions, a clear scale and complaint handoffs. Includes a script and a response-quality checklist.
-By the Telleo team · 13 October 2026· 5 min read
+By the Telleo team · Published 13 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -6704,12 +7520,15 @@ Book a demo
 ## Keep reading
 Guides
 Sales Call Quality Scorecard: A Practical Coaching Guide
+13 October 2026
 Read
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 Read
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
+25 September 2026
 Read
 
 ## Hear it on a real phone call.
@@ -6730,7 +7549,7 @@ Guides
 
 # Sales Call Quality Scorecard: A Practical Coaching Guide
 Build a sales call quality scorecard with observable criteria, evidence notes and a weekly coaching routine. Learn how to review AI-assisted scores fairly.
-By the Telleo team · 13 October 2026· 5 min read
+By the Telleo team · Published 13 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -6815,12 +7634,15 @@ Book a demo
 ## Keep reading
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 Read
 Voice AI
 How to Measure AI Call Quality: Metrics That Matter
+25 September 2026
 Read
 Guides
-AI Calling Vendor Checklist: 20 Questions to Ask
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
 Read
 
 ## Hear it on a real phone call.
@@ -6841,7 +7663,7 @@ Guides
 
 # Inbound vs Outbound AI Calling: Which Workflow Fits?
 Compare inbound and outbound AI calling by trigger, context, routing and success metrics. Includes practical examples and a checklist for choosing your pilot.
-By the Telleo team · 13 October 2026· 5 min read
+By the Telleo team · Published 13 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -6921,12 +7743,15 @@ Book a demo
 ## Keep reading
 Guides
 AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 Read
 Guides
 AI Calling CRM Integration: A Webhook Workflow Guide
+10 October 2026
 Read
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Read
 
 ## Hear it on a real phone call.
@@ -6947,7 +7772,7 @@ Playbooks
 
 # AI Calling for Admissions: A Follow-Up Playbook
 Plan AI admissions calls for schools and coaching institutes: enquiry questions, parent call scripts, counsellor handoffs and a practical pilot scorecard.
-By the Telleo team · 10 October 2026· 5 min read
+By the Telleo team · Published 10 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -7028,12 +7853,15 @@ Book a demo
 ## Keep reading
 Playbooks
 AI Calling for Recruitment: A Candidate Screening Guide
+13 October 2026
 Read
 Playbooks
 AI Event Confirmation Calls: Scripts and Attendance
+13 October 2026
 Read
 Playbooks
 How to Write an AI Calling Script (With Templates)
+25 September 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7054,7 +7882,7 @@ Playbooks
 
 # AI Calling for Real Estate: Qualify and Book Visits
 Build a real estate AI calling workflow with buyer qualification questions, a site visit script, project fact checks and clear handoffs to property sales reps.
-By the Telleo team · 10 October 2026· 5 min read
+By the Telleo team · Published 10 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -7131,12 +7959,15 @@ Book a demo
 ## Keep reading
 Playbooks
 AI Calling for Car Dealerships: Book Better Test Drives
+13 October 2026
 Read
 Playbooks
 AI Appointment Reminder Calls: Scripts and Workflows
+10 October 2026
 Read
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7157,7 +7988,7 @@ Guides
 
 # AI Lead Qualification: Questions, Scoring and Handoffs
 Design an AI lead qualification call with useful questions, evidence-based outcomes and human handoffs. Includes a sample script and a pilot measurement plan.
-By the Telleo team · 10 October 2026· 5 min read
+By the Telleo team · Published 10 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -7237,12 +8068,15 @@ Book a demo
 ## Keep reading
 Guides
 Sales Call Quality Scorecard: A Practical Coaching Guide
+13 October 2026
+Read
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
 Read
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
-Read
-Guides
-AI Receptionist for Small Business: A Setup Guide
+13 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7263,7 +8097,7 @@ Playbooks
 
 # AI Appointment Reminder Calls: Scripts and Workflows
 Set up AI appointment reminder calls with confirmation scripts, rescheduling rules and clear outcomes. Measure attendance without confusing it with bookings.
-By the Telleo team · 10 October 2026· 5 min read
+By the Telleo team · Published 10 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -7349,12 +8183,15 @@ Book a demo
 ## Keep reading
 Playbooks
 AI Event Confirmation Calls: Scripts and Attendance
+13 October 2026
 Read
 Playbooks
 AI Calling for Car Dealerships: Book Better Test Drives
+13 October 2026
 Read
 Playbooks
 AI Calling for Real Estate: Qualify and Book Visits
+10 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7375,7 +8212,7 @@ Guides
 
 # AI Receptionist for Small Business: A Setup Guide
 Plan an AI receptionist for a small business: approved answers, caller routing, human transfers, after-hours handling and a practical checklist for test calls.
-By the Telleo team · 10 October 2026· 5 min read
+By the Telleo team · Published 10 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -7463,12 +8300,15 @@ Book a demo
 ## Keep reading
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Read
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Read
 Playbooks
 Speed to Lead: Why Calling in 60 Seconds Wins
+25 September 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7489,7 +8329,7 @@ Guides
 
 # AI Calling CRM Integration: A Webhook Workflow Guide
 Map an AI calling CRM workflow from lead capture to call outcomes, rep assignment and follow-up. Covers webhooks, field mapping, duplicate events and testing.
-By the Telleo team · 10 October 2026· 5 min read
+By the Telleo team · Published 10 October 2026 · 5 min read
 
 ## Key takeaways
 
@@ -7581,12 +8421,15 @@ Book a demo
 ## Keep reading
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Read
 Playbooks
 Speed to Lead: Why Calling in 60 Seconds Wins
+25 September 2026
 Read
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
+10 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7607,7 +8450,7 @@ Guides
 
 # What Is an AI Voice Agent? How It Works for Indian Businesses
 Learn how AI voice agents work, qualify leads, book appointments and follow up in Hindi, English and Hinglish. Explore practical business use cases.
-By the Telleo team · Updated 2 November 2026· 10 min read
+By the Telleo team · Published 25 September 2026 · Updated 2 November 2026 · 10 min read
 
 ## Key takeaways
 
@@ -7799,12 +8642,15 @@ Book a demo
 ## Keep reading
 Playbooks
 Speed to Lead: Why Calling in 60 Seconds Wins
+25 September 2026
 Read
 Playbooks
 How to Write an AI Calling Script (With Templates)
+25 September 2026
 Read
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7825,7 +8671,7 @@ Pricing
 
 # AI Calling Cost in India: 2026 Per-Minute Guide
 AI calling in India is sold per minute, with platform fees, or as 'unlimited' bundles. What drives the cost, the hidden charges, and a worked monthly example.
-By the Telleo team · 25 September 2026· 8 min read
+By the Telleo team · Published 25 September 2026 · 8 min read
 
 ## Key takeaways
 
@@ -7992,12 +8838,15 @@ Book a demo
 ## Keep reading
 Guides
 AI Calling Vendor Checklist: 20 Questions to Ask
+25 September 2026
+Read
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
 Read
 Compliance
 TRAI and DLT Rules for AI Calling: 2026 Guide
-Read
-Playbooks
-AI Customer Feedback Calls: A Survey Script and Workflow
+25 September 2026
 Read
 
 ## Hear it on a real phone call.
@@ -8018,7 +8867,7 @@ Playbooks
 
 # Speed to Lead: Why Calling in 60 Seconds Wins
 Firms that tried to reach web leads within an hour were nearly 7x as likely to qualify them as those trying an hour later (HBR). Plus a callback playbook.
-By the Telleo team · 25 September 2026· 8 min read
+By the Telleo team · Published 25 September 2026 · 8 min read
 
 ## Key takeaways
 
@@ -8172,12 +9021,15 @@ Book a demo
 ## Keep reading
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Read
 Playbooks
 How to Write an AI Calling Script (With Templates)
+25 September 2026
 Read
 Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
+13 October 2026
 Read
 
 ## Hear it on a real phone call.
@@ -8198,7 +9050,7 @@ Playbooks
 
 # How to Write an AI Calling Script (With Templates)
 How to write a script for an AI calling agent: the opening line, one question per turn, dispositions, objections, handoffs, plus English and Hinglish templates.
-By the Telleo team · 25 September 2026· 10 min read
+By the Telleo team · Published 25 September 2026 · 10 min read
 
 ## Key takeaways
 
@@ -8488,12 +9340,15 @@ Book a demo
 ## Keep reading
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Read
 Voice AI
 Hinglish Voice AI: How to Judge Call Quality
+25 September 2026
 Read
 Playbooks
 Speed to Lead: Why Calling in 60 Seconds Wins
+25 September 2026
 Read
 
 ## Hear it on a real phone call.
@@ -8514,7 +9369,7 @@ Compliance
 
 # TRAI and DLT Rules for AI Calling: 2026 Guide
 What TRAI’s TCCCPR rules, DLT registration, 140 and 1600 number series, DND preferences and the September 2026 A2P amendment mean for AI voice calls.
-By the Telleo team · 25 September 2026· 10 min read
+By the Telleo team · Published 25 September 2026 · 10 min read
 
 ## Key takeaways
 
@@ -8701,12 +9556,15 @@ Book a demo
 ## Keep reading
 Guides
 AI Calling Vendor Checklist: 20 Questions to Ask
+25 September 2026
+Read
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
 Read
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
-Read
-Playbooks
-AI Event Confirmation Calls: Scripts and Attendance
+25 September 2026
 Read
 
 ## Hear it on a real phone call.
@@ -8727,7 +9585,7 @@ Voice AI
 
 # Hinglish Voice AI: How to Judge Call Quality
 Why Hinglish breaks voice AI: code-switching, Devanagari vs romanised text, gendered verbs, backchannels, numbers and names. Plus a 10-point listening test.
-By the Telleo team · 25 September 2026· 9 min read
+By the Telleo team · Published 25 September 2026 · 9 min read
 
 ## Key takeaways
 
@@ -8884,12 +9742,15 @@ Book a demo
 ## Keep reading
 Playbooks
 How to Write an AI Calling Script (With Templates)
+25 September 2026
 Read
 Guides
 AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 Read
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Read
 
 ## Hear it on a real phone call.
@@ -8910,7 +9771,7 @@ Guides
 
 # AI Calling Vendor Checklist: 20 Questions to Ask
 20 questions to ask an AI calling vendor before you buy: call quality, languages, telephony, DLT, workflows, QA, billing pulse, data access and exit terms.
-By the Telleo team · 25 September 2026· 8 min read
+By the Telleo team · Published 25 September 2026 · 8 min read
 
 ## Key takeaways
 
@@ -9044,12 +9905,15 @@ Book a demo
 ## Keep reading
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
+25 September 2026
 Read
 Compliance
 TRAI and DLT Rules for AI Calling: 2026 Guide
+25 September 2026
 Read
 Guides
-Sales Call Quality Scorecard: A Practical Coaching Guide
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
 Read
 
 ## Hear it on a real phone call.
@@ -9070,7 +9934,7 @@ Voice AI
 
 # How to Measure AI Call Quality: Metrics That Matter
 The metrics that show whether AI calls work: connect, qualified and booking rates, cost per qualified lead, dead air, talk-over and a weekly QA routine.
-By the Telleo team · 25 September 2026· 7 min read
+By the Telleo team · Published 25 September 2026 · 7 min read
 
 ## Key takeaways
 
@@ -9213,12 +10077,15 @@ Book a demo
 ## Keep reading
 Guides
 Sales Call Quality Scorecard: A Practical Coaching Guide
+13 October 2026
 Read
 Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
+Updated 2 November 2026
 Read
 Playbooks
 Speed to Lead: Why Calling in 60 Seconds Wins
+25 September 2026
 Read
 
 ## Hear it on a real phone call.

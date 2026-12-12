@@ -4,7 +4,9 @@ import { useEffect, useRef, useState } from "react";
 import {
   ArrowLeft, ArrowRight, Check, Copy, Languages, Loader2, PhoneCall, PhoneOff, Sparkles,
 } from "lucide-react";
-import { DIAL_DISPLAY, DIAL_NUMBER, fetchDemoStatus, LANGUAGES, submitDemoLead, type DemoStatus } from "@/lib/aiDemoCall";
+import {
+  DIAL_DISPLAY, DIAL_NUMBER, fetchDemoStatus, LANGUAGES, normalisePhone, setDemoCaller, submitDemoLead, type DemoStatus,
+} from "@/lib/aiDemoCall";
 import { track } from "@/lib/track";
 import { Connecting, DoneBadge, LiveCallCard, VoiceOrb, Waveform } from "./TryAiCallVisuals";
 
@@ -13,8 +15,9 @@ import { Connecting, DoneBadge, LiveCallCard, VoiceOrb, Waveform } from "./TryAi
  * big targets, the Next button right under the field (so the keyboard never hides it),
  * Enter to advance, swipe right to go back, and answers kept for "try another language".
  *
- * No phone number is asked. The backend links the next inbound call to the oldest form
- * waiting from the last few minutes, so the page dials the moment the form is saved.
+ * The visitor gives the number they will call from, so the backend can tell their call from
+ * anyone else's trying at the same time (and a form someone filled but never dialled can't
+ * take a stranger's call). The page dials the moment the form is saved.
  */
 
 const DRAFT_KEY = "telleo_try_ai_call";
@@ -22,21 +25,22 @@ const POLL_MS = 3000;
 const POLL_MAX_MS = 25 * 60 * 1000;
 const TEL = `tel:${DIAL_NUMBER.replace(/[^+\d]/g, "")}`;
 
-type Step = "name" | "org" | "language" | "call";
-const QUESTIONS = ["name", "org", "language"] as const;
+type Step = "name" | "org" | "phone" | "language" | "call";
+const QUESTIONS = ["name", "org", "phone", "language"] as const;
 
 interface Draft {
   name: string;
   organisation: string;
+  phone: string;
   language: string;
 }
 
-const EMPTY: Draft = { name: "", organisation: "", language: "" };
+const EMPTY: Draft = { name: "", organisation: "", phone: "", language: "" };
 
 function loadDraft(): Draft {
   try {
     const d = JSON.parse(localStorage.getItem(DRAFT_KEY) || "{}");
-    return { name: d.name || "", organisation: d.organisation || "", language: d.language || "" };
+    return { name: d.name || "", organisation: d.organisation || "", phone: d.phone || "", language: d.language || "" };
   } catch {
     return EMPTY;
   }
@@ -61,7 +65,16 @@ export function TryAiCall() {
   const [status, setStatus] = useState<DemoStatus | null>(null);
   const touchX = useRef<number | null>(null);
 
-  useEffect(() => setDraft(loadDraft()), []);
+  // ?lang=tamil (from the home page language chips) preselects that language.
+  useEffect(() => {
+    const d = loadDraft();
+    const q = new URLSearchParams(window.location.search).get("lang")?.toLowerCase();
+    if (q && LANGUAGES.some((l) => l.code === q)) {
+      d.language = q;
+      track("try_ai_call_lang_link", { language: q });
+    }
+    setDraft(d);
+  }, []);
 
   // Poll the call status while the visitor is on the call screen.
   useEffect(() => {
@@ -104,6 +117,7 @@ export function TryAiCall() {
   function next() {
     if (step === "name" && draft.name.trim().length < 2) return setError("Please tell us your name.");
     if (step === "org" && draft.organisation.trim().length < 2) return setError("Please enter your institute's name.");
+    if (step === "phone" && !normalisePhone(draft.phone)) return setError("Please enter the mobile number you'll call from.");
     if (index >= 0 && index < QUESTIONS.length - 1) go(QUESTIONS[index + 1], 1);
   }
 
@@ -115,11 +129,15 @@ export function TryAiCall() {
     if (sending) return;
     if (draft.name.trim().length < 2) return go("name", -1);
     if (draft.organisation.trim().length < 2) return go("org", -1);
+    const phone = normalisePhone(draft.phone);
+    if (!phone) return go("phone", -1);
     setSending(true);
     const d = { ...draft, language };
     saveDraft(d);
     const label = LANGUAGES.find((l) => l.code === language)?.label || language;
     const res = await submitDemoLead({ name: d.name.trim(), organisation: d.organisation.trim(), language: label });
+    // Before dialling: this is what lets the backend tell this call from anyone else's.
+    const matched = res.ok && res.leadId ? await setDemoCaller(res.leadId, phone) : false;
     setSending(false);
     if (!res.ok && res.error !== "network") return setError(res.error);
     const id = res.ok ? res.leadId : null;
@@ -127,7 +145,7 @@ export function TryAiCall() {
     setStatus(id ? "PENDING" : null);
     setOffline(!res.ok);
     go("call", 1);
-    track("try_ai_call_request", { language, saved: res.ok });
+    track("try_ai_call_request", { language, saved: res.ok, matched });
     // Dial at once: the form waits only a few minutes for its call.
     window.location.href = TEL;
   }
@@ -196,6 +214,25 @@ export function TryAiCall() {
           </Question>
         )}
 
+        {step === "phone" && (
+          <Question
+            visual={<VoiceOrb size={56} />}
+            title="Which number will you call from?"
+            hint="So she knows it's you, even when others are trying at the same time. We use it only to match your call."
+          >
+            <BigInput
+              value={draft.phone}
+              onChange={(v) => update("phone", v)}
+              onEnter={next}
+              placeholder="e.g. 98765 43210"
+              type="tel"
+              inputMode="tel"
+              autoComplete="tel"
+              maxLength={20}
+            />
+          </Question>
+        )}
+
         {step === "language" && (
           <Question visual={<VoiceOrb size={56} speaking />} title="Which language should she speak?" hint="Tap one and your phone will dial.">
             <div className="grid grid-cols-2 gap-2.5">
@@ -230,6 +267,7 @@ export function TryAiCall() {
             org={org}
             langCode={draft.language}
             language={lang ? `${lang.nativeLabel}${lang.nativeLabel !== lang.label ? ` · ${lang.label}` : ""}` : ""}
+            phone={draft.phone.trim()}
             status={status}
             offline={offline}
             onEdit={() => go("name", -1)}
@@ -242,7 +280,7 @@ export function TryAiCall() {
         <p role="alert" className="mt-4 rounded-xl bg-rose/15 px-4 py-3 text-sm text-rose-50">{error}</p>
       )}
 
-      {(step === "name" || step === "org") && (
+      {(step === "name" || step === "org" || step === "phone") && (
         <button
           onClick={next}
           className="mt-6 flex w-full items-center justify-center gap-2 rounded-2xl bg-brand px-6 py-4 text-lg font-extrabold text-ink shadow-lg shadow-brand/25 transition active:scale-[0.98]"
@@ -305,9 +343,10 @@ function BigInput({
 }
 
 function CallScreen({
-  org, language, langCode, status, offline, onEdit, onAnotherLanguage,
+  org, language, langCode, phone, status, offline, onEdit, onAnotherLanguage,
 }: {
   org: string;
+  phone: string;
   langCode: string;
   language: string;
   status: DemoStatus | null;
@@ -361,7 +400,7 @@ function CallScreen({
         <div className="mt-5 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
           <p className="text-sm text-slate-400">Call didn&apos;t start? Dial this number now:</p>
           <NumberCard />
-          <p className="mt-3 text-xs text-slate-500">Please call within the next few minutes so she knows it&apos;s you.</p>
+          <p className="mt-3 text-xs text-slate-500">Call from <span className="font-semibold text-slate-300">{phone}</span> within the next few minutes so she knows it&apos;s you.</p>
         </div>
       )}
 

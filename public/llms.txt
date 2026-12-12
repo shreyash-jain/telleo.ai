@@ -22,6 +22,8 @@ Less suited to: buyers who need SOC 2/ISO 27001 certification, native Salesforce
 - [Call intelligence for AI and human calls](https://telleo.ai/call-intelligence/)
 - [Per-call health verdicts and QA](https://telleo.ai/call-quality-monitoring/)
 - [Voices, Hindi/Hinglish quality, languages](https://telleo.ai/voices-and-languages/)
+- [Real AI call recordings in Hindi, Hinglish and English, with transcripts (names, emails and numbers beeped)](https://telleo.ai/call-recordings/)
+- [Try a live AI call: an AI admission counsellor in English, Hinglish, Hindi, Tamil, Malayalam, Kannada, Telugu, Marathi, Bengali or Gujarati](https://telleo.ai/try-ai-call/)
 - [How a Telleo call works, stage by stage](https://telleo.ai/how-it-works/)
 - [Pricing with worked examples](https://telleo.ai/pricing/)
 - [Security, data handling and calling compliance](https://telleo.ai/security/)
@@ -68,6 +70,7 @@ Less suited to: buyers who need SOC 2/ISO 27001 certification, native Salesforce
 
 ## Blog
 
+- [AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each (cost per qualified lead worked example)](https://telleo.ai/blog/ai-calling-vs-human-telecalling/)
 - [AI Calling for Recruitment: A Candidate Screening Guide](https://telleo.ai/blog/ai-calling-for-recruitment/)
 - [AI Calling for Car Dealerships: Book Better Test Drives](https://telleo.ai/blog/ai-calling-for-car-dealerships/)
 - [AI Event Confirmation Calls: Scripts and Attendance](https://telleo.ai/blog/ai-event-confirmation-calls/)
