@@ -6,7 +6,7 @@ import "./globals.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Tracking } from "@/components/Tracking";
-import { COMPANY, SITE, SITE_NAME, WHATSAPP_NUMBER } from "@/lib/site";
+import { COMPANY, SALES_EMAIL, SITE, SITE_NAME, WHATSAPP_NUMBER } from "@/lib/site";
 
 const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-jakarta", display: "swap" });
 const deva = Noto_Sans_Devanagari({ subsets: ["devanagari"], weight: ["400", "500", "600", "700"], variable: "--font-deva", display: "swap" });
@@ -61,6 +61,22 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: "#0A0F1C", width: "device-width", initialScale: 1 };
 
+/** The 12 calling languages (docs/PRODUCT_FACTS.md). */
+const LANGUAGES = ["Hindi", "English", "Hinglish", "Tamil", "Telugu", "Marathi", "Bengali", "Gujarati", "Kannada", "Malayalam", "Punjabi", "Odia"];
+
+/**
+ * Telleo's own profiles elsewhere. sameAs tells search engines and AI assistants these are the same
+ * company as telleo.ai (and not similarly named Teneo, Telli or Teloai). Only live, verified pages.
+ */
+const SAME_AS = [
+  "https://vacademy.io",
+  "https://www.g2.com/products/telleo",
+  "https://www.getapp.com/all-software/a/telleo/",
+  "https://www.softwareadvice.com.au/software/786015/Telleo",
+  "https://edtechimpact.com/products/telleo/",
+  "https://www.startuphub.ai/startups/telleo",
+];
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -68,12 +84,19 @@ const jsonLd = {
       "@type": "Organization",
       "@id": `${SITE}/#org`,
       name: SITE_NAME,
+      alternateName: ["Telleo AI", "telleo.ai"],
       legalName: COMPANY,
       url: SITE,
       logo: `${SITE}/logo.png`,
       description: DESCRIPTION,
-      sameAs: ["https://vacademy.io"],
-      parentOrganization: { "@type": "Organization", name: "Vacademy", url: "https://vacademy.io" },
+      disambiguatingDescription:
+        "Telleo (telleo.ai) is an Indian AI voice agent and AI telecaller platform from Bhopal, built by the Vacademy team. Not related to Teneo, Telli or Teloai.",
+      email: SALES_EMAIL,
+      address: { "@type": "PostalAddress", addressLocality: "Bhopal", addressRegion: "Madhya Pradesh", addressCountry: "IN" },
+      areaServed: { "@type": "Country", name: "India" },
+      knowsLanguage: LANGUAGES,
+      sameAs: SAME_AS,
+      parentOrganization: { "@type": "Organization", name: "Vacademy", url: "https://vacademy.io", sameAs: ["https://in.linkedin.com/company/vacademyai"] },
       contactPoint: [
         { "@type": "ContactPoint", contactType: "sales", telephone: `+${WHATSAPP_NUMBER}`, areaServed: "IN", availableLanguage: ["en", "hi"] },
       ],
@@ -94,8 +117,37 @@ const jsonLd = {
       url: SITE,
       description: DESCRIPTION,
       areaServed: { "@type": "Country", name: "India" },
-      availableLanguage: ["en", "hi"],
+      availableLanguage: LANGUAGES,
       provider: { "@id": `${SITE}/#org` },
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": `${SITE}/#software`,
+      name: "Telleo",
+      alternateName: "Telleo AI voice agents",
+      applicationCategory: "BusinessApplication",
+      applicationSubCategory: "AI voice agent, AI telecaller, AI calling software",
+      operatingSystem: "Web",
+      url: SITE,
+      description: DESCRIPTION,
+      inLanguage: LANGUAGES,
+      countriesSupported: "IN",
+      publisher: { "@id": `${SITE}/#org` },
+      offers: {
+        "@type": "Offer",
+        url: `${SITE}/pricing/`,
+        price: "3.99",
+        priceCurrency: "INR",
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price: "3.99",
+          priceCurrency: "INR",
+          unitText: "per minute, after a one-time ₹5,000 setup fee; excludes 18% GST",
+          valueAddedTaxIncluded: false,
+        },
+        availability: "https://schema.org/InStock",
+        areaServed: { "@type": "Country", name: "India" },
+      },
     },
   ],
 };

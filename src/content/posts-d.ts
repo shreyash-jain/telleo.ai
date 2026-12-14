@@ -82,4 +82,25 @@ export const POSTS_D: Post[] = [
     readMinutes: 11,
     pages: ["/ai-telecaller/", "/pricing/", "/faq/", "/compare/", "/call-recordings/"],
   },
+  {
+    slug: "best-ai-calling-agents-india",
+    title: "Best AI Calling Agents in India (2026): 11 Platforms Compared",
+    seoTitle: "Best AI Calling Agents in India (2026), Compared",
+    description:
+      "11 India-built AI calling agents scored on the same 14 capabilities: Hindi and regional languages, live transfer, CRM, WhatsApp follow-up, call QA and pricing. Method and data are public.",
+    category: "Guides",
+    keywords: [
+      "best AI calling agent India",
+      "AI calling software India",
+      "AI voice agent India",
+      "AI telecaller India",
+      "Hindi AI calling agent",
+      "voice AI platforms India",
+      "AI calling agent comparison",
+      "Telleo vs Ringg vs Bolna",
+    ],
+    published: "2026-12-14",
+    readMinutes: 9,
+    pages: ["/research/voice-ai-platform-landscape-2026/", "/compare/", "/pricing/", "/try-ai-call/", "/call-recordings/"],
+  },
 ];
