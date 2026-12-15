@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-jakarta), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-jakarta), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jb), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: var(--font-jakarta-ext), var(--font-jakarta), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta-ext), var(--font-jakarta), var(--font-deva), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jb-ext), var(--font-jb), ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Ink: the night-shift call floor. */
   --color-ink: #0a0f1c;
