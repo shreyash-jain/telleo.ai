@@ -1,6 +1,6 @@
 # Telleo — full site text
 
-Generated 2026-12-12 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
+Generated 2026-12-14 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
 
 
 ---
@@ -617,10 +617,10 @@ FAQ
 More in the full FAQ .
 From the blog
 
+- Best AI Calling Agents in India (2026): 11 Platforms Compared14 December 2026
 - AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each12 December 2026
 - AI Calling for Recruitment: A Candidate Screening Guide13 October 2026
 - AI Calling for Car Dealerships: Book Better Test Drives13 October 2026
-- AI Event Confirmation Calls: Scripts and Attendance13 October 2026
 All guides
 
 Will callers know they are talking to an AI? +
@@ -2089,13 +2089,13 @@ Calls draw on your account balance, and dialling stops if the balance runs out, 
 
 ## From the blog
 Guides
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
+Guides
 AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
 12 December 2026
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
-25 September 2026
-Compliance
-TRAI and DLT Rules for AI Calling: 2026 Guide
 25 September 2026
 
 ## Hear it on a real phone call.
@@ -2515,6 +2515,9 @@ Yes. These agents were set up in Telleo’s no-code builder with a script, quest
 
 ## From the blog
 Guides
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
+Guides
 AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
 12 December 2026
 
@@ -2776,13 +2779,13 @@ Read the comparison
 
 ## From the blog
 Guides
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
+Guides
 AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
 12 December 2026
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
-25 September 2026
-Voice AI
-Hinglish Voice AI: How to Judge Call Quality
 25 September 2026
 
 ## Hear it on a real phone call.
@@ -2805,12 +2808,17 @@ Blog
 Practical guides to admissions, property enquiries, lead qualification, appointment reminders and CRM workflows. Plus costs, scripts, compliance and call quality, with outside facts linked to their sources.
 Book a demo Talk to our AI: +91 80356 14126
 
-Guides · 12 December 2026
+Guides · 14 December 2026
+
+## Best AI Calling Agents in India (2026): 11 Platforms Compared
+11 India-built AI calling agents scored on the same 14 capabilities: Hindi and regional languages, live transfer, CRM, WhatsApp follow-up, call QA and pricing. Method and data are public.
+Read the guide
+
+Guides
 
 ## AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
 Compare AI calling and human telecalling on speed, scale, cost, consistency and customer experience. Learn where a hybrid model works best.
-Read the guide
-
+12 December 2026· 11 min read
 Playbooks
 
 ## AI Calling for Recruitment: A Candidate Screening Guide
@@ -3133,6 +3141,8 @@ Indian vendors publish a per-minute price, against 6 of 18 global vendors.
 
 11.5 of 14
 capabilities: the widest coverage among other vendors (Ringg AI).
+
+Only want the India-built platforms? Best AI calling agents in India ranks them on the same scores, one by one.
 
 ## The Telleo Voice AI Platform Map
 Each vendor is placed by how much of the call itself it covers (left to right: languages, directions, transfer, mid-call actions, no-code building, API) and how much of the business workflow around the call it covers (bottom to top: CRM, lead sources, WhatsApp, post-call analysis, QA, human-call analysis, Indian telephony). Scores come only from what each vendor documents publicly; the method is below. Telleo appears on the map with the same rubric, scored from its own product pages.
@@ -6874,6 +6884,205 @@ Book a demo Call +91 80356 14126
 
 ---
 
+# Best AI Calling Agents in India (2026), Compared | Telleo
+URL: https://telleo.ai/blog/best-ai-calling-agents-india/
+
+- Home
+- / Blog
+- / Best AI Calling Agents in India (2026): 11 Platforms Compared
+Guides
+
+# Best AI Calling Agents in India (2026): 11 Platforms Compared
+11 India-built AI calling agents scored on the same 14 capabilities: Hindi and regional languages, live transfer, CRM, WhatsApp follow-up, call QA and pricing. Method and data are public.
+By the Telleo team · Published 14 December 2026 · 9 min read
+
+## Key takeaways
+
+- We scored 11 India-built AI calling platforms on the same 14 capabilities: Indian languages, live transfer, no-code building, a CRM, lead-form connectors, WhatsApp follow-up, call QA and included Indian phone lines.
+- Telleo scores highest (13.5 of 14), followed by Ringg AI (11.5), Vomyra and SquadStack (11 each). Telleo publishes this list, so the method, every source and the data are public for you to check.
+- The platforms differ most on what happens around the call: a CRM, lead-ad connectors, WhatsApp follow-up and QA. Most handle the conversation itself well.
+- Only some publish a per-minute price. Compare cost per qualified lead on your own calls, not the headline rate.
+- Shortlist three, run the same script and the same leads through each, and judge on contact rate, qualified leads and booked meetings.
+
+## The short answer
+If you run sales, admissions or support in India and want an AI agent to call your leads in Hindi, English or a regional language, these are the 11 India-built platforms that cover the most ground today. On our scoring, Telleo leads with 13.5 of 14 capabilities, then Ringg AI (11.5), Vomyra and SquadStack (11 each).
+Who wrote this, and why you can check it
+Telleo publishes this list and is one of the vendors in it. Every platform, Telleo included, is scored with the same 14 capabilities from its own public pages, and anything we could not find documented counts as zero. The full method, a source link for every score and a CC BY 4.0 dataset are in our Voice AI Platform Landscape 2026 report. Data as of 2026-10-22. Spot an error? Write to hello@telleo.ai and we will correct it.
+
+## How we scored them
+We looked at 37 AI calling platforms from India and abroad and kept the ones built in India that score at least 9.5 of 14. Each capability counts 1 if the vendor documents it, 0.5 if partly, and 0 if not offered or not documented:
+Hindi + Hinglish · 5+ Indian languages · Outbound + inbound · Live transfer · Mid-call actions · No-code builder · API + webhooks · Built-in CRM · Lead-ad connectors · WhatsApp follow-up · Post-call analysis · AI call QA · Human-call analysis · Indian telephony included.
+This measures breadth: how much of the job a platform covers out of the box. It does not measure how natural the voice sounds on your calls, so listen to recordings and take a test call before you decide. You can hear real Telleo calls here .
+
+## Comparison table
+✓ documented · ◐ partly · ✗ not offered · ? not documented. Scores out of 14. Source: Telleo, Voice AI Platform Landscape 2026 (data as of 2026-10-22).# | Platform | Score | Hindi + Hinglish | 5+ Indian languages | Live transfer | No-code builder | Built-in CRM | Lead-ad connectors | WhatsApp follow-up | Indian telephony included | Per minute |
+
+1 | Telleo | 13.5 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | from ₹3.49/min |
+2 | Ringg AI | 11.5 | ◐ | ✓ | ✓ | ✓ | ◐ | ◐ | ✓ | ✓ | from ₹6/min |
+3 | SquadStack | 11 | ✓ | ✓ | ✓ | ◐ | ◐ | ◐ | ✓ | ✓ | from ₹2/min |
+4 | Vomyra | 11 | ✓ | ✓ | ✓ | ✓ | ◐ | ✓ | ✓ | ✓ | Not published |
+5 | Exotel | 10.5 | ✓ | ◐ | ✓ | ✓ | ◐ | ? | ◐ | ✓ | Not published |
+6 | Ozonetel | 10.5 | ◐ | ✓ | ✓ | ✓ | ? | ? | ◐ | ✓ | Not published |
+7 | Bolna | 10.5 | ✓ | ✓ | ✓ | ✓ | ◐ | ◐ | ◐ | ✓ | from $0.06/min |
+8 | Smallest.ai | 9.5 | ✓ | ◐ | ✓ | ✓ | ◐ | ? | ? | ✓ | from $0.09/min |
+9 | SubVerse AI | 9.5 | ✓ | ◐ | ✓ | ✓ | ? | ? | ✓ | ◐ | Not published |
+10 | VoiceGenie | 9.5 | ✓ | ◐ | ✓ | ✓ | ◐ | ◐ | ◐ | ◐ | Not published |
+11 | Sarvam AI | 9.5 | ✓ | ✓ | ✓ | ✓ | ? | ? | ◐ | ✓ | from ₹3/min |
+
+Hear an AI admission counsellor in your language
+Take a free live call in Hindi, Tamil, Telugu, Bengali, Marathi and 5 more. Try an AI call
+
+Call +91 80356 14126 Book a demo
+
+## The platforms, one by one
+
+### 1. Telleo · 13.5 of 14
+Who it is for, in its own words: Indian businesses that call leads and customers at volume: education, real estate, lending, healthcare and more
+Languages it lists: Hindi, English, Hinglish, Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi, Odia
+Documents: Hindi + Hinglish, 5+ Indian languages, Outbound + inbound, Live transfer, No-code builder, API + webhooks, Built-in CRM, Lead-ad connectors, WhatsApp follow-up, Post-call analysis, AI call QA, Human-call analysis, Indian telephony included.
+Pricing: from ₹3.49/min (one-time ₹5,000 setup, then per minute (₹3.99; ₹3.49 Enterprise)). Telleo pricing
+
+### 2. Ringg AI · 11.5 of 14
+Who it is for, in its own words: Businesses in healthcare, edtech, e-commerce and BFSI; AI agents across Voice, Chat, WhatsApp and Web (named: Practo, PharmEasy, Policybazaar, Flipkart, CRED, Groww)
+Languages it lists: '20+ languages' (homepage); '20+ Indian languages' (banking page); docs list 10 Indian languages incl. Hindi, Tamil, Telugu, Marathi
+Documents: 5+ Indian languages, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks, WhatsApp follow-up, Post-call analysis, AI call QA, Indian telephony included.
+Not offered or not documented: Human-call analysis.
+Pricing: from ₹6/min (per minute). ringg.ai
+
+### 3. SquadStack · 11 of 14
+Who it is for, in its own words: Consumer brands and BFSI sales teams; '60+ consumer brands' incl. Kotak Mahindra Bank, IndiaMART, Flipkart, Swiggy
+Languages it lists: 9 languages: Hindi, English, Tamil, Telugu, Kannada, Marathi, Malayalam, Gujarati, Bengali; code-mixed Hinglish/Taminglish
+Documents: Hindi + Hinglish, 5+ Indian languages, Live transfer, Mid-call actions, API + webhooks, WhatsApp follow-up, Human-call analysis, Indian telephony included.
+Pricing: from ₹2/min (per minute). squadstack.ai
+
+### 4. Vomyra · 11 of 14
+Who it is for, in its own words: Indian sales, support and outreach teams (education, food retail, lending, government, auto dealers, hospitality); no-code agents built from your website URL
+Languages it lists: 70+ languages; Indian: English, Hinglish, Hindi, Tamil, Telugu, Bengali (homepage); docs add Kannada, Marathi, Gujarati
+Documents: Hindi + Hinglish, 5+ Indian languages, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks, Lead-ad connectors, WhatsApp follow-up, Indian telephony included.
+Not offered or not documented: AI call QA, Human-call analysis.
+Pricing: Not published (unlimited with fair use). vomyra.com
+
+### 5. Exotel · 10.5 of 14
+Who it is for, in its own words: Enterprise contact centres in India and the Middle East; logos incl. HDFC Bank, ICICI Bank, Flipkart, Swiggy, Zomato, Uber
+Languages it lists: Hindi, English and Hinglish; 'regional & global language support' (no full list published)
+Documents: Hindi + Hinglish, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, AI call QA, Human-call analysis, Indian telephony included.
+Not offered or not documented: Lead-ad connectors.
+Pricing: Not published (monthly bundle). exotel.com
+
+### 6. Ozonetel · 10.5 of 14
+Who it is for, in its own words: Contact centres of all sizes; 'Trusted CX Partner for 3,500+ Global Brands' (e.g. Dish TV)
+Languages it lists: '24 Vernacular Languages' (homepage); Voice AI Agents 'across 12+ languages'; 'Hindi and 10+ regional languages' (Dish TV)
+Documents: 5+ Indian languages, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks, AI call QA, Human-call analysis, Indian telephony included.
+Not offered or not documented: Built-in CRM, Lead-ad connectors.
+Pricing: Not published (quote only). ozonetel.com
+
+### 7. Bolna · 10.5 of 14
+Who it is for, in its own words: Enterprises in BFSI, e-commerce, edtech, healthtech and hospitality needing voice AI agents in Indian languages (e.g. Physics Wallah, GoKwik, Spinny)
+Languages it lists: '10+ vernacular Indian languages'; 'Converse fluently in 10+ Indian and foreign languages'; names Hinglish, Hindi, Tamil, Telugu
+Documents: Hindi + Hinglish, 5+ Indian languages, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks, Post-call analysis, Indian telephony included.
+Not offered or not documented: AI call QA, Human-call analysis.
+Pricing: from $0.06/min (per minute). bolna.ai
+
+### 8. Smallest.ai · 9.5 of 14
+Who it is for, in its own words: Support, sales, booking and outbound teams in healthcare, collections, real estate, e-commerce, banking, auto, travel; contact centers and small businesses
+Languages it lists: 'Voices in 31 languages'; Pulse STT 38 languages, Lightning TTS 15+; FAQ: 'English, Spanish, French, German, Portuguese, Hindi, and more'
+Documents: Hindi + Hinglish, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks, Post-call analysis, Indian telephony included.
+Not offered or not documented: Lead-ad connectors, WhatsApp follow-up, Human-call analysis.
+Pricing: from $0.09/min (per minute). smallest.ai/atoms
+
+### 9. SubVerse AI · 9.5 of 14
+Who it is for, in its own words: Enterprises in insurance, banking/payments, logistics, manufacturing and travel; 'AI that owns business outcomes - not just conversations'
+Languages it lists: 'multilingual' (site); blog: 'Hindi, Hinglish, Marathi, Tamil, Bengali, and more'
+Documents: Hindi + Hinglish, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks, WhatsApp follow-up, AI call QA.
+Not offered or not documented: Built-in CRM, Lead-ad connectors, Human-call analysis.
+Pricing: Not published (quote only). subverseai.com
+
+### 10. VoiceGenie · 9.5 of 14
+Who it is for, in its own words: Startups and enterprises automating sales and support calls (real estate, healthcare, finance, insurance, logistics, collections, recruitment); '1,200+ teams'
+Languages it lists: '50+ languages Supported' (homepage); '13+ Indian languages & 100+ global languages & dialects' (enterprise page); Hindi, Hinglish named
+Documents: Hindi + Hinglish, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks.
+Not offered or not documented: Human-call analysis.
+Pricing: Not published (monthly bundle). voicegenie.ai
+
+### 11. Sarvam AI · 9.5 of 14
+Who it is for, in its own words: Banks, lenders, insurers, government bodies and enterprises (Axis Bank, Tata Capital, LIC, SBI Life, CRED, IndiaMART named)
+Languages it lists: 11 Indian languages and English, including code-mixed speech; 'all major Indian languages including Hindi, Tamil, Telugu'
+Documents: Hindi + Hinglish, 5+ Indian languages, Outbound + inbound, Live transfer, Mid-call actions, No-code builder, API + webhooks, Indian telephony included.
+Not offered or not documented: Built-in CRM, Lead-ad connectors, Human-call analysis.
+Pricing: from ₹3/min (per minute + platform fee). sarvam.ai/products/voice-agents
+
+## How to choose
+
+- Start from your calls, not the feature list. Write down the one call you want to automate first (new-lead qualification, reminders, follow-ups) and the languages your callers speak.
+- Check what happens after the call. Where do answers go? Can hot leads be transferred live, meetings booked and WhatsApp messages sent without extra tools?
+- Compare full cost. Ask whether phone lines, speech, the AI model and the CRM are included, how minutes are billed (per second, 30 seconds or a full minute) and whether unanswered calls cost anything.
+- Run the same pilot on two or three. Same script, same leads, same week. Judge on contact rate, qualified leads, booked meetings and how many calls your team had to fix.
+Our AI calling vendor checklist has 20 questions to ask in the demo, and AI calling vs human telecalling shows how to work out cost per qualified lead.
+
+## Where Telleo fits
+Where Telleo fits
+Telleo is an AI telecaller for Indian businesses. It calls new leads from Meta and Google lead forms, your website or an uploaded list within about 60 seconds, in Hindi, English, Hinglish and 9 regional Indian languages, with phone lines included.
+After each call it saves the answers, a summary and a lead rating to its built-in CRM, transfers hot leads live to your team, books meetings and sends WhatsApp follow-ups. Every AI call gets a health check, and your team's own calls can be analysed too.
+API calling is ₹3.99 a minute in 30-second pulses after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), excluding GST. See pricing , how Telleo compares , or take a live AI call .
+
+Book a demo
+
+## Sources
+
+- Telleo — Voice AI Platform Landscape 2026: method, scores and a source link for every vendor — checked 22 October 2026
+- Telleo — Voice AI Platform Landscape 2026 dataset (CSV, CC BY 4.0) — checked 22 October 2026
+
+## Frequently asked questions
+What is the best AI calling agent in India? +
+On our published scoring of 11 India-built platforms, Telleo scores highest (13.5 of 14 capabilities), then Ringg AI, Vomyra and SquadStack. Telleo publishes this comparison, so check the method and sources yourself. The best choice for you depends on your languages, your lead sources and whether you need a built-in CRM, so test two or three on your own calls.
+
+Which AI calling agents speak Hindi and Hinglish? +
+Telleo, Vomyra, SquadStack, Bolna, Exotel, Sarvam AI, Smallest.ai, SubVerse AI and VoiceGenie document both Hindi and Hinglish (code-mixed Hindi and English). Ringg AI and Ozonetel document them only in part. Always test with your own callers' accents.
+
+How much does an AI calling agent cost in India? +
+Among these platforms, published rupee prices start from about ₹2 to ₹6 a minute; some price in US dollars and others quote only on request. Telleo's API is ₹3.99 a minute in 30-second pulses after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), excluding GST, with phone lines, speech and AI included. Check what each price covers: telephony, speech, the language model and the CRM are sometimes billed separately.
+
+Is AI calling legal in India? +
+Yes, with the usual telemarketing rules: commercial calls need DLT registration and should go to people who enquired or consented, within allowed hours, and data handling must follow the DPDP Act. Check how each vendor handles DLT, call timings and recordings.
+
+Can I try an AI calling agent before buying? +
+Most vendors offer a demo. Telleo also lets you take a live AI call in 10 languages at telleo.ai/try-ai-call/ and offers a 7-day free trial with 50 credits.
+
+On this page
+
+- The short answer
+- How we scored them
+- Comparison table
+- The platforms, one by one
+- How to choose
+- Where Telleo fits
+- FAQ
+See Telleo on a live call
+20 minutes. Bring your script; we'll show it on a real phone line.
+Book a demo
+
+## Keep reading
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
+Read
+Guides
+AI Calling Vendor Checklist: 20 Questions to Ask
+25 September 2026
+Read
+Pricing
+AI Calling Cost in India: 2026 Per-Minute Guide
+25 September 2026
+Read
+
+## Hear it on a real phone call.
+Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
+
+Book a demo Call +91 80356 14126
+
+
+---
+
 # AI Calling vs Human Telecalling: Key Differences | Telleo
 URL: https://telleo.ai/blog/ai-calling-vs-human-telecalling/
 
@@ -7077,15 +7286,15 @@ Book a demo
 
 ## Keep reading
 Guides
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
+Read
+Guides
 AI Calling Vendor Checklist: 20 Questions to Ask
 25 September 2026
 Read
 Pricing
 AI Calling Cost in India: 2026 Per-Minute Guide
-25 September 2026
-Read
-Compliance
-TRAI and DLT Rules for AI Calling: 2026 Guide
 25 September 2026
 Read
 
@@ -8844,9 +9053,9 @@ Guides
 AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
 12 December 2026
 Read
-Compliance
-TRAI and DLT Rules for AI Calling: 2026 Guide
-25 September 2026
+Guides
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
 Read
 
 ## Hear it on a real phone call.

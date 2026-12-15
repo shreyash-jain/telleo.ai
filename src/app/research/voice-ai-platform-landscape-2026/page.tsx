@@ -83,6 +83,9 @@ export default function Page() {
         <KeyStat value={`${perMinute(india)} of ${india.length}`} label={`Indian vendors publish a per-minute price, against ${perMinute(global)} of ${global.length} global vendors.`} />
         <KeyStat value={`${runnerUp.breadth} of 14`} label={`capabilities: the widest coverage among other vendors (${names(tiedRunnersUp)}).`} />
       </div>
+      <p>
+        Only want the India-built platforms? <Link href="/blog/best-ai-calling-agents-india/">Best AI calling agents in India</Link> ranks them on the same scores, one by one.
+      </p>
 
       <h2 id="map">The Telleo Voice AI Platform Map</h2>
       <p>
