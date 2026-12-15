@@ -1,5 +1,6 @@
 import { BlogShell, postMetadata, Callout, Table, WhereTelleoFits, Sources, InlineCta } from "@/components/BlogShell";
 import Link from "next/link";
+import { SALES_EMAIL } from "@/lib/site";
 import { ALL_CAPS, CAP_LABELS, VENDORS, type CapValue, type Vendor } from "@/content/research/landscape";
 
 export const metadata = postMetadata("best-ai-calling-agents-india");
@@ -82,7 +83,7 @@ export default function Page() {
         If you run sales, admissions or support in India and want an AI agent to call your leads in Hindi, English or a regional language, these are the {COUNT} India-built platforms that cover the most ground today. On our scoring, <strong>Telleo</strong> leads with 13.5 of 14 capabilities, then <strong>Ringg AI</strong> (11.5), <strong>Vomyra</strong> and <strong>SquadStack</strong> (11 each).
       </p>
       <Callout title="Who wrote this, and why you can check it">
-        Telleo publishes this list and is one of the vendors in it. Every platform, Telleo included, is scored with the same 14 capabilities from its own public pages, and anything we could not find documented counts as zero. The full method, a source link for every score and a CC BY 4.0 dataset are in our <Link href={REPORT}>Voice AI Platform Landscape 2026</Link> report. Data as of {asOf}. Spot an error? Write to hello@telleo.ai and we will correct it.
+        Telleo publishes this list and is one of the vendors in it. Every platform, Telleo included, is scored with the same 14 capabilities from its own public pages, and anything we could not find documented counts as zero. The full method, a source link for every score and a CC BY 4.0 dataset are in our <Link href={REPORT}>Voice AI Platform Landscape 2026</Link> report. Data as of {asOf}. Spot an error? Write to <a href={`mailto:${SALES_EMAIL}`}>{SALES_EMAIL}</a> and we will correct it.
       </Callout>
 
       <h2 id="how-we-scored">How we scored them</h2>
