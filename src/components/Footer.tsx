@@ -14,6 +14,8 @@ const COLS: { title: string; links: { href: string; label: string }[] }[] = [
     title: "Resources",
     links: [
       { href: "/blog/", label: "Blog" },
+      { href: "/blog/best-ai-calling-agents-india/", label: "Best AI calling agents in India" },
+      { href: "/blog/hindi-ai-calling-agent/", label: "Hindi AI calling guide" },
       { href: "/research/", label: "Research" },
       { href: "https://docs.telleo.ai", label: "API docs" },
       { href: "/faq/", label: "FAQ" },

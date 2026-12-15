@@ -14,9 +14,9 @@ export const INDUSTRIES: Industry[] = [
   {
     slug: "education",
     label: "Education",
-    title: "AI Calling Agent for Education and Admissions",
+    title: "AI Calling for Coaching Institutes, Schools & Colleges",
     description:
-      "Call new admission enquiries within about a minute, book demo classes and remind parents about fees in Hindi, English, Hinglish or a regional language. Built first for education.",
+      "AI calling for coaching institutes, schools and colleges: call admission enquiries in about a minute, book demo classes and remind parents about fees.",
     icon: "GraduationCap",
     summary: "Admission enquiries, demo classes, fee reminders and parent calls in Hindi, English, Hinglish or a regional language.",
     h1: "AI calling for coaching institutes, schools and colleges",
