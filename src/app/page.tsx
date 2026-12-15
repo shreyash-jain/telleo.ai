@@ -4,8 +4,9 @@ import {
   Languages, Lock, Mail, MessageCircle, Mic, PhoneCall, PhoneForwarded, PhoneOutgoing, Repeat, ShieldCheck, Sparkles,
   Timer, UserCheck, Users, Webhook, Workflow, X as XIcon, Zap,
 } from "lucide-react";
-import { HeroCallDemo } from "@/components/HeroCallDemo";
-import { RotatingWords, SamplePlayer } from "@/components/Interactive";
+import { HeroCallSlider } from "@/components/HeroCallSlider";
+import { UseCaseSlider } from "@/components/UseCaseSlider";
+import { RotatingWords } from "@/components/Interactive";
 import { RoiCalculator } from "@/components/RoiCalculator";
 import { SampleCalls } from "@/components/SampleCalls";
 import { RealCalls } from "@/components/RealCalls";
@@ -104,17 +105,17 @@ export default function Home() {
   return (
     <main>
       {/* ───────────── Hero ───────────── */}
-      <section className="relative -mt-16 overflow-hidden bg-ink pb-16 pt-28 text-white md:-mt-[4.5rem] md:pb-24 md:pt-36">
+      <section className="relative -mt-16 overflow-hidden bg-ink pb-16 pt-24 text-white md:-mt-[4.5rem] md:pb-20 md:pt-28">
         <div className="grid-bg pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
         <div className="glow-brand pointer-events-none absolute -left-40 top-10 h-[36rem] w-[36rem] opacity-70" />
         <div className="wrap relative grid items-center gap-14 lg:grid-cols-[1.05fr_1fr] [&>*]:min-w-0">
           <div>
-            <Link href="/engine-v2/" className="group inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/10 py-1.5 pl-1.5 pr-3 text-xs font-semibold text-slate-200 transition hover:bg-brand/20" data-track="v2_pill">
+            <Link href="/engine-v2/" className="group hidden sm:inline-flex items-center gap-2 rounded-full border border-brand/30 bg-brand/10 py-1.5 pl-1.5 pr-3 text-xs font-semibold text-slate-200 transition hover:bg-brand/20" data-track="v2_pill">
               <span className="rounded-full bg-brand px-2 py-0.5 text-[0.68rem] font-bold uppercase tracking-wide text-ink">New</span>
               Telleo Engine v2 is live: faster, more natural calls
               <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
             </Link>
-            <h1 className="h-display mt-6 text-[2.6rem] sm:text-6xl xl:text-[4.4rem]">
+            <h1 className="h-display text-[2.6rem] sm:mt-6 sm:text-6xl xl:text-[4.4rem]">
               AI agents that
               <br />
               <RotatingWords
@@ -127,9 +128,8 @@ export default function Home() {
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
               Telleo is an{" "}
               <Link href="/ai-telecaller/" className="text-white underline decoration-brand/60 underline-offset-4 hover:decoration-brand">AI telecaller</Link>{" "}
-              that phones every new enquiry in about 60 seconds, holds a natural conversation in Hindi, English or
-              Hinglish, captures the answers you need, books the meeting or hands the hot lead to your team, and writes
-              the outcome into your CRM.
+              that phones every new enquiry in about 60 seconds, talks in Hindi, English or Hinglish, books the meeting
+              and writes the outcome into your CRM.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link href={bookHref()} className="btn btn-primary btn-lg" data-track="book_demo">
@@ -145,19 +145,20 @@ export default function Home() {
               </Link>{" "}
               · हिन्दी, தமிழ், తెలుగు, বাংলা, मराठी and 5 more
             </p>
-            <div className="mt-6 max-w-md">
-              <SamplePlayer />
-            </div>
-            <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-400">
+            <ul className="mt-7 hidden flex-wrap gap-x-5 gap-y-2 text-sm text-slate-400 sm:flex">
               {["Telephony included", "No code", "Pay per minute", "Every call transcribed"].map((t) => (
                 <li key={t} className="flex items-center gap-1.5"><BadgeCheck className="h-4 w-4 text-brand" /> {t}</li>
               ))}
             </ul>
           </div>
-          <HeroCallDemo />
+          <HeroCallSlider />
         </div>
 
-        <div className="wrap relative mt-16 md:mt-20">
+        <div className="wrap relative mt-12 md:mt-14">
+          <UseCaseSlider items={USE_CASES.map(({ slug, label, summary, icon }) => ({ slug, label, summary, icon }))} />
+        </div>
+
+        <div className="wrap relative mt-12 md:mt-14">
           <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 md:grid-cols-5">
             {STATS.map((s) => (
               <div key={s.l} className="bg-ink px-5 py-5 last:col-span-2 md:last:col-span-1">
@@ -188,9 +189,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ───────────── Try a live AI call (/try-ai-call/) ───────────── */}
-      <TryAiCallPromo />
-
       {/* ───────────── Real recorded calls ───────────── */}
       <section id="real-calls" className="scroll-mt-20 border-b border-line bg-white">
         <div className="wrap py-20 md:py-28">
@@ -204,6 +202,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ───────────── Try a live AI call (/try-ai-call/) ───────────── */}
+      <TryAiCallPromo />
 
       {/* ───────────── Sample calls ───────────── */}
       <section id="sample-calls" className="scroll-mt-20 border-b border-line bg-paper">
@@ -437,25 +438,6 @@ export default function Home() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* ───────────── Use cases ───────────── */}
-      <section className="wrap py-20 md:py-28">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <SectionHeading eyebrow="Use cases" title="Nine jobs Telleo does on the phone every day." />
-          <Link href="/use-cases/" className="btn btn-outline shrink-0">All use cases <ArrowRight className="h-4 w-4" /></Link>
-        </div>
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {USE_CASES.map((u) => (
-            <Link key={u.slug} href={`/use-cases/${u.slug}/`} className="card card-hover group flex gap-4 p-6">
-              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-ink text-brand"><Icon name={u.icon} className="h-5 w-5" /></span>
-              <span>
-                <span className="block font-bold text-ink group-hover:text-brand-700">{u.label}</span>
-                <span className="mt-1 block text-sm leading-relaxed text-slate-600">{u.summary}</span>
-              </span>
-            </Link>
-          ))}
         </div>
       </section>
 
