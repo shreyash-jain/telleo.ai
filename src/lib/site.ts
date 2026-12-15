@@ -14,6 +14,7 @@ export const TEST_LINE_DISPLAY = "+91 80356 14126";
 export const WHATSAPP_NUMBER = "919993336616";
 export const WHATSAPP_DISPLAY = "+91 99933 36616";
 /** Mailbox must exist before launch — see README. */
+/** Always render inside a mailto: link. Cloudflare rewrites bare emails in the HTML, which breaks React hydration. */
 export const SALES_EMAIL = "hello@telleo.ai";
 /** Booking page for "Book a demo". Empty = every CTA goes to the /demo/ form. */
 export const BOOKING_URL = "";
