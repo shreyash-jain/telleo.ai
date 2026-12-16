@@ -364,3 +364,10 @@
   .slide-in-right, .slide-in-left, .orb, .orb::before, .orb-glow, .typing-caret { animation: none; }
 }
 
+/* Home page hero slider (HeroCallSlider). --dir is 1 going forward, -1 going back. */
+@keyframes hero-slide-in { from { transform: translateX(calc(var(--dir) * 100%)); } to { transform: translateX(0); } }
+@keyframes hero-slide-out { from { transform: translateX(0); } to { transform: translateX(calc(var(--dir) * -100%)); } }
+@keyframes hero-timer { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+.hero-slide-in { animation: hero-slide-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.hero-slide-out { animation: hero-slide-out 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.hero-timer { animation: hero-timer 5s linear both; }
