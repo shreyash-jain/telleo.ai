@@ -145,16 +145,11 @@ export default function Home() {
               </Link>{" "}
               · हिन्दी, தமிழ், తెలుగు, বাংলা, मराठी and 5 more
             </p>
-            <ul className="mt-7 hidden flex-wrap gap-x-5 gap-y-2 text-sm text-slate-400 sm:flex">
-              {["Telephony included", "No code", "Pay per minute", "Every call transcribed"].map((t) => (
-                <li key={t} className="flex items-center gap-1.5"><BadgeCheck className="h-4 w-4 text-brand" /> {t}</li>
-              ))}
-            </ul>
           </div>
           <HeroCallSlider />
         </div>
 
-        <div className="wrap relative mt-12 md:mt-14">
+        <div className="relative mt-14 md:mt-16">
           <UseCaseSlider items={USE_CASES.map(({ slug, label, summary, icon }) => ({ slug, label, summary, icon }))} />
         </div>
 
