@@ -15,11 +15,11 @@ const GTM_ID = "GTM-5C4DDJ6W";
 const GA4_ID = "G-5PTM41JPLC";
 
 const DESCRIPTION =
-  "Telleo's AI voice agents call new leads in about a minute, qualify them, book meetings and hand hot leads to your team, in Hindi, English, Hinglish and regional Indian languages.";
+  "Telleo's AI calling agents phone new leads in about a minute, qualify them, book meetings and alert your team. Hindi, English, Hinglish and 9 regional languages.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: "Telleo: AI Voice Agents in Hindi, English, Hinglish & Regional Languages", template: "%s | Telleo" },
+  title: { default: "AI Calling Agent for India in 12 Languages | Telleo", template: "%s | Telleo" },
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   manifest: "/site.webmanifest",

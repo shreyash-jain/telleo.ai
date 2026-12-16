@@ -87,7 +87,7 @@ export const POSTS_D: Post[] = [
     title: "Best AI Calling Agents in India (2026): 11 Platforms Compared",
     seoTitle: "Best AI Calling Agents in India (2026), Compared",
     description:
-      "11 India-built AI calling agents scored on the same 14 capabilities: Hindi and regional languages, live transfer, CRM, WhatsApp follow-up, call QA and pricing. Method and data are public.",
+      "11 India-built AI calling agents scored on the same 14 capabilities, from Hindi and regional languages to CRM, WhatsApp and pricing. Method and data are public.",
     category: "Guides",
     keywords: [
       "best AI calling agent India",
@@ -101,6 +101,27 @@ export const POSTS_D: Post[] = [
     ],
     published: "2026-12-14",
     readMinutes: 9,
-    pages: ["/research/voice-ai-platform-landscape-2026/", "/compare/", "/pricing/", "/try-ai-call/", "/call-recordings/"],
+    pages: ["/research/voice-ai-platform-landscape-2026/", "/compare/", "/pricing/", "/try-ai-call/", "/call-recordings/", "/ai-voice-agents/"],
+  },
+  {
+    slug: "hindi-ai-calling-agent",
+    title: "Hindi AI Calling Agent: Real Call Recordings, Script and Cost",
+    seoTitle: "Hindi AI Calling Agent: Real Calls, Script & Cost",
+    description:
+      "Hear real AI phone calls in Hindi and Hinglish, copy a Hindi calling script, see the cost per minute in India and learn how to judge an agent before you buy.",
+    category: "Guides",
+    keywords: [
+      "Hindi AI calling agent",
+      "AI calling in Hindi",
+      "Hindi AI voice agent",
+      "AI telecaller Hindi",
+      "Hindi voice bot for calls",
+      "AI call in Hindi",
+      "Hinglish AI calling",
+      "Hindi calling script",
+    ],
+    published: "2026-12-15",
+    readMinutes: 7,
+    pages: ["/voices-and-languages/", "/ai-telecaller/", "/call-recordings/", "/try-ai-call/", "/industries/education/"],
   },
 ];

@@ -27,7 +27,7 @@ export default function Page() {
       ]}
     >
       <p>AI calling for admissions means using a voice agent to handle a defined part of an enquiry conversation: understand the course requirement, answer approved questions and arrange a counsellor conversation. For a school, coaching centre or training institute, the useful output is a clear next step attached to the right enquiry.</p>
-      <p>Consider a parent who submits a form for a weekend maths course. A good first call checks whether the enquiry is for that parent&apos;s child, confirms the class and asks what they need help with. It should not launch into a list of every programme the institute sells. This playbook is a suggested rollout, not a report of customer results.</p>
+      <p>Consider a parent who submits a form for a weekend maths course. A good first call checks whether the enquiry is for that parent&apos;s child, confirms the class and asks what they need help with. It should not launch into a list of every programme the institute sells. This playbook is a suggested rollout, not a report of customer results. To hear how such calls go, play two <Link href="/call-recordings/#admissions-father-hinglish">real admissions calls</Link>.</p>
 
       <h2 id="scope">Choose the first admissions workflow</h2>
       <p>Start with fresh enquiries for one programme at one branch. Put the branch name, delivery mode, class range, approved fee information and counselling availability in the agent brief. If fees depend on a scholarship review, give the agent that explanation and a handoff rule rather than an estimated discount.</p>

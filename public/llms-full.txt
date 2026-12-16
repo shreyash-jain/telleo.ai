@@ -1,11 +1,11 @@
 # Telleo — full site text
 
-Generated 2026-12-14 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
+Generated 2026-12-15 from https://telleo.ai. Short summary: https://telleo.ai/llms.txt
 
 
 ---
 
-# Telleo: AI Voice Agents in Hindi, English, Hinglish & Regional Languages
+# AI Calling Agent for India in 12 Languages | Telleo
 URL: https://telleo.ai/
 
 New Telleo Engine v2 is live: faster, more natural calls
@@ -617,10 +617,10 @@ FAQ
 More in the full FAQ .
 From the blog
 
+- Hindi AI Calling Agent: Real Call Recordings, Script and Cost15 December 2026
 - Best AI Calling Agents in India (2026): 11 Platforms Compared14 December 2026
 - AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each12 December 2026
 - AI Calling for Recruitment: A Candidate Screening Guide13 October 2026
-- AI Calling for Car Dealerships: Book Better Test Drives13 October 2026
 All guides
 
 Will callers know they are talking to an AI? +
@@ -769,14 +769,14 @@ We register DLT with you and you choose the calling windows. TRAI's September 20
 
 ## From the blog
 Guides
+Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+15 December 2026
+Guides
 AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
 12 December 2026
 Guides
 Sales Call Quality Scorecard: A Practical Coaching Guide
 13 October 2026
-Guides
-AI Lead Qualification: Questions, Scoring and Handoffs
-10 October 2026
 
 ## Hear it on a real phone call.
 Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
@@ -942,13 +942,13 @@ Yes. Your team can keep calling on Exotel or Airtel IQ, or use Telleo's own clic
 
 ## From the blog
 Guides
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
+Guides
 Inbound vs Outbound AI Calling: Which Workflow Fits?
 13 October 2026
 Guides
 AI Lead Qualification: Questions, Scoring and Handoffs
-10 October 2026
-Guides
-AI Receptionist for Small Business: A Setup Guide
 10 October 2026
 
 ## Hear it on a real phone call.
@@ -1630,7 +1630,7 @@ Every voice says“नमस्ते, मैं Greenwood Homes से … ब�
 - Xavier Male · EN HI BN
 - Zoya Female · EN HI BN
 
-All 12 languages are live: Hindi, English, Hinglish, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi and Odia. In the agent editor every voice can also be auditioned on your own opening line, with its pace and a modulation level (Off, Subtle, Conversational, Lively) for how much it rises and falls.
+All 12 languages are live: Hindi, English, Hinglish, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada, Malayalam, Punjabi and Odia. In the agent editor every voice can also be auditioned on your own opening line, with its pace and a modulation level (Off, Subtle, Conversational, Lively) for how much it rises and falls. To hear them at work, listen to real call recordings or read the Hindi AI calling guide .
 
 Languages
 
@@ -1699,13 +1699,13 @@ Yes. Alongside Hindi, English and Hinglish, Telleo agents speak Tamil, Telugu, M
 
 ## From the blog
 Guides
+Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+15 December 2026
+Guides
 What Is an AI Voice Agent? How It Works for Indian Businesses
 Updated 2 November 2026
 Playbooks
 How to Write an AI Calling Script (With Templates)
-25 September 2026
-Voice AI
-Hinglish Voice AI: How to Judge Call Quality
 25 September 2026
 
 ## Hear it on a real phone call.
@@ -2515,6 +2515,9 @@ Yes. These agents were set up in Telleo’s no-code builder with a script, quest
 
 ## From the blog
 Guides
+Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+15 December 2026
+Guides
 Best AI Calling Agents in India (2026): 11 Platforms Compared
 14 December 2026
 Guides
@@ -2808,12 +2811,17 @@ Blog
 Practical guides to admissions, property enquiries, lead qualification, appointment reminders and CRM workflows. Plus costs, scripts, compliance and call quality, with outside facts linked to their sources.
 Book a demo Talk to our AI: +91 80356 14126
 
-Guides · 14 December 2026
+Guides · 15 December 2026
 
-## Best AI Calling Agents in India (2026): 11 Platforms Compared
-11 India-built AI calling agents scored on the same 14 capabilities: Hindi and regional languages, live transfer, CRM, WhatsApp follow-up, call QA and pricing. Method and data are public.
+## Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+Hear real AI phone calls in Hindi and Hinglish, copy a Hindi calling script, see the cost per minute in India and learn how to judge an agent before you buy.
 Read the guide
 
+Guides
+
+## Best AI Calling Agents in India (2026): 11 Platforms Compared
+11 India-built AI calling agents scored on the same 14 capabilities, from Hindi and regional languages to CRM, WhatsApp and pricing. Method and data are public.
+14 December 2026· 9 min read
 Guides
 
 ## AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
@@ -5065,7 +5073,7 @@ Book a demo Call +91 80356 14126
 
 ---
 
-# AI Calling Agent for Education and Admissions | Telleo
+# AI Calling for Coaching Institutes, Schools & Colleges | Telleo
 URL: https://telleo.ai/industries/education/
 
 - Home
@@ -5210,6 +5218,9 @@ Real estate Healthcare Lending Insurance E-commerce & D2C Automotive Travel & ho
 Built on AI voice agents · AI telecaller · Agent builder · Automations & actions · Call intelligence · Call health & QA · Voices & languages
 
 ## From the blog
+Guides
+Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+15 December 2026
 Playbooks
 AI Event Confirmation Calls: Scripts and Attendance
 13 October 2026
@@ -6884,6 +6895,165 @@ Book a demo Call +91 80356 14126
 
 ---
 
+# Hindi AI Calling Agent: Real Calls, Script & Cost | Telleo
+URL: https://telleo.ai/blog/hindi-ai-calling-agent/
+
+- Home
+- / Blog
+- / Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+Guides
+
+# Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+Hear real AI phone calls in Hindi and Hinglish, copy a Hindi calling script, see the cost per minute in India and learn how to judge an agent before you buy.
+By the Telleo team · Published 15 December 2026 · 7 min read
+
+## Key takeaways
+
+- A Hindi AI calling agent phones your leads, talks in everyday Hindi or Hinglish, asks your questions and books the next step.
+- Judge it on real phone calls. This page has three real recordings, with personal details beeped out.
+- Good phone Hindi means verbs that match the voice, “आप” throughout, and English words like fees and demo left in English.
+- Telleo's API costs ₹3.99 a minute after a one-time ₹5,000 setup fee, excluding GST, with phone lines included.
+
+## What is a Hindi AI calling agent?
+A Hindi AI calling agent is software that makes and answers phone calls in spoken Hindi. It asks the questions you give it, answers from facts you approve, and records the result: interested, call back, meeting booked or not interested. Unlike a recorded message, it listens and replies to what the person says. If the idea is new to you, start with what an AI voice agent is .
+Businesses use one to call new enquiries quickly, qualify them, remind people about fees or appointments, and pass interested callers to a person. Telleo can call a new lead in about a minute.
+
+## Hear real Hindi AI calls
+These are recordings of real phone calls made by Telleo agents, not studio samples. Names, emails and phone numbers are beeped out and long silences are shortened.
+Caller switches from English to Hindi mid-call
+B2B software (sales CRM) · English, Hindi · Demo booked. This part starts at 1:24.
+Callerआप हिंदी में बात कर सकते हैं क्या? Can you speak in Hindi?
+AI agentज़रूर मैं हिंदी में बात कर सकती हूँ। आपकी टीम के लिए अभी सबसे बड़ी चुनौती क्या है? Sure, I can speak in Hindi. What is the biggest challenge for your team right now?
+Callerहूँ हूँ चुनौती lead ढूंढना Mm-hmm. The challenge is finding leads
+The call began in English. The caller asked for Hindi and the agent changed language in its next reply. Full transcript
+Parent enquiry: qualified, fees explained, callback booked
+Education (online coaching) · Hinglish · Advisor callback booked. This part starts at 4:06.
+Callerहाँ जी बिल्कुल कर दीजिए और मैम मुझे थोड़ा सा ये बताइए कि कब से क्लासेस स्टार्ट हो रही हैं आपकी? Yes, definitely do it and ma'am, tell me a bit about when your classes are starting?
+AI agentSir, ये detail मैं check करके आपको बता दूंगी। हमारे senior academic advisor आपको exact dates बता देंगे। [name] से कहिएगा कि आज या ज्यादा से ज्यादा कल तक quiz attempt कर ले। Sir, I will check these details and let you know. Our senior academic advisor will tell you the exact dates. Please ask [name] to attempt the quiz today or at the latest by tomorrow.
+Callerठीक है ठीक है मैम। Okay, okay ma'am.
+The agent did not know the batch start date, so it said so and left the answer to an advisor. Full transcript
+Grandmother asks about fees, agent offers a lower-cost course
+Education (online coaching) · Hindi · Advisor callback booked. This part starts at 4:29.
+Callerये आप 2:00 बजे के करीब, 2:00-2:30 बजे। Yeah Around 2:00 o'clock, around 2:00 to 2:30.
+AI agentइसी नंबर पर call आएगी। You will get a call on this number.
+Callerजी मैं [name] की दादी बोल रही हूं ठीक। Yes, I am [name]'s grandmother speaking. Okay.
+AI agentतो कल दोपहर 2:30 बजे इसी नंबर पर कॉल आएगी। आपके समय के लिए धन्यवाद, नमस्ते। So, tomorrow afternoon at 2:30 PM, a call will come on this number. Thank you for your time, goodbye.
+The caller gave a rough time, “2:00-2:30”, and the agent confirmed one exact time before ending the call. Full transcript
+There are more on the call recordings page , each with the full transcript.
+
+## What good phone Hindi sounds like
+Many systems can read Hindi aloud. Sounding right on a call is harder. Listen for these points in any vendor's demo:
+Listen for | Sounds right | Sounds wrong |
+
+Verb matches the voice | Female voice: “मैं बात कर रही हूँ” | Female voice: “मैं बात कर रहा हूँ” |
+Everyday words | “आपकी enquiry के बारे में” | “आपकी पूछताछ के संदर्भ में” |
+Respect | “आप” in every sentence | Switching between “आप” and “तुम” |
+Short replies | Carries on after “हाँ” or “अच्छा” | Stops or starts again |
+Unknown answers | “मैं check करके बताती हूँ” | Makes up a date or a price |
+
+Our Hinglish voice AI guide turns this into a 10-point listening test you can score.
+
+## A Hindi AI calling script you can copy
+This example is for a coaching institute calling a new enquiry. The institute is made up. Write Hindi in Devanagari and keep common English words in English, because Indian voice engines pronounce that mix best.
+Opening: नमस्ते, मैं Example Academy की AI assistant बोल रही हूँ। आपने हमारी classes के बारे में enquiry की थी। क्या अभी दो minute बात हो सकती है?
+Question 1: बच्चा अभी कौन सी class में है?
+Question 2: आपको online classes चाहिए या centre पर?
+If they ask about fees: Fees course के हिसाब से होती है। हमारे counsellor आपको पूरी जानकारी दे देंगे।
+Next step: Counsellor से बात करने के लिए कल सुबह ठीक रहेगा या शाम?
+If they are not interested: कोई बात नहीं। आपके समय के लिए धन्यवाद, नमस्ते।
+Ask one question at a time, and tell the agent what to do when it does not know an answer. The AI calling script guide has more templates.
+Hear it on your own phone
+Type your institute's name, choose Hindi and call. Try a free Hindi AI call
+
+Call +91 80356 14126 Book a demo
+
+## What does Hindi AI calling cost?
+Telleo's API is ₹3.99 a minute after a one-time ₹5,000 setup fee, billed in 30-second pulses. Here is the calling cost for conversations that last exactly 90 seconds:
+Calling charges only, at ₹3.99 a minute. Excludes the ₹5,000 setup fee, 18% GST and DLT registration.Connected calls | Minutes | Cost |
+
+100 | 150 | ₹598.50 |
+1,000 | 1,500 | ₹5,985 |
+5,000 | 7,500 | ₹29,925 |
+
+Yearly Dashboard plans are on the pricing page . To compare vendors, use our AI calling cost guide and the 11 India-built AI calling agents we scored .
+
+## How to set up a Hindi calling agent
+
+- 1 Pick one job
+Start with new enquiries for one product or branch. One clear job is easier to test.
+
+- 2 Write the facts
+List what the agent may say about prices, timings and locations, and what it must leave to a person.
+
+- 3 Choose the voice
+Listen to several voices with your own opening line. Check that the verbs match a male or female voice.
+
+- 4 Call yourself first
+Interrupt it, answer with only “हाँ”, ask something it does not know, and try a noisy street.
+
+- 5 Start small
+Call a small group of recent enquiries, read every transcript, fix the script, then add more.
+
+Before you call
+Commercial calls in India need DLT registration and a valid reason to contact the person, such as a recent enquiry. Read the TRAI and DLT guide first.
+
+Where Telleo fits
+Telleo agents speak Hindi, English, Hinglish and 9 regional Indian languages, with 80+ voices to choose from. They call new leads in about a minute, ask your questions, book meetings and hand interested callers to your team with a transcript.
+See voices and languages , or how it works for coaching institutes and schools .
+
+Book a demo
+
+## Frequently asked questions
+Can AI make phone calls in Hindi? +
+Yes. A Hindi AI calling agent listens, understands and replies in Hindi on a normal phone call. You can hear three real Telleo calls on this page, including one where the caller asks to switch from English to Hindi and the agent does.
+
+How much does a Hindi AI calling agent cost? +
+Telleo's API is ₹3.99 a minute, billed in 30-second pulses, after a one-time ₹5,000 setup fee. Enterprise volumes pay ₹3.49 a minute. Prices exclude 18% GST and are for standard voices. Phone lines are included.
+
+Does it understand Hinglish? +
+Yes. Most business calls in India mix Hindi and English, so Telleo has a Hinglish option as well as Hindi and English. Test it with your own product names, because those are the words any system is most likely to get wrong.
+
+Which other Indian languages does Telleo speak? +
+Besides Hindi, English and Hinglish, Telleo speaks Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia.
+
+Can I try a Hindi AI call for free? +
+Yes. Open telleo.ai/try-ai-call/, type your institute's name, pick Hindi and call the number shown. Telleo also has a 7-day free trial with 50 credits, about 10 minutes of AI calling.
+
+On this page
+
+- What it is
+- Hear real Hindi calls
+- What good phone Hindi sounds like
+- A Hindi script to copy
+- What it costs
+- How to set one up
+- FAQ
+See Telleo on a live call
+20 minutes. Bring your script; we'll show it on a real phone line.
+Book a demo
+
+## Keep reading
+Guides
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
+Read
+Guides
+AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
+12 December 2026
+Read
+Guides
+Sales Call Quality Scorecard: A Practical Coaching Guide
+13 October 2026
+Read
+
+## Hear it on a real phone call.
+Book a 20-minute demo and we'll build a first agent around your script, or ring our test line and talk to one right now.
+
+Book a demo Call +91 80356 14126
+
+
+---
+
 # Best AI Calling Agents in India (2026), Compared | Telleo
 URL: https://telleo.ai/blog/best-ai-calling-agents-india/
 
@@ -6893,7 +7063,7 @@ URL: https://telleo.ai/blog/best-ai-calling-agents-india/
 Guides
 
 # Best AI Calling Agents in India (2026): 11 Platforms Compared
-11 India-built AI calling agents scored on the same 14 capabilities: Hindi and regional languages, live transfer, CRM, WhatsApp follow-up, call QA and pricing. Method and data are public.
+11 India-built AI calling agents scored on the same 14 capabilities, from Hindi and regional languages to CRM, WhatsApp and pricing. Method and data are public.
 By the Telleo team · Published 14 December 2026 · 9 min read
 
 ## Key takeaways
@@ -7067,11 +7237,11 @@ AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
 12 December 2026
 Read
 Guides
-AI Calling Vendor Checklist: 20 Questions to Ask
-25 September 2026
+Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+15 December 2026
 Read
-Pricing
-AI Calling Cost in India: 2026 Per-Minute Guide
+Guides
+AI Calling Vendor Checklist: 20 Questions to Ask
 25 September 2026
 Read
 
@@ -7850,8 +8020,8 @@ How to Measure AI Call Quality: Metrics That Matter
 25 September 2026
 Read
 Guides
-AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
-12 December 2026
+Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+15 December 2026
 Read
 
 ## Hear it on a real phone call.
@@ -7990,7 +8160,7 @@ By the Telleo team · Published 10 October 2026 · 5 min read
 - Measure attended counselling sessions and complete handoffs, not just calls placed.
 
 AI calling for admissions means using a voice agent to handle a defined part of an enquiry conversation: understand the course requirement, answer approved questions and arrange a counsellor conversation. For a school, coaching centre or training institute, the useful output is a clear next step attached to the right enquiry.
-Consider a parent who submits a form for a weekend maths course. A good first call checks whether the enquiry is for that parent's child, confirms the class and asks what they need help with. It should not launch into a list of every programme the institute sells. This playbook is a suggested rollout, not a report of customer results.
+Consider a parent who submits a form for a weekend maths course. A good first call checks whether the enquiry is for that parent's child, confirms the class and asks what they need help with. It should not launch into a list of every programme the institute sells. This playbook is a suggested rollout, not a report of customer results. To hear how such calls go, play two real admissions calls .
 
 ## Choose the first admissions workflow
 Start with fresh enquiries for one programme at one branch. Put the branch name, delivery mode, class range, approved fee information and counselling availability in the agent brief. If fees depend on a scholarship review, give the agent that explanation and a handoff rule rather than an estimated discount.
@@ -8280,12 +8450,12 @@ Sales Call Quality Scorecard: A Practical Coaching Guide
 13 October 2026
 Read
 Guides
-AI Calling vs Human Telecalling: Costs, Benefits and When to Use Each
-12 December 2026
+Hindi AI Calling Agent: Real Call Recordings, Script and Cost
+15 December 2026
 Read
 Guides
-Inbound vs Outbound AI Calling: Which Workflow Fits?
-13 October 2026
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
 Read
 
 ## Hear it on a real phone call.
@@ -9907,7 +10077,7 @@ Call on speakerphone from a noisy street. When it can’t hear you, does it reco
 A score of 16 or more out of 20 on both runs means the agent is ready for a pilot with real leads. Anything below that needs fixing before your customers hear it. Whatever the score, listen to the recordings afterwards. Things you missed live are obvious on replay.
 Where Telleo fits
 Telleo’s agents are built for these problems. Hindi is written in Devanagari with English business words in English. First-person verbs match the voice’s gender. When the caller’s gender is unknown, the agent says “<name> ji” instead of guessing. It speaks everyday phone Hindi. A short “haan”, “achha”, “okay” or “hello” while the agent is talking doesn’t derail it, and the “yes” still counts. Numbers are spoken as words and phone numbers digit by digit.
-You can hear any of the 80+ voices across 7 speech engines before you choose (see voices and languages ). Agents speak Hindi, English and Hinglish, plus 9 regional Indian languages. Run the test above on our live line: +91 80356 14126.
+You can hear any of the 80+ voices across 7 speech engines before you choose (see voices and languages ), or listen to real Hindi AI calls . Agents speak Hindi, English and Hinglish, plus 9 regional Indian languages. Run the test above on our live line: +91 80356 14126.
 
 Book a demo
 
@@ -9954,12 +10124,12 @@ How to Write an AI Calling Script (With Templates)
 25 September 2026
 Read
 Guides
-AI Receptionist for Small Business: A Setup Guide
-10 October 2026
+Best AI Calling Agents in India (2026): 11 Platforms Compared
+14 December 2026
 Read
 Guides
-What Is an AI Voice Agent? How It Works for Indian Businesses
-Updated 2 November 2026
+AI Receptionist for Small Business: A Setup Guide
+10 October 2026
 Read
 
 ## Hear it on a real phone call.

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { AudioLines, Mic, SlidersHorizontal } from "lucide-react";
 import { PageShell, FeatureRow, pageMetadata } from "@/components/PageShell";
 import { SamplePlayer } from "@/components/Interactive";
@@ -80,7 +81,9 @@ export default function Page() {
           All 12 languages are live: Hindi, English, Hinglish, Bengali, Tamil, Telugu, Marathi, Gujarati, Kannada,
           Malayalam, Punjabi and Odia. In the agent editor every voice can
           also be auditioned on your own opening line, with its pace and a modulation level (Off, Subtle,
-          Conversational, Lively) for how much it rises and falls.
+          Conversational, Lively) for how much it rises and falls. To hear them at work, listen to{" "}
+          <Link href="/call-recordings/" className="font-semibold text-brand-700 underline">real call recordings</Link> or read
+          the <Link href="/blog/hindi-ai-calling-agent/" className="font-semibold text-brand-700 underline">Hindi AI calling guide</Link>.
         </p>
       </section>
 
