@@ -8,7 +8,8 @@ import { CALLS, SAMPLE_LANGS, type SampleLang } from "@/content/voiceSamples";
 import type { IconName } from "@/content/types";
 import { Icon } from "./ui";
 
-const LANG_ORDER: SampleLang[] = ["hi", "en", "bn"];
+/** Each card with a sample plays it in one of these, so the row mixes languages. */
+const LANG_MIX: SampleLang[] = ["en", "bn", "hi"];
 const PX_PER_SEC = 45;
 
 type Item = { slug: string; label: string; summary: string; icon: IconName };
@@ -30,7 +31,6 @@ export function UseCaseSlider({ items }: { items: Item[] }) {
   const anim = useRef<Animation | null>(null);
   const audio = useRef<HTMLAudioElement>(null);
   const drag = useRef<{ x: number; time: number; moved: boolean } | null>(null);
-  const [lang, setLang] = useState<SampleLang>("hi");
   const [still, setStill] = useState(false);
   const [hold, setHold] = useState(false);
   const [src, setSrc] = useState<string | null>(null);
@@ -71,7 +71,7 @@ export function UseCaseSlider({ items }: { items: Item[] }) {
     if (a && loop) a.currentTime = ((ms % loop) + loop) % loop;
   };
 
-  const play = (slug: string, clip: string) => {
+  const play = (slug: string, lang: SampleLang, clip: string) => {
     const a = audio.current;
     if (!a) return;
     if (src === clip) {
@@ -86,23 +86,24 @@ export function UseCaseSlider({ items }: { items: Item[] }) {
   };
 
   const card = (u: Item, copy: boolean) => {
+    const lang = LANG_MIX[Math.max(0, withCall.indexOf(u)) % LANG_MIX.length];
     const clip = CALLS.find((c) => c.useCase === u.slug && c.lang === lang)?.src;
     const on = clip !== undefined && src === clip;
     const tab = copy ? -1 : undefined;
     const round = "grid h-11 w-11 shrink-0 place-items-center rounded-full transition";
     return (
-      <li key={`${u.slug}${copy ? "-copy" : ""}`} aria-hidden={copy || undefined} className="mr-4 flex w-[19rem] shrink-0 flex-col rounded-2xl bg-white/[0.06] p-5">
+      <li key={`${u.slug}${copy ? "-copy" : ""}`} aria-hidden={copy || undefined} className="mr-4 flex w-[18rem] shrink-0 flex-col rounded-2xl bg-white/[0.06] p-5">
         <Link href={`/use-cases/${u.slug}/`} tabIndex={tab} draggable={false} className="group flex-1">
-          <span className="flex items-center gap-2.5 text-lg font-bold text-white group-hover:text-brand-300"><Icon name={u.icon} className="h-5 w-5 shrink-0 text-brand" /> {u.label}</span>
+          <span className="flex items-center gap-2.5 font-bold text-white group-hover:text-brand-300"><Icon name={u.icon} className="h-5 w-5 shrink-0 text-brand" /> {u.label}</span>
           <span className="mt-2 line-clamp-3 text-sm leading-relaxed text-slate-400">{u.summary}</span>
         </Link>
         <div className="mt-4 flex items-center gap-3 text-sm font-semibold text-slate-200">
           {clip ? (
             <>
-              <button type="button" tabIndex={tab} onClick={() => play(u.slug, clip)} aria-label={`${on ? "Stop" : "Play"} the ${SAMPLE_LANGS[lang].label} sample call: ${u.label}`} className={`${round} bg-brand text-ink hover:bg-brand-300`}>
+              <button type="button" tabIndex={tab} onClick={() => play(u.slug, lang, clip)} aria-label={`${on ? "Stop" : "Play"} the ${SAMPLE_LANGS[lang].label} sample call: ${u.label}`} className={`${round} bg-brand text-ink hover:bg-brand-300`}>
                 {on ? <Pause className="pointer-events-none h-5 w-5 fill-current" /> : <Play className="pointer-events-none h-5 w-5 translate-x-[1px] fill-current" />}
               </button>
-              {on ? "Playing sample" : "Hear a sample call"}
+              {on ? "Playing" : "Sample call"} in {SAMPLE_LANGS[lang].label}
             </>
           ) : (
             <>
@@ -117,15 +118,9 @@ export function UseCaseSlider({ items }: { items: Item[] }) {
 
   return (
     <div role="region" aria-label="Use cases">
-      <div className="wrap flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-        <h2 className="text-2xl font-extrabold tracking-tight text-white md:text-3xl">What should your AI call about?</h2>
-        <div role="group" aria-label="Sample call language" className="flex self-start rounded-full bg-white/[0.08] p-1">
-          {LANG_ORDER.map((l) => (
-            <button key={l} type="button" aria-pressed={l === lang} onClick={() => { audio.current?.pause(); setLang(l); }} className={`rounded-full px-4 py-1.5 text-sm font-bold transition ${l === lang ? "bg-white text-ink" : "text-slate-300 hover:text-white"}`}>
-              {SAMPLE_LANGS[l].label}
-            </button>
-          ))}
-        </div>
+      <div className="wrap">
+        <h2 className="text-xl font-extrabold tracking-tight text-white md:text-2xl">What should your AI call about?</h2>
+        <p className="mt-1.5 text-slate-400">Ready-made call types. Each one works in all 12 languages.</p>
       </div>
 
       <div

@@ -6,13 +6,13 @@ import { ArrowRight, Pause, Play } from "lucide-react";
 import { track } from "@/lib/track";
 import { CALLS, CALL_USE_CASES, SAMPLE_LANGS, type SampleLang } from "@/content/voiceSamples";
 
-const LANG_ORDER: SampleLang[] = ["hi", "en", "bn"];
+const LANG_ORDER: SampleLang[] = ["en", "hi", "bn"];
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 /** Sample calls by use case and language, with a transcript that follows the audio. */
 export function SampleCalls() {
   const [useCase, setUseCase] = useState(CALL_USE_CASES[0].slug);
-  const [lang, setLang] = useState<SampleLang>("hi");
+  const [lang, setLang] = useState<SampleLang>("en");
   const [playing, setPlaying] = useState(false);
   const [t, setT] = useState(0);
   const audio = useRef<HTMLAudioElement>(null);
@@ -100,11 +100,10 @@ export function SampleCalls() {
             </button>
           ))}
         </div>
-        {lang === "bn" && (
-          <p className="mt-3 max-w-sm text-sm text-slate-500">
-            Bengali is one of 9 regional languages Telleo speaks, alongside Hindi, English and Hinglish.
-          </p>
-        )}
+        <p className="mt-3 max-w-sm text-sm text-slate-500">
+          Samples come in three of our 12 languages.{" "}
+          <Link href="/try-ai-call/" className="font-semibold text-brand-700 underline underline-offset-4" data-track="try_ai_call_samples">Hear others on a live call</Link>.
+        </p>
       </div>
 
       <figure className="overflow-hidden rounded-2xl bg-ink text-white shadow-[0_30px_70px_-40px_rgba(10,15,28,0.7)]">

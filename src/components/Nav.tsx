@@ -62,7 +62,7 @@ export function Nav() {
           <a
             href="https://vacademy.io"
             title="Vacademy: the education platform Telleo is built on"
-            className={`pb-0.5 text-[0.7rem] font-semibold tracking-wide transition md:text-xs ${overDark ? "text-slate-400 hover:text-white" : "text-slate-500 hover:text-ink"}`}
+            className={`pb-0.5 text-[0.7rem] lg:hidden xl:inline font-semibold tracking-wide transition md:text-xs ${overDark ? "text-slate-400 hover:text-white" : "text-slate-500 hover:text-ink"}`}
           >
             by Vacademy
           </a>
@@ -81,25 +81,21 @@ export function Nav() {
         </nav>
 
         <div className="hidden shrink-0 items-center gap-2 lg:flex">
-          {/* Shown from xl only: at lg the two CTAs plus the number don't fit and the number got squeezed. */}
-          <a
-            href={`tel:${TEST_LINE}`}
-            title="Talk to our AI"
-            aria-label={`Talk to our AI: ${TEST_LINE_DISPLAY}`}
-            className={`hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-semibold transition xl:flex ${text}`}
-            data-track="call_test_line"
+          <Link
+            href="/try-ai-call/"
+            className={`flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3 py-2 text-sm font-semibold transition ${text}`}
+            data-track="try_ai_call_nav"
           >
             <PhoneCall className="h-4 w-4 shrink-0 text-brand" />
-            {TEST_LINE_DISPLAY}
-          </a>
+            Try AI call
+          </Link>
           <a
             href={signupHref({ source: "website_nav" })}
-            className={`btn !py-2.5 ${overDark ? "btn-ghost-dark" : "btn-outline"}`}
+            className={`btn hidden !py-2.5 xl:inline-flex ${overDark ? "btn-ghost-dark" : "btn-outline"}`}
             data-track="signup"
             data-track-label="nav"
           >
-            <span className="hidden xl:inline">Start free trial</span>
-            <span className="xl:hidden">Free trial</span>
+            Start free trial
           </a>
           <Link href={bookHref()} className="btn btn-primary !py-2.5" data-track="book_demo">
             Book a demo
@@ -198,11 +194,14 @@ export function Nav() {
             />
             <div className="grid gap-3 pb-8">
               <Link href={bookHref()} className="btn btn-primary btn-lg w-full" data-track="book_demo">Book a demo</Link>
+              <Link href="/try-ai-call/" className="btn btn-outline btn-lg w-full" data-track="try_ai_call_nav">
+                <PhoneCall className="h-4 w-4 text-brand-700" /> Try a free AI call
+              </Link>
               <a href={signupHref({ source: "website_nav" })} className="btn btn-outline btn-lg w-full" data-track="signup" data-track-label="nav_mobile">
                 Start free trial
               </a>
-              <a href={`tel:${TEST_LINE}`} className="btn btn-outline btn-lg w-full" data-track="call_test_line">
-                <PhoneCall className="h-4 w-4 text-brand-700" /> Talk to our AI: {TEST_LINE_DISPLAY}
+              <a href={`tel:${TEST_LINE}`} className="text-center text-sm font-semibold text-slate-600" data-track="call_test_line">
+                Or call our AI: {TEST_LINE_DISPLAY}
               </a>
             </div>
           </div>
