@@ -115,7 +115,7 @@ export default function Home() {
               Telleo Engine v2 is live: faster, more natural calls
               <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
             </Link>
-            <h1 className="h-display text-[2.6rem] sm:mt-6 sm:text-6xl xl:text-[4.4rem]">
+            <h1 className="h-display text-[2.3rem] sm:mt-5 sm:text-5xl xl:text-[3.4rem]">
               AI agents that
               <br />
               <RotatingWords
@@ -123,27 +123,27 @@ export default function Home() {
                 words={["call every lead.", "qualify buyers.", "book the demo.", "chase payments.", "answer your line."]}
               />
               <br />
-              <span className="text-slate-300">In Hinglish, too.</span>
+              <span className="text-slate-300">In 12 languages.</span>
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
+            <p className="mt-5 max-w-lg text-base leading-relaxed text-slate-300 md:text-[1.05rem]">
               Telleo is an{" "}
               <Link href="/ai-telecaller/" className="text-white underline decoration-brand/60 underline-offset-4 hover:decoration-brand">AI telecaller</Link>{" "}
-              that phones every new enquiry in about 60 seconds, talks in Hindi, English or Hinglish, books the meeting
-              and writes the outcome into your CRM.
+              that phones every new enquiry in about 60 seconds, talks in your customer’s language, books the
+              meeting and writes the outcome into your CRM.
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link href={bookHref()} className="btn btn-primary btn-lg" data-track="book_demo">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <Link href={bookHref()} className="btn btn-primary" data-track="book_demo">
                 Book a demo <ArrowRight className="h-4 w-4" />
               </Link>
-              <a href={`tel:${TEST_LINE}`} className="btn btn-ghost-dark btn-lg" data-track="call_test_line">
-                <PhoneCall className="h-4 w-4 text-brand" /> Talk to our AI: {TEST_LINE_DISPLAY}
-              </a>
+              <Link href="/try-ai-call/" className="btn btn-ghost-dark" data-track="try_ai_call_hero">
+                <PhoneCall className="h-4 w-4 text-brand" /> Try a free AI call
+              </Link>
             </div>
             <p className="mt-4 text-sm text-slate-400">
-              <Link href="/try-ai-call/" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 hover:decoration-brand" data-track="try_ai_call_hero">
-                Try a free AI call in your language
-              </Link>{" "}
-              · हिन्दी, தமிழ், తెలుగు, বাংলা, मराठी and 5 more
+              Pick your language, then talk to the AI on your phone. Or just call{" "}
+              <a href={`tel:${TEST_LINE}`} className="whitespace-nowrap font-semibold text-white underline decoration-brand/60 underline-offset-4 hover:decoration-brand" data-track="call_test_line">
+                {TEST_LINE_DISPLAY}
+              </a>
             </p>
           </div>
           <HeroCallSlider />
@@ -207,7 +207,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Sample calls"
             title="Hear Telleo on your kind of call."
-            lede="Four everyday scripted calls, each in Hinglish, English and Bengali, voiced by Telleo’s own voices. Pick one and follow the transcript as it plays."
+            lede="Four everyday scripted calls, each in English, Hinglish and Bengali, voiced by Telleo’s own voices. Pick one and follow the transcript as it plays."
           />
           <div className="mt-10">
             <SampleCalls />
