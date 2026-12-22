@@ -85,15 +85,17 @@ export function BlogShell({
 
       <div className="wrap grid gap-12 py-12 lg:grid-cols-[1fr_17rem] lg:py-16">
         <article className="min-w-0 max-w-3xl">
-          <section className="rounded-2xl border border-brand-200 bg-brand-50 p-6">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-brand-800">Key takeaways</h2>
-            <ul className="mt-3 space-y-2 text-[0.98rem] leading-relaxed text-slate-800">
-              {takeaways.map((t, i) => (
-                <li key={i} className="flex gap-2"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-700" />{t}</li>
-              ))}
-            </ul>
-          </section>
-          <div className="prose-t mt-10">{children}</div>
+          {takeaways.length > 0 && (
+            <section className="rounded-2xl border border-brand-200 bg-brand-50 p-6">
+              <h2 className="text-sm font-bold uppercase tracking-wider text-brand-800">Key takeaways</h2>
+              <ul className="mt-3 space-y-2 text-[0.98rem] leading-relaxed text-slate-800">
+                {takeaways.map((t, i) => (
+                  <li key={i} className="flex gap-2"><span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-700" />{t}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+          <div className={takeaways.length > 0 ? "prose-t mt-10" : "prose-t"}>{children}</div>
           {faqs && faqs.length > 0 && (
             <section className="mt-14">
               <h2 id="faq" className="text-2xl font-extrabold tracking-tight text-ink">Frequently asked questions</h2>
