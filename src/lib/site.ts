@@ -36,6 +36,11 @@ export const signupHref = (opts: { mode?: "dashboard" | "api"; buy?: string; sou
 export const whatsappHref = (text = "Hi, I'd like to see a Telleo demo.") =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
+/** VoomSales: our own sales CRM (same team). Telleo points full-CRM needs here. */
+export const VOOMSALES_URL = "https://www.voomsales.com/";
+export const voomsalesHref = (placement: string) =>
+  `${VOOMSALES_URL}?utm_source=telleo.ai&utm_medium=referral&utm_campaign=${encodeURIComponent(placement)}`;
+
 export const PRIVACY_URL = "https://vacademy.io/privacy-policy";
 export const TERMS_URL = "https://vacademy.io/terms-of-service";
 

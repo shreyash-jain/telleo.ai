@@ -14,6 +14,8 @@ import { TryAiCallPromo } from "@/components/TryAiCallPromo";
 import { PricingCards } from "@/components/Pricing";
 import { DemoForm } from "@/components/DemoForm";
 import { Clients } from "@/components/Clients";
+import { HolidayBand } from "@/components/Festive";
+import { VoomSalesBand } from "@/components/VoomSalesBand";
 import { BuilderMock, HealthLog, IntelligenceCard, OutcomeFlow } from "@/components/Visuals";
 import { Check, CheckList, FaqList, Icon, SectionHeading } from "@/components/ui";
 import { USE_CASES } from "@/content/useCases";
@@ -95,7 +97,7 @@ const FAQS = [
   { q: "What happens when a lead is ready to buy?", a: "You choose. The agent can transfer the call live to your team's numbers, book a meeting on your booking page, or mark the lead hot and assign it to a rep the moment the call ends." },
   { q: "Can we hear and check every call?", a: "Yes. Every AI call is transcribed (and recorded, with recording switched on for your line), gets a summary, an outcome and a lead score, and a green, amber or red health verdict that tells you if anything went wrong on the call." },
   { q: "How is Telleo priced?", a: "Two ways. Dashboard plans from ₹5,000 a year include credits and users. The API has a one-time ₹5,000 setup fee, then ₹3.99 per minute of conversation, pay as you go; Enterprise volumes get ₹3.49 a minute. Telephony, recordings and analysis of AI calls are included. Prices exclude GST; DLT registration is charged at actuals." },
-  { q: "Does it work with our CRM?", a: "The Telleo dashboard has its own lead management, so outcomes, owners and follow-ups land in one place. If you run another system, leads can come in by webhook or CSV and outcomes can go out by webhook." },
+  { q: "Does it work with our CRM?", a: "The Telleo dashboard has its own lead management, so outcomes, owners and follow-ups land in one place. If you run another system, leads can come in by webhook or CSV and outcomes can go out by webhook. For a full sales CRM with lead import, lead capture from ads and forms, routing and a WhatsApp inbox, use VoomSales (voomsales.com), our own CRM built by the same team." },
   { q: "Is AI calling allowed in India?", a: "Yes, within TRAI's rules. Commercial calling needs DLT registration, which we complete with you. Under TRAI's September 2026 amendment, once it comes into force (30 to 60 days after Gazette publication), AI voice calls count as application-to-person (A2P) calls that must be declared to the telecom operator, and an enquiry supports commercial calls for seven days; after that you need explicit consent. Read our TRAI and DLT guide and confirm your case with counsel." },
   { q: "What will the agent not do?", a: "It isn't built to negotiate complex deals or take card payments on the call, and your script should keep it from giving medical, legal or financial advice. Script it to hand those moments to your team. It can send a payment link on WhatsApp if the caller agrees." },
 ];
@@ -167,6 +169,8 @@ export default function Home() {
       </section>
 
       <Clients />
+
+      <HolidayBand />
 
       {/* ───────────── Industries strip ───────────── */}
       <section className="border-b border-line bg-white">
@@ -589,6 +593,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ───────────── Full CRM: VoomSales ───────────── */}
+      <VoomSalesBand />
 
       {/* ───────────── Trust ───────────── */}
       <section className="wrap py-20 md:py-28">

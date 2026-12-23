@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { Tracking } from "@/components/Tracking";
 import { fontVariables } from "@/lib/fonts";
 import { COMPANY, SALES_EMAIL, SITE, SITE_NAME, WHATSAPP_NUMBER } from "@/lib/site";
+import { FESTIVE_SCRIPT, Snowfall } from "@/components/Festive";
 
 
 /** Same GTM container as vacademy.io and tutezy.ai; configure Telleo triggers there. */
@@ -152,6 +153,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN" suppressHydrationWarning className={fontVariables}>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: FESTIVE_SCRIPT }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>
       <body>
@@ -172,6 +174,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Nav />
         <div id="main" className="pt-16 md:pt-[4.5rem]">{children}</div>
         <Footer />
+        <Snowfall />
       </body>
     </html>
   );
