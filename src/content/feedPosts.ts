@@ -25,6 +25,8 @@ export interface FeedPostRaw {
 }
 
 export interface FeedPost extends Post {
+  /** The post's id in Vacademy (its reader counter reports it). */
+  id: string;
   /** The article body (HTML) as written in Vacademy. */
   html: string;
   cover: string | null;
@@ -46,6 +48,7 @@ export function toPost(p: FeedPostRaw): FeedPost {
   const updated = day(p.updated_at);
   const html = p.content_html ?? "";
   return {
+    id: p.id,
     slug: p.slug,
     title: p.title,
     seoTitle: p.seo_title ?? undefined,
