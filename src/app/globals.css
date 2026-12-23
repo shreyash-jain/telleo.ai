@@ -371,3 +371,44 @@
 .hero-slide-in { animation: hero-slide-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
 .hero-slide-out { animation: hero-slide-out 0.7s cubic-bezier(0.22, 1, 0.36, 1) both; }
 .hero-timer { animation: hero-timer 5s linear both; }
+
+/* ───────── Christmas & New Year (see components/Festive.tsx) ───────── */
+html:not([data-festive]) .festive-only {
+  display: none !important;
+}
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: 0 0 3px rgba(100, 116, 139, 0.55);
+  opacity: 0.85;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes snowfall {
+  from { transform: translate3d(0, -12px, 0); }
+  to { transform: translate3d(var(--drift, 0px), 105vh, 0); }
+}
+.fairy-bulb {
+  box-shadow: 0 0 6px 1px currentColor;
+  animation: fairy 1.6s ease-in-out infinite alternate;
+}
+@keyframes fairy {
+  from { opacity: 0.45; }
+  to { opacity: 1; }
+}
+.festive-twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: twinkle 2s ease-in-out infinite;
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.7); }
+  50% { opacity: 1; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowfall { display: none !important; }
+  .fairy-bulb, .festive-twinkle { animation: none; }
+}

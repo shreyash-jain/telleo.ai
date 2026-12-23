@@ -5,8 +5,9 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ArrowRight, ChevronDown, Menu, PhoneCall, X } from "lucide-react";
 import { Logo } from "./Logo";
+import { FairyLights, SantaHat } from "./Festive";
 import { COMPARE_NAV, INDUSTRY_NAV, PRODUCT_NAV, RESOURCE_NAV, USE_CASE_NAV } from "@/lib/nav";
-import { TEST_LINE, TEST_LINE_DISPLAY, bookHref, signupHref } from "@/lib/site";
+import { TEST_LINE, TEST_LINE_DISPLAY, bookHref, signupHref, voomsalesHref } from "@/lib/site";
 
 type MenuKey = "product" | "solutions" | "resources" | null;
 
@@ -54,10 +55,12 @@ export function Nav() {
       }`}
       onMouseLeave={() => setOpen(null)}
     >
+      <FairyLights />
       <div className="wrap flex h-16 items-center justify-between gap-4 md:h-[4.5rem]">
         <div className="flex shrink-0 items-end gap-2">
-          <Link href="/" aria-label="Telleo home">
+          <Link href="/" aria-label="Telleo home" className="relative">
             <Logo className="h-7 w-auto md:h-8" tone={overDark ? "light" : "dark"} />
+            <SantaHat className="absolute -left-1.5 -top-3 h-5 w-6 -rotate-12 md:-top-3.5 md:h-6 md:w-7" />
           </Link>
           <a
             href="https://vacademy.io"
@@ -133,6 +136,13 @@ export function Nav() {
                   <Link href="/how-it-works/" className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-white hover:text-brand-300">
                     See how it works <ArrowRight className="h-4 w-4" />
                   </Link>
+                  <div className="mt-5 border-t border-white/10 pt-5">
+                    <p className="text-sm font-bold text-brand-300">Need the full CRM?</p>
+                    <p className="mt-2 text-sm text-slate-300">Lead import, capture, routing and a WhatsApp inbox: VoomSales, our own sales CRM.</p>
+                    <a href={voomsalesHref("nav_product")} className="mt-3 inline-flex items-center gap-1 text-sm font-bold text-white hover:text-brand-300" data-track="voomsales" data-track-label="nav">
+                      Visit voomsales.com <ArrowRight className="h-4 w-4" />
+                    </a>
+                  </div>
                 </div></div>
               </div>
               <div hidden={open !== "solutions"}><div className="grid grid-cols-2 gap-10">
@@ -185,7 +195,7 @@ export function Nav() {
       {mobile && (
         <div className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-white lg:hidden">
           <div className="wrap space-y-6 py-6">
-            <MobileGroup title="Product" items={PRODUCT_NAV.map((p) => ({ href: p.href, label: p.label }))} />
+            <MobileGroup title="Product" items={[...PRODUCT_NAV.map((p) => ({ href: p.href, label: p.label })), { href: voomsalesHref("nav_mobile"), label: "VoomSales CRM (lead import, WhatsApp inbox)" }]} />
             <MobileGroup title="Use cases" items={USE_CASE_NAV.map((u) => ({ href: `/use-cases/${u.slug}/`, label: u.label }))} />
             <MobileGroup title="Industries" items={INDUSTRY_NAV.map((u) => ({ href: `/industries/${u.slug}/`, label: u.label }))} />
             <MobileGroup

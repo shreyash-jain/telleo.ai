@@ -281,3 +281,22 @@ All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) โ
 - `/try-ai-call/` (live AI admission counsellor in 10 languages) is now indexable and linked from the home page;
   `?lang=<code>` preselects a language.
 
+## 15. VoomSales, our own CRM (added 2026-12-23)
+
+- Owner request 2026-12-23: point visitors who need a **full CRM** (lead import, lead capture, messaging) to
+  **VoomSales, https://www.voomsales.com/**, the sales CRM built by the same team (Vidyayatan). Telleo stays the
+  AI calling product; VoomSales is where the whole pipeline lives.
+- Say only what voomsales.com itself says: lead capture from Meta lead ads, Google lead forms and website forms;
+  CSV import; scoring (hot / warm / cold) and routing to the right rep; duplicates flagged; WhatsApp inbox that keeps
+  follow-up messages with the lead; workflow automation and manager reports; AI voice calling built in.
+- Links carry `utm_source=telleo.ai` (`voomsalesHref()` in `src/lib/site.ts`). Placed on: the home page band
+  (`VoomSalesBand`), the Product menu and mobile menu, the footer, and the CRM answers on the home page and /faq/.
+
+## 16. Seasonal theme (added 2026-12-23)
+
+- Christmas & New Year decorations (`src/components/Festive.tsx`): Santa hat on the logo, fairy lights under the nav,
+  snowfall (off for reduced motion), a holiday band on the home page and a footer greeting.
+- Shown in the visitor's browser **from 23 Dec to 6 Jan** (owner: "turned on from today", 2026-12-23); hidden
+  automatically from 7 Jan with no redeploy. Preview with `?festive=1`, hide with `?festive=0`.
+- Holiday copy may only say Telleo calls new leads **within your calling hours** (calling hours are enforced, ยง1).
+

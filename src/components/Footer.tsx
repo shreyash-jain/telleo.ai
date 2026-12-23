@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { PhoneCall, Mail, MessageCircle } from "lucide-react";
 import { Logo } from "./Logo";
+import { FooterGreeting } from "./Festive";
 import { COMPARE_NAV, INDUSTRY_NAV, PRODUCT_NAV, USE_CASE_NAV } from "@/lib/nav";
 import {
-  COMPANY, PRIVACY_URL, SALES_EMAIL, TERMS_URL, TEST_LINE, TEST_LINE_DISPLAY, WHATSAPP_DISPLAY, whatsappHref,
+  COMPANY, PRIVACY_URL, voomsalesHref, SALES_EMAIL, TERMS_URL, TEST_LINE, TEST_LINE_DISPLAY, WHATSAPP_DISPLAY, whatsappHref,
 } from "@/lib/site";
 
 const COLS: { title: string; links: { href: string; label: string }[] }[] = [
-  { title: "Product", links: [...PRODUCT_NAV.map((p) => ({ href: p.href, label: p.label })), { href: "/call-recordings/", label: "Real call recordings" }, { href: "/try-ai-call/", label: "Try a live AI call" }, { href: "/how-it-works/", label: "How it works" }, { href: "/engine-v2/", label: "What's new: Engine v2" }, { href: "/pricing/", label: "Pricing" }] },
+  { title: "Product", links: [...PRODUCT_NAV.map((p) => ({ href: p.href, label: p.label })), { href: "/call-recordings/", label: "Real call recordings" }, { href: "/try-ai-call/", label: "Try a live AI call" }, { href: "/how-it-works/", label: "How it works" }, { href: "/engine-v2/", label: "What's new: Engine v2" }, { href: "/pricing/", label: "Pricing" }, { href: voomsalesHref("footer"), label: "VoomSales CRM" }] },
   { title: "Use cases", links: [...USE_CASE_NAV.map((u) => ({ href: `/use-cases/${u.slug}/`, label: u.label }))] },
   { title: "Industries", links: [...INDUSTRY_NAV.map((u) => ({ href: `/industries/${u.slug}/`, label: u.label }))] },
   {
@@ -35,8 +36,11 @@ export function Footer() {
             <Logo tone="light" className="h-8 w-auto" />
             <p className="mt-5 leading-relaxed">
               AI voice agents for Indian businesses. Calls every lead, qualifies, books and hands over, in Hindi, English
-              and Hinglish, and writes every outcome into your CRM.
+              and Hinglish, and writes every outcome into your CRM. Need the full sales CRM?{" "}
+              <a href={voomsalesHref("footer_blurb")} className="text-slate-300 underline decoration-brand/60 underline-offset-4 hover:text-white">VoomSales</a>{" "}
+              is ours too.
             </p>
+            <FooterGreeting />
             <ul className="mt-6 space-y-3 text-sm">
               <li>
                 <a href={`tel:${TEST_LINE}`} className="flex items-center gap-2 text-slate-300 hover:text-white" data-track="call_test_line">

@@ -50,7 +50,7 @@ const GROUPS: { id: string; title: string; faqs: Faq[] }[] = [
       { q: "Can it book meetings?", a: "Yes. Link a booking page and meetings are booked automatically when the caller agrees a specific day and time." },
       { q: "Can it send WhatsApp messages?", a: "Yes, with WhatsApp templates you have had approved, and only when the caller accepted on the call. Sends are tracked for delivery and never duplicated." },
       { q: "Does it call back at the time the caller asked?", a: "Not automatically. The call is marked as a callback request, with what the caller said in the transcript, so your team can follow up. Calls started by a workflow are retried after the gap you set." },
-      { q: "Does it work with our CRM?", a: "The Telleo dashboard has its own lead management, so outcomes, owners and follow-ups land in one place. For other systems, leads can come in by webhook or CSV, and outcomes can go out by webhook or HTTP request. There are no native Salesforce, HubSpot or Zoho apps yet." },
+      { q: "Does it work with our CRM?", a: "The Telleo dashboard has its own lead management, so outcomes, owners and follow-ups land in one place. For other systems, leads can come in by webhook or CSV, and outcomes can go out by webhook or HTTP request. There are no native Salesforce, HubSpot or Zoho apps yet. If you need a full sales CRM, with lead import, lead capture from Meta, Google and website forms, routing and a WhatsApp inbox, use VoomSales (voomsales.com), our own CRM built by the same team." },
     ],
   },
   {
