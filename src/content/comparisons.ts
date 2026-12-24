@@ -28,7 +28,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Cost basis",
         telleo:
-          "Per minute of call: ₹3.99/min (₹3.49 on Enterprise), pay as you go, after a one-time ₹5,000 setup fee. No monthly minimum, and unanswered calls cost nothing. Prices exclude 18% GST.",
+          "Per minute of call: ₹4/min from prepaid credits, on a ₹10,000-a-year API plan that includes one AI calling agent; custom pricing on Enterprise. No monthly minimum, and unanswered calls cost nothing. Prices exclude 18% GST.",
         other:
           "Monthly salary plus incentives, hiring, training and supervision. Salary sites list average telecaller pay at about ₹16,000 to ₹17,500 a month (Indeed India, AmbitionBox).",
       },
@@ -132,7 +132,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "What each costs",
         body: [
           "Salary sites give a rough guide. Indeed India lists an average of ₹16,310 a month for a caller, based on 1.9k salaries from job postings (updated 3 July 2026). AmbitionBox lists ₹2.1 lakh a year, about ₹17.5k a month, for a telecaller, based on 23.8k salaries. Pay varies by city, experience and company, and the full cost of a seat also includes incentives, hiring, training and supervision.",
-          "Telleo is priced per minute of call. You pay a one-time ₹5,000 setup fee, then ₹3.99 a minute as you go, with no monthly minimum. For comparison, ₹16,000 a month, about one telecaller's average salary, pays for about 4,000 minutes of AI calling. Prices exclude 18% GST, and DLT/PE registration is ₹5,900 a year at actuals. It is not a like-for-like swap: an AI agent does not replace a good telecaller's judgement, but it can take the calls that do not need it.",
+          "Telleo is priced per minute of call. You pay ₹10,000 a year for the API plan, which includes one AI calling agent, then ₹4 a minute from prepaid credits, with no monthly minimum. For comparison, ₹16,000 a month, about one telecaller's average salary, pays for about 4,000 minutes of AI calling. Prices exclude 18% GST, and DLT/PE registration is ₹5,900 a year at actuals. It is not a like-for-like swap: an AI agent does not replace a good telecaller's judgement, but it can take the calls that do not need it.",
         ],
       },
       {
@@ -237,7 +237,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Call length and cost",
         telleo:
-          "Billed per minute of call, ₹3.99/min (excluding GST). A conversation lasts longer than a recording.",
+          "Billed per minute of call, ₹4/min (excluding GST). A conversation lasts longer than a recording.",
         other: "Calls are short because the message is fixed. Pricing varies by provider.",
       },
       {
@@ -350,14 +350,14 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Pricing model",
         telleo:
-          "Per-minute rate, ₹3.99/min (₹3.49 on Enterprise), billed in 30-second pulses, after a one-time ₹5,000 setup fee. Pay as you go with no monthly minimum. Telephony and analysis of AI calls included.",
+          "Per-minute rate, ₹4/min, billed in 30-second pulses, on a ₹10,000-a-year API plan that includes one AI calling agent; custom pricing on Enterprise. Prepaid credits with no monthly minimum. Telephony and analysis of AI calls included.",
         other:
           "Published: usage-based, ₹6 per connected minute for voice agents, prorated by the second. Bundles STT, TTS, LLM, telephony and basic analytics. Pricing also involves a monthly minimum commitment; the amount is not published.",
       },
       {
         dimension: "Entry price",
         telleo:
-          "API: a one-time ₹5,000 setup fee, then ₹3.99/min, pay as you go with no monthly minimum; Enterprise ₹3.49/min. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
+          "API: ₹10,000 a year with one AI calling agent, then ₹4/min from prepaid credits, no monthly minimum; Enterprise custom pricing. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
         other:
           "Free credits on sign-up. Phone number ₹499 per month. Advanced analytics ₹2 per call. Their page notes final amounts may vary with exchange rates and taxes.",
       },
@@ -459,7 +459,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "Pricing compared",
         body: [
           "Ringg publishes ₹6 per connected minute for voice agents, prorated by the second, with STT, TTS, LLM, telephony and basic analytics bundled. A phone number is ₹499 a month, advanced analytics is ₹2 per call, and five concurrent calls are included. Their FAQ says pricing is based on usage and a monthly minimum commitment; the minimum is not stated.",
-          "Telleo charges a one-time ₹5,000 setup fee, then ₹3.99 a minute, pay as you go, with no monthly minimum and nothing for unanswered calls. Telleo bills in 30-second pulses, and prices exclude 18% GST. Which works out cheaper depends on your call lengths and volume, so compare on your own pattern.",
+          "Telleo charges ₹10,000 a year for the API plan (one AI calling agent included), then ₹4 a minute from prepaid credits, with no monthly minimum and nothing for unanswered calls. Telleo bills in 30-second pulses, and prices exclude 18% GST. Which works out cheaper depends on your call lengths and volume, so compare on your own pattern.",
         ],
       },
       {
@@ -513,7 +513,7 @@ export const COMPARISONS: Comparison[] = [
     faqs: [
       {
         q: "Is Telleo cheaper than Ringg AI?",
-        a: "On published per-minute rates, Telleo's ₹3.99 a minute (excluding GST) is lower than Ringg's ₹6 per connected minute. But Ringg prorates by the second while Telleo bills in 30-second pulses, Ringg has a monthly minimum whose amount is not published, and Telleo charges a one-time ₹5,000 setup fee. Compare on your own call volume and call lengths.",
+        a: "On published per-minute rates, Telleo's ₹4 a minute (excluding GST) is lower than Ringg's ₹6 per connected minute. But Ringg prorates by the second while Telleo bills in 30-second pulses, Ringg has a monthly minimum whose amount is not published, and Telleo charges ₹10,000 a year for its API plan. Compare on your own call volume and call lengths.",
       },
       {
         q: "Does Ringg AI support Hindi?",
@@ -557,14 +557,14 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Pricing model",
         telleo:
-          "Metered: ₹3.99/min (₹3.49 on Enterprise), billed in 30-second pulses, after a one-time ₹5,000 setup fee. No monthly minimum.",
+          "Metered: ₹4/min, billed in 30-second pulses, on a ₹10,000-a-year API plan that includes one AI calling agent; custom pricing on Enterprise. No monthly minimum.",
         other:
           "Published: a trial, a metered Developer plan, and Unlimited plans with no per-minute charge. Unlimited covers Indian-number calls within TRAI-permitted hours, under a fair-use policy with an eight-hour daily window. Per-second billing on every plan. Prices shown are on an annual plan.",
       },
       {
         dimension: "Entry price",
         telleo:
-          "API: a one-time ₹5,000 setup fee, then ₹3.99/min, pay as you go with no monthly minimum; Enterprise ₹3.49/min. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
+          "API: ₹10,000 a year with one AI calling agent, then ₹4/min from prepaid credits, no monthly minimum; Enterprise custom pricing. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
         other:
           "₹599 for a 7-day trial with 500 credits. Developer ₹15,000/month with 2,500 minutes. Unlimited Solo ₹19,999/month, Team ₹39,999/month, Business ₹79,999/month. Concurrency 2, 2, 6 and 15 calls respectively.",
       },
@@ -658,7 +658,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "Two different pricing bets",
         body: [
           "Vomyra's headline offer is unlimited calling: Unlimited Solo is ₹19,999 a month for one agent and two concurrent calls, covering Indian numbers within TRAI-permitted hours under a fair-use policy with an eight-hour daily window. Its pricing page says prices shown are on an annual plan.",
-          "Telleo charges per minute: ₹3.99 a minute after a one-time ₹5,000 setup fee, with no monthly minimum, so a quiet month costs only the minutes used. Comparing list prices as published, Telleo costs less than Unlimited Solo until you use about 5,000 minutes a month. Above that, a flat plan starts to win. Telleo's prices exclude 18% GST; Vomyra's pricing page does not say either way.",
+          "Telleo charges per minute: ₹4 a minute on a ₹10,000-a-year API plan that includes one AI calling agent, with no monthly minimum, so a quiet month costs only the minutes used. Comparing list prices as published, Telleo costs less than Unlimited Solo until you use about 5,000 minutes a month. Above that, a flat plan starts to win. Telleo's prices exclude 18% GST; Vomyra's pricing page does not say either way.",
         ],
       },
       {
@@ -705,7 +705,7 @@ export const COMPARISONS: Comparison[] = [
     faqs: [
       {
         q: "Is Vomyra's unlimited plan cheaper than Telleo?",
-        a: "It depends on volume. Comparing list prices as published, Telleo (₹3.99 a minute after a one-time ₹5,000 setup fee) costs less than Vomyra's Unlimited Solo (₹19,999 a month, shown on an annual plan) until you use about 5,000 minutes a month. Above that, the unlimited plan works out cheaper, within its fair-use terms and two-call concurrency.",
+        a: "It depends on volume. Comparing list prices as published, Telleo (₹4 a minute on a ₹10,000-a-year API plan) costs less than Vomyra's Unlimited Solo (₹19,999 a month, shown on an annual plan) until you use about 5,000 minutes a month. Above that, the unlimited plan works out cheaper, within its fair-use terms and two-call concurrency.",
       },
       {
         q: "What does \"unlimited\" cover on Vomyra?",
@@ -756,14 +756,14 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Pricing model",
         telleo:
-          "A per-minute rate in rupees that includes telephony: ₹3.99/min, pay as you go, or ₹3.49/min on Enterprise. Excludes 18% GST.",
+          "A per-minute rate in rupees that includes calling on our lines: ₹4/min from prepaid credits, or custom pricing on Enterprise. Excludes 18% GST.",
         other:
           "In US dollars and in parts. Vapi: $0.05/min hosting, with models passed through at cost, plus telephony. Retell: $0.07 to $0.31/min for voice agents, depending on the LLM and voice chosen.",
       },
       {
         dimension: "Entry cost",
         telleo:
-          "A one-time ₹5,000 setup fee for the API, then pay-as-you-go credits with no monthly minimum. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits.",
+          "₹10,000 a year for the API plan with one AI calling agent, then prepaid credits with no monthly minimum. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits.",
         other:
           "Vapi: $0 to start with $5 free credits; support packages from $29/month. Retell: $10 free credits and 20 free concurrent calls. Pipecat and LiveKit Agents: free and open source.",
       },
@@ -854,7 +854,7 @@ export const COMPARISONS: Comparison[] = [
         heading: "What it costs",
         body: [
           "Vapi charges $0.05 a minute for hosting, with speech and model costs passed through at cost and telephony on top. Its pricing calculator's default example puts 1,000 minutes at $82 to $129 a month. Retell publishes $0.07 to $0.31 a minute for voice agents, $10 in free credits, $2 a month per phone number, and 20 free concurrent calls, then $8 per extra concurrent call per month.",
-          "Pipecat and LiveKit Agents are free to use, but you pay for the AI services, telephony and servers, plus the engineering time to run them. Telleo's rate of ₹3.99 a minute (₹3.49 on Enterprise) includes telephony and analysis of AI calls, and excludes GST.",
+          "Pipecat and LiveKit Agents are free to use, but you pay for the AI services, telephony and servers, plus the engineering time to run them. Telleo's rate of ₹4 a minute includes telephony and analysis of AI calls, and excludes GST.",
         ],
       },
       {

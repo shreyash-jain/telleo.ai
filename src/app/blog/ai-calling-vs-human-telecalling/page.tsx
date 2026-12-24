@@ -181,11 +181,11 @@ export default function Page() {
         caption="Cost per qualified lead, 1,000 leads a month (illustrative)"
         head={["Line", "AI calling (Telleo API)", "One telecaller"]}
         rows={[
-          ["Calling cost", "(1,950 + 300) min × ₹3.99 = ₹8,977.50", "₹16,310 salary"],
-          ["GST", "18%: ₹1,615.95", "None on salary"],
-          ["Monthly total", "₹10,593.45", "₹16,310 + overheads"],
-          ["Per qualified lead (÷ 130)", "≈ ₹81 (≈ ₹69 before GST)", "≈ ₹125, salary only"],
-          ["One-time", "₹5,000 setup fee", "Hiring and training"],
+          ["Calling cost", "(1,950 + 300) min × ₹4 = ₹9,000", "₹16,310 salary"],
+          ["GST", "18%: ₹1,620", "None on salary"],
+          ["Monthly total", "₹10,620", "₹16,310 + overheads"],
+          ["Per qualified lead (÷ 130)", "≈ ₹82 (≈ ₹69 before GST)", "≈ ₹125, salary only"],
+          ["Yearly / one-time", "₹10,000 API plan a year (≈ ₹833 a month)", "Hiring and training"],
         ]}
       />
       <p>
@@ -250,7 +250,7 @@ export default function Page() {
           After each call it records the outcome, a summary, the answers and a 1–10 lead rating, then <strong>transfers hot leads live</strong> or assigns them to a rep, books agreed meetings, retries unanswered workflow calls and sends approved WhatsApp templates. Your team’s own calls can be transcribed and scored too.
         </p>
         <p>
-          API calling is ₹3.99 a minute in 30-second pulses after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), with no monthly minimum, excluding GST. See <Link href="/pricing/">pricing</Link>, <Link href="/how-it-works/">how it works</Link> or dial <strong>+91 80356 14126</strong> to talk to an agent now.
+          API calling is ₹4 a minute in 30-second pulses on a ₹10,000-a-year plan that includes one AI calling agent, with no monthly minimum, excluding GST. See <Link href="/pricing/">pricing</Link>, <Link href="/how-it-works/">how it works</Link> or dial <strong>+91 80356 14126</strong> to talk to an agent now.
         </p>
       </WhereTelleoFits>
 

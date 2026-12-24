@@ -13,7 +13,7 @@ const ROWS: [string, string, string][] = [
   ["Script", "The same opening, questions and outcomes on every call", "Varies by person and by day"],
   ["Notes after the call", "Transcript, summary, lead rating 1–10 and the answers captured on every connected call", "Whatever the caller types in"],
   ["Telephony", "Included. No SIMs, dialers or telecom contracts", "SIMs or a dialer per seat"],
-  ["Cost", "₹3.99 a minute (₹3.49 on Enterprise), billed in 30-second pulses; unanswered calls cost nothing", "Salary, seat and dialer, whether the phone rings or not"],
+  ["Cost", "₹4 a minute, billed in 30-second pulses, on a ₹10,000-a-year plan; unanswered calls cost nothing", "Salary, seat and dialer, whether the phone rings or not"],
 ];
 
 const FAQS = [
@@ -21,7 +21,7 @@ const FAQS = [
   { q: "Does an AI telecaller replace my team?", a: "It takes the first call and the repetitive follow-ups, so your team spends its time on leads that are ready to talk. Live transfer and outcome rules hand those leads to a person, during the call or as soon as it ends." },
   { q: "How fast does it call a new lead?", a: "When a workflow starts the call as the lead arrives, the first call typically goes out in about a minute, inside your calling hours. A running bulk campaign shares the same queue and can delay it." },
   { q: "Can my team keep calling from Exotel or Airtel IQ?", a: "Yes. The AI calls run on a separate Telleo line, so your team can keep its click-to-call setup, or use Telleo's own click-to-call." },
-  { q: "What does an AI telecaller cost?", a: "A one-time setup fee of ₹5,000, then ₹3.99 a minute, pay as you go, billed in 30-second pulses; Enterprise volumes get ₹3.49 a minute. There is no monthly minimum and unanswered calls cost nothing. Prices exclude 18% GST; DLT registration is ₹5,900 a year at actuals. Rates are for our standard voices." },
+  { q: "What does an AI telecaller cost?", a: "The API plan is ₹10,000 a year (API setup and one AI calling agent), then ₹4 a minute from prepaid credits, billed in 30-second pulses; Enterprise volumes get custom pricing. There is no monthly minimum and unanswered calls cost nothing. Prices exclude 18% GST; DLT registration is ₹5,900 a year at actuals. Rates are for our standard voices." },
   { q: "What about TRAI rules on automated calls?", a: "We register DLT with you and you choose the calling windows. TRAI's September 2026 amendment will require every business using automated (A2P) calls to declare them to its telecom provider, with the caller IDs used. Its A2P provisions take effect 60 days after Gazette publication; talk to us about how it applies to your setup." },
 ];
 
@@ -32,7 +32,7 @@ export default function Page() {
       dark
       eyebrow="AI telecaller"
       h1="An AI telecaller that calls every lead in about a minute."
-      lede="Telleo's AI telecaller phones new enquiries in Hindi, English, Hinglish or a regional Indian language, asks your questions, books the meeting and hands the interested ones to your team, with a transcript and a score for every connected call. From ₹3.49 a minute, telephony included."
+      lede="Telleo's AI telecaller phones new enquiries in Hindi, English, Hinglish or a regional Indian language, asks your questions, books the meeting and hands the interested ones to your team, with a transcript and a score for every connected call. ₹4 a minute, calls on our lines."
       faqs={FAQS}
     >
       <section className="wrap space-y-24 py-20 md:py-28">
@@ -138,7 +138,7 @@ export default function Page() {
           {[
             { href: "/ai-voice-agents/", t: "AI voice agents", d: "Outbound, inbound, live transfer and the guardrails built into every account." },
             { href: "/voices-and-languages/", t: "How it sounds", d: "Everyday phone Hindi, Indian English, Hinglish and 9 regional languages. 80+ voices across 7 speech engines." },
-            { href: "/pricing/", t: "Pricing", d: "₹3.99 a minute after a one-time ₹5,000 setup, ₹3.49 on Enterprise. Telephony and AI-call analysis included." },
+            { href: "/pricing/", t: "Pricing", d: "₹10,000 a year for the API and one AI agent, then ₹4 a minute. AI-call analysis included." },
           ].map((x) => (
             <Link key={x.href} href={x.href} className="card card-hover group p-7">
               <p className="text-xl font-extrabold text-ink group-hover:text-brand-700">{x.t}</p>

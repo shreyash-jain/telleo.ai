@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { API_RATE_PER_MIN, API_SETUP_FEE } from "@/content/pricing";
+import { API_ANNUAL_FEE, API_RATE_PER_MIN } from "@/content/pricing";
 
 const inr = (n: number) => "₹" + Math.round(n).toLocaleString("en-IN");
 
@@ -58,7 +58,7 @@ export function RoiCalculator() {
           <p className="text-xs font-bold uppercase tracking-wider text-slate-400">Telleo on the API</p>
           <p className="h-display mt-2 text-5xl text-white">{inr(r.telleo)}<span className="text-lg font-semibold text-slate-400">/month</span></p>
           <p className="mt-2 text-sm text-slate-400">
-            {Math.round(r.minutes).toLocaleString("en-IN")} minutes at ₹{API_RATE_PER_MIN}/min, plus a one-time {inr(API_SETUP_FEE)} setup. About {inr(r.perLead)} per lead.
+            {Math.round(r.minutes).toLocaleString("en-IN")} minutes at ₹{API_RATE_PER_MIN}/min, plus the {inr(API_ANNUAL_FEE)} annual plan. About {inr(r.perLead)} per lead.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-3">

@@ -10,6 +10,7 @@ import { RelatedPosts } from "@/components/RelatedPosts";
 import { seoMetadata } from "@/lib/seo";
 import { PRODUCT_NAV } from "@/lib/nav";
 import { SITE, TEST_LINE, TEST_LINE_DISPLAY, bookHref } from "@/lib/site";
+import { ProofStrip } from "@/components/ProofStrip";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -57,6 +58,8 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
           <Transcript lines={ind.sampleCall} title={`Sample call · ${ind.label}`} />
         </div>
       </section>
+
+      {ind.slug === "education" && <ProofStrip />}
 
       {/* Challenges */}
       <section className="wrap py-16 md:py-24">

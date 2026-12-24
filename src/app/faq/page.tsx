@@ -57,7 +57,7 @@ const GROUPS: { id: string; title: string; faqs: Faq[] }[] = [
     id: "pricing",
     title: "Pricing",
     faqs: [
-      { q: "How much does it cost?", a: "Dashboard plans start at ₹5,000 a year (Starter: 100 credits, 1 user; Team: ₹20,000 a year, 2,000 credits, up to 15 users). On the API it is a one-time ₹5,000 setup, then ₹3.99 a minute, pay as you go; Enterprise volumes get ₹3.49 a minute. Prices exclude GST." },
+      { q: "How much does it cost?", a: "Dashboard plans start at ₹5,000 a year (Starter: 100 credits, 1 user; Team: ₹20,000 a year, 2,000 credits, up to 15 users). On the API it is ₹10,000 a year (API setup and one AI calling agent), then ₹4 a minute from prepaid credits, plus ₹250 a month per virtual number; Enterprise volumes get custom pricing. Prices exclude GST. Need a full CRM as well? See VoomSales (voomsales.com), our own CRM." },
       { q: "Do unanswered calls cost money?", a: "No. Calls are billed on connected conversation, in 30-second pulses at the per-minute rate. Unanswered workflow calls are retried after the gap you set; a bulk campaign doesn't re-dial, so re-run it to call them again." },
       { q: "Is call analysis extra?", a: "Not on AI calls; it's included. Analysing your team's human calls is billed per minute of recording." },
       { q: "Can costs run away?", a: "No. Calls draw on your balance and stop when it runs out, and daily caps and a maximum call length apply to every agent." },

@@ -34,13 +34,13 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     locale: "en_IN",
     title: "Telleo: AI voice agents that call, qualify and book",
-    description: "Every lead called in about 60 seconds, in Hindi, English, Hinglish and regional languages. Outcomes written to your CRM. From ₹3.49 a minute.",
+    description: "Every lead called in about 60 seconds, in Hindi, English, Hinglish and regional languages. Outcomes written to your CRM. ₹4 a minute.",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Telleo AI voice agents" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Telleo: AI voice agents that call, qualify and book",
-    description: "Every lead called in about 60 seconds, in Hindi, English, Hinglish and regional languages. From ₹3.49 a minute.",
+    description: "Every lead called in about 60 seconds, in Hindi, English, Hinglish and regional languages. ₹4 a minute.",
     images: ["/og.png"],
   },
   icons: {
@@ -133,13 +133,13 @@ const jsonLd = {
       offers: {
         "@type": "Offer",
         url: `${SITE}/pricing/`,
-        price: "3.99",
+        price: "4",
         priceCurrency: "INR",
         priceSpecification: {
           "@type": "UnitPriceSpecification",
-          price: "3.99",
+          price: "4",
           priceCurrency: "INR",
-          unitText: "per minute, after a one-time ₹5,000 setup fee; excludes 18% GST",
+          unitText: "per minute, on a ₹10,000-a-year API plan; excludes 18% GST",
           valueAddedTaxIncluded: false,
         },
         availability: "https://schema.org/InStock",

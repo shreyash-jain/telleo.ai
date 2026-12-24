@@ -66,7 +66,7 @@ export default function Page() {
         },
         {
           q: "How much does an AI calling agent cost in India?",
-          a: "Among these platforms, published rupee prices start from about ₹2 to ₹6 a minute; some price in US dollars and others quote only on request. Telleo's API is ₹3.99 a minute in 30-second pulses after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), excluding GST, with phone lines, speech and AI included. Check what each price covers: telephony, speech, the language model and the CRM are sometimes billed separately.",
+          a: "Among these platforms, published rupee prices start from about ₹2 to ₹6 a minute; some price in US dollars and others quote only on request. Telleo is ₹4 a minute in 30-second pulses on a ₹10,000-a-year API plan that includes one AI calling agent, excluding GST, with phone lines, speech and AI in the rate. Check what each price covers: telephony, speech, the language model and the CRM are sometimes billed separately.",
         },
         {
           q: "Is AI calling legal in India?",
@@ -153,7 +153,7 @@ export default function Page() {
           After each call it saves the answers, a summary and a lead rating to its built-in CRM, <strong>transfers hot leads live</strong> to your team, books meetings and sends WhatsApp follow-ups. Every AI call gets a health check, and your team&apos;s own calls can be analysed too.
         </p>
         <p>
-          API calling is ₹3.99 a minute in 30-second pulses after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), excluding GST. See <Link href="/pricing/">pricing</Link>, <Link href="/compare/">how Telleo compares</Link>, or <Link href="/try-ai-call/">take a live AI call</Link>.
+          API calling is ₹4 a minute in 30-second pulses on a ₹10,000-a-year plan that includes one AI calling agent, excluding GST. See <Link href="/pricing/">pricing</Link>, <Link href="/compare/">how Telleo compares</Link>, or <Link href="/try-ai-call/">take a live AI call</Link>.
         </p>
       </WhereTelleoFits>
 
