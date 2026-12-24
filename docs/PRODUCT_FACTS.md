@@ -147,24 +147,31 @@ CSV/Excel import, manual entry. Round-robin assignment to reps; de-duplication b
   call-intelligence transcript endpoint has no per-call access check; flagged to the owner as a security issue).
   Never claim transcripts are restricted by role.
 
-## 7. Pricing (owner, 2026-11-30; replaces the Sept 2026 per-minute price list)
+## 7. Pricing (owner, 2026-12-24, from the commercial proposal; replaces the 2026-11-30 API prices)
 
 All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) ₹5,900/year at actuals.
 
 - **Dashboard plans** (Evalezy's plans, read live from `product.telleo`; never hard-code beyond brochures):
   as of 2026-11-30 Starter ₹5,000/year (100 credits, 1 user) and Team ₹20,000/year (2,000 credits, 15 users);
   extra credits ₹1 each.
-- **API:** one-time setup fee **₹5,000**, then **₹3.99 a minute**, pay as you go, no monthly minimum. Billed in
-  30-second pulses. Setup covers API keys, signed webhooks and the free test mode.
-- **Enterprise:** **₹3.49 a minute** volume rate, dedicated line; talk to us.
-- **Retired, never quote again:** Starter ₹3,499/mo, Pro ₹6,999/mo, Pro + CRM ₹8,999/mo, Annual ₹29,999/yr,
-  monthly minimums, "CRM included on Annual". (₹3.99 and ₹3.49 a minute stay, as the API and Enterprise rates.)
+- **API plan ("Telleo AI Caller, standalone API integration"):** **₹10,000 a year** = ₹5,000 API setup &
+  integration + ₹5,000 for one AI calling agent set up. Then AI calling **₹4 a minute** from **prepaid credits**,
+  billed in 30-second pulses, no monthly minimum. Virtual number **₹250/month** per number. More agents, custom
+  workflows or development are scoped separately. Setup covers API keys, signed webhooks and the free test mode.
+- **Enterprise:** **custom pricing** (no published rate); high volume, multiple teams, dedicated line; talk to us.
+- **Full CRM:** point to **VoomSales** (voomsales.com, §15). The proposal's VoomSales CRM + Telleo bundle
+  (₹35,000/year) is **not** shown on telleo.ai (owner, 2026-12-24): link to voomsales.com, no price.
+- **Retired, never quote again:** API ₹5,000 one-time setup, ₹3.99/min, Enterprise ₹3.49/min (until 2026-12-24);
+  Starter ₹3,499/mo, Pro ₹6,999/mo, Pro + CRM ₹8,999/mo, Annual ₹29,999/yr, monthly minimums, "CRM included on Annual".
+- Proposal items not on the site: manual (human) calling ₹1/min, MCP connector ₹7,000, extra voice profile ₹5,000,
+  dedicated engineering ₹20,000/year. Quote them in proposals, not on telleo.ai, unless the owner says so.
 - The platform adds a per-engine surcharge by default (Sarvam voices cost more, Edge less); say "rates are for our
   standard voices". Call intelligence on AI calls is free.
 
 ## 8. Never claim
 
 - Customer logos, testimonials, case-study results, call volumes, ratings, "trusted by N companies".
+  Exceptions: the call-quality report (§13) and the anonymous university campaign (§17), only as worded there.
 - Certifications: SOC 2, ISO 27001, HIPAA, GDPR/TCPA compliance, "encrypted at rest".
 - "Your data stays in India" (only the live voice pipeline is in Mumbai).
 - **Which companies make Telleo's voices** (owner, 2026-10-28). Speak of voices by name, gender and language;
@@ -249,7 +256,7 @@ All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) �
     see every call in the dashboard. **Plans are Evalezy's** (owner, 2026-11-20), kept in the platform
     database (`product.telleo`) and shown live on the pricing page; never hard-code their prices.
   - **API:** calls from the customer's own software with an API key (section 10). **API pricing is section 7:**
-    ₹5,000 one-time setup, then ₹3.99 a minute (Enterprise ₹3.49). There is no self-serve "Buy" for the API;
+    ₹10,000 a year with one AI calling agent, then ₹4 a minute (Enterprise custom). There is no self-serve "Buy" for the API;
     the site offers the free trial and "talk to sales about setup".
 - "Buy" on the site signs the visitor up and opens that plan's checkout; such an account gets no free trial.
 
@@ -299,4 +306,16 @@ All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) �
 - Shown in the visitor's browser **from 23 Dec to 6 Jan** (owner: "turned on from today", 2026-12-23); hidden
   automatically from 7 Jan with no redeploy. Preview with `?festive=1`, hide with `?festive=0`.
 - Holiday copy may only say Telleo calls new leads **within your calling hours** (calling hours are enforced, §1).
+
+## 17. Anonymous university case study (added 2026-12-23, owner's request)
+
+- Owner-reported, 23 Dec 2026: one university client has made **~1.5 lakh AI calls over a few weeks**, with
+  **more calls on the way**. Say "1.5 lakh+ calls in a few weeks" (never "in 4–5 days") and "more on the way".
+  **Never publish how many calls are scheduled** (owner, 23 Dec 2026: they keep scheduling more). The numbers live only in `src/content/proof.ts`: update them there as the campaign grows.
+- **Anonymous until the university gives written permission:** "a university in India" / "one university". Never
+  its name, logo, city or state, and never say it asked to stay anonymous or that it gives references.
+- Only the volume is claimed. No conversion, admission or cost-saving results until we have them from the
+  university in writing. Do not tie this campaign to the call-quality report (§13) or the real recordings (§14).
+- Used on: `/customers/university-admissions/`, the home page proof strip and hero stats, and the education
+  industry page.
 

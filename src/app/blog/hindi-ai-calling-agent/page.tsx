@@ -42,7 +42,7 @@ export default function Page() {
         "A Hindi AI calling agent phones your leads, talks in everyday Hindi or Hinglish, asks your questions and books the next step.",
         "Judge it on real phone calls. This page has three real recordings, with personal details beeped out.",
         "Good phone Hindi means verbs that match the voice, “आप” throughout, and English words like fees and demo left in English.",
-        "Telleo's API costs ₹3.99 a minute after a one-time ₹5,000 setup fee, excluding GST, with phone lines included.",
+        "Telleo costs ₹4 a minute on a ₹10,000-a-year API plan that includes one AI calling agent, excluding GST, with calls on our phone lines.",
       ]}
       toc={[
         { id: "what", label: "What it is" },
@@ -55,7 +55,7 @@ export default function Page() {
       ]}
       faqs={[
         { q: "Can AI make phone calls in Hindi?", a: "Yes. A Hindi AI calling agent listens, understands and replies in Hindi on a normal phone call. You can hear three real Telleo calls on this page, including one where the caller asks to switch from English to Hindi and the agent does." },
-        { q: "How much does a Hindi AI calling agent cost?", a: "Telleo's API is ₹3.99 a minute, billed in 30-second pulses, after a one-time ₹5,000 setup fee. Enterprise volumes pay ₹3.49 a minute. Prices exclude 18% GST and are for standard voices. Phone lines are included." },
+        { q: "How much does a Hindi AI calling agent cost?", a: "Telleo's API plan is ₹10,000 a year, including one AI calling agent, then ₹4 a minute, billed in 30-second pulses. Enterprise volumes get custom pricing. Prices exclude 18% GST and are for standard voices. Calls run on our phone lines; a virtual number is ₹250 a month." },
         { q: "Does it understand Hinglish?", a: "Yes. Most business calls in India mix Hindi and English, so Telleo has a Hinglish option as well as Hindi and English. Test it with your own product names, because those are the words any system is most likely to get wrong." },
         { q: "Which other Indian languages does Telleo speak?", a: "Besides Hindi, English and Hinglish, Telleo speaks Tamil, Telugu, Marathi, Bengali, Gujarati, Kannada, Malayalam, Punjabi and Odia." },
         { q: "Can I try a Hindi AI call for free?", a: "Yes. Open telleo.ai/try-ai-call/, type your institute's name, pick Hindi and call the number shown. Telleo also has a 7-day free trial with 50 credits, about 10 minutes of AI calling." },
@@ -110,15 +110,15 @@ export default function Page() {
 
       <h2 id="cost">What does Hindi AI calling cost?</h2>
       <p>
-        Telleo&apos;s API is ₹3.99 a minute after a one-time ₹5,000 setup fee, billed in 30-second pulses. Here is the calling cost for conversations that last exactly 90 seconds:
+        Telleo&apos;s API plan is ₹10,000 a year with one AI calling agent, then ₹4 a minute, billed in 30-second pulses. Here is the calling cost for conversations that last exactly 90 seconds:
       </p>
       <Table
-        caption="Calling charges only, at ₹3.99 a minute. Excludes the ₹5,000 setup fee, 18% GST and DLT registration."
+        caption="Calling charges only, at ₹4 a minute. Excludes the ₹10,000 yearly plan, 18% GST and DLT registration."
         head={["Connected calls", "Minutes", "Cost"]}
         rows={[
-          ["100", "150", "₹598.50"],
-          ["1,000", "1,500", "₹5,985"],
-          ["5,000", "7,500", "₹29,925"],
+          ["100", "150", "₹600"],
+          ["1,000", "1,500", "₹6,000"],
+          ["5,000", "7,500", "₹30,000"],
         ]}
       />
       <p>Yearly Dashboard plans are on the <Link href="/pricing/">pricing page</Link>. To compare vendors, use our <Link href="/blog/ai-calling-cost-india/">AI calling cost guide</Link> and the <Link href="/blog/best-ai-calling-agents-india/">11 India-built AI calling agents we scored</Link>.</p>

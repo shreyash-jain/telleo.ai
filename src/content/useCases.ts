@@ -826,7 +826,7 @@ export const USE_CASES: UseCase[] = [
       },
       {
         q: "What does it cost to call an old list?",
-        a: "Billing is in 30-second pulses at ₹3.99 a minute, so a 20-second call costs about ₹2. Unanswered calls cost nothing, there is no monthly minimum, and the API has a one-time ₹5,000 setup fee. Prices exclude 18% GST; see the pricing page.",
+        a: "Billing is in 30-second pulses at ₹4 a minute, so a 20-second call costs ₹2. Unanswered calls cost nothing, there is no monthly minimum, and the API plan is ₹10,000 a year with one AI calling agent. Prices exclude 18% GST; see the pricing page.",
       },
     ],
   },

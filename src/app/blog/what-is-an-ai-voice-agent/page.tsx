@@ -244,7 +244,7 @@ export default function Page() {
           You write the questions every call must answer and your own outcome list in a no-code builder. After each call Telleo records the outcome, a summary, the answers and a 1–10 lead rating, then acts on it: <strong>books the meeting</strong> on your booking page when a time was agreed, <strong>transfers hot leads live</strong> to your team, sends approved WhatsApp templates or email, retries unanswered workflow calls, and passes everything to your systems through webhooks and a REST API. Every AI call gets a transcript and a green, amber or red health check. Phone lines are included.
         </p>
         <p>
-          API calling is ₹3.99 a minute after a one-time ₹5,000 setup fee (₹3.49 on Enterprise), with no monthly minimum, excluding GST; see <Link href="/pricing/">pricing</Link>, <Link href="/how-it-works/">how it works</Link>, <Link href="/use-cases/">use cases</Link> and <Link href="/industries/">industries</Link>. The quickest test is a real call: dial <strong>+91 80356 14126</strong> and talk to an agent.
+          API calling is ₹4 a minute on a ₹10,000-a-year plan that includes one AI calling agent, with no monthly minimum, excluding GST; see <Link href="/pricing/">pricing</Link>, <Link href="/how-it-works/">how it works</Link>, <Link href="/use-cases/">use cases</Link> and <Link href="/industries/">industries</Link>. The quickest test is a real call: dial <strong>+91 80356 14126</strong> and talk to an agent.
         </p>
       </WhereTelleoFits>
 

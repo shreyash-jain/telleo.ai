@@ -8,7 +8,7 @@ export default function Page() {
     <BlogShell
       slug="ai-calling-cost-india"
       takeaways={[
-        "India-priced AI calling on the public pages we checked lists at ₹3.49 to ₹6 a minute; US developer platforms quote in dollars and bill each component separately.",
+        "India-priced AI calling on the public pages we checked lists at ₹4 to ₹6 a minute; US developer platforms quote in dollars and bill each component separately.",
         "The per-minute rate is only part of the bill: minimums, billing pulses, retries, phone numbers, concurrency, WhatsApp fees and DLT registration all add up.",
         "“Unlimited” plans are capped by concurrency and calling hours, so work out the most minutes you could actually use before comparing.",
         "Compare quotes on cost per connected conversation and per qualified lead, using your own call profile, not the headline rate.",
@@ -23,7 +23,7 @@ export default function Page() {
       faqs={[
         {
           q: "What does AI calling cost per minute in India?",
-          a: "On public pages checked on 25 September 2026, India-priced rates ranged from ₹3.49 to ₹6 a minute as listed (Telleo ₹3.99 excluding GST after a one-time ₹5,000 setup fee, ₹3.49 on Enterprise; Ringg ₹6 per connected minute, with tax treatment not stated). Setup fees, monthly minimums, phone numbers and billing units change the real figure, so model your own call profile.",
+          a: "On public pages checked on 25 September 2026, India-priced rates ranged from ₹4 to ₹6 a minute as listed (Telleo ₹4 excluding GST at its current price, on a ₹10,000-a-year API plan; Ringg ₹6 per connected minute, with tax treatment not stated). Setup fees, monthly minimums, phone numbers and billing units change the real figure, so model your own call profile.",
         },
         {
           q: "Are unanswered calls charged?",
@@ -67,7 +67,7 @@ export default function Page() {
           [
             "Per minute with a minimum, setup or platform fee",
             "A per-minute rate, plus a monthly minimum, a one-time setup fee or a platform fee.",
-            "Telleo: ₹3.99 a minute after a one-time ₹5,000 setup fee, with no monthly minimum; ₹3.49 a minute on Enterprise. Vapi: $0.05 a minute hosting fee plus model costs; its Pro package has a $999 monthly minimum.",
+            "Telleo: ₹4 a minute on a ₹10,000-a-year API plan that includes one AI calling agent, with no monthly minimum; custom pricing on Enterprise. Vapi: $0.05 a minute hosting fee plus model costs; its Pro package has a $999 monthly minimum.",
             "Whether unused minimum is lost at month end, and what the platform fee includes.",
           ],
           [
@@ -128,11 +128,11 @@ export default function Page() {
         A pulse is the smallest unit you are billed for. Take one call that lasts 2 minutes 5 seconds:
       </p>
       <Table
-        head={["Billing unit", "Minutes billed", "At ₹3.99 a minute"]}
+        head={["Billing unit", "Minutes billed", "At ₹4 a minute"]}
         rows={[
-          ["Per second", "2.08", "₹8.31"],
-          ["30-second pulse", "2.5", "₹9.98"],
-          ["Per minute, rounded up", "3", "₹11.97"],
+          ["Per second", "2.08", "₹8.33"],
+          ["30-second pulse", "2.5", "₹10.00"],
+          ["Per minute, rounded up", "3", "₹12.00"],
         ]}
       />
       <p>
@@ -167,13 +167,13 @@ export default function Page() {
       <Table
         head={["Line", "Arithmetic", "Amount"]}
         rows={[
-          ["Calling minutes", "3,300 × ₹3.99", "₹13,167.00"],
-          ["GST at 18%", "₹13,167 × 0.18", "₹2,370.06"],
-          ["Total for the month", "", "₹15,537.06"],
+          ["Calling minutes", "3,300 × ₹4", "₹13,200.00"],
+          ["GST at 18%", "₹13,200 × 0.18", "₹2,376.00"],
+          ["Total for the month", "", "₹15,576.00"],
         ]}
       />
       <p>
-        That is <strong>₹13.17 per lead reached</strong> before GST (₹13,167 ÷ 1,000). The one-time ₹5,000 setup fee is added in the first month only, and DLT registration is on top, once a year. If you are comparing with a per-second vendor, use the actual talk time instead: 1,000 calls of 160 seconds plus 300 calls of about 15 seconds is roughly 2,742 minutes, so 30-second rounding adds about 20% here.
+        That is <strong>₹13.20 per lead reached</strong> before GST (₹13,200 ÷ 1,000). The ₹10,000 API plan is paid once a year, and DLT registration is on top, once a year. If you are comparing with a per-second vendor, use the actual talk time instead: 1,000 calls of 160 seconds plus 300 calls of about 15 seconds is roughly 2,742 minutes, so 30-second rounding adds about 20% here.
       </p>
       <h3>Example B: a seasonal year</h3>
       <p>
@@ -182,14 +182,14 @@ export default function Page() {
       <Table
         head={["Line", "Arithmetic", "Amount"]}
         rows={[
-          ["One-time setup", "", "₹5,000"],
-          ["Busy months", "4 × 3,300 minutes × ₹3.99", "₹52,668"],
-          ["Quiet months", "8 × 300 minutes × ₹3.99", "₹9,576"],
-          ["First year, before GST", "", "₹67,244"],
+          ["API plan (a year)", "", "₹10,000"],
+          ["Busy months", "4 × 3,300 minutes × ₹4", "₹52,800"],
+          ["Quiet months", "8 × 300 minutes × ₹4", "₹9,600"],
+          ["The year, before GST", "", "₹72,400"],
         ]}
       />
       <p>
-        With no monthly minimum, a quiet month costs only the minutes used: ₹1,197 here. The setup fee does not repeat, so the same calling pattern costs ₹62,244 in the second year. On a plan with a monthly minimum, each quiet month would cost the minimum instead, so price your quiet months on every quote. Details are on the <Link href="/pricing/">pricing page</Link>.
+        With no monthly minimum, a quiet month costs only the minutes used: ₹1,200 here. The plan fee is the same ₹10,000 whatever the month brings. On a plan with a monthly minimum, each quiet month would cost the minimum instead, so price your quiet months on every quote. Details are on the <Link href="/pricing/">pricing page</Link>.
       </p>
 
       <h2 id="compare-quotes">How to compare two quotes</h2>
@@ -205,10 +205,10 @@ export default function Page() {
 
       <WhereTelleoFits>
         <p>
-          Telleo prices in rupees. API calling has a one-time <strong>₹5,000 setup fee</strong>, then you pay as you go at <strong>₹3.99 a minute</strong>, billed in 30-second pulses. There is no monthly minimum, and unanswered calls cost nothing. Higher volumes get <strong>₹3.49 a minute</strong> on Enterprise. All prices exclude 18% GST.
+          Telleo prices in rupees. The API plan is <strong>₹10,000 a year</strong> (API setup and one AI calling agent), then <strong>₹4 a minute</strong> from prepaid credits, billed in 30-second pulses. There is no monthly minimum, and unanswered calls cost nothing. Higher volumes get custom pricing on Enterprise. All prices exclude 18% GST.
         </p>
         <p>
-          Phone lines are included, analysis of every AI call is included at no extra charge, and calls stop when your balance runs out, so a bill cannot run away overnight. Details are on the <Link href="/pricing/">pricing page</Link>.
+          Calls run on our phone lines (a virtual number is ₹250 a month), analysis of every AI call is included at no extra charge, and calls stop when your balance runs out, so a bill cannot run away overnight. Details are on the <Link href="/pricing/">pricing page</Link>.
         </p>
       </WhereTelleoFits>
 
