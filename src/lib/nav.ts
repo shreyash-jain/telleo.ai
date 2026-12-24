@@ -42,6 +42,7 @@ export const COMPARE_NAV = [
 ] as const;
 
 export const RESOURCE_NAV = [
+  { href: "/customers/university-admissions/", label: "Customer story: 1.5 lakh+ calls" },
   { href: "/try-ai-call/", label: "Try a live AI call" },
   { href: "/call-recordings/", label: "Real call recordings" },
   { href: "/engine-v2/", label: "What's new: Engine v2" },
