@@ -151,17 +151,14 @@ CSV/Excel import, manual entry. Round-robin assignment to reps; de-duplication b
 
 All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) ₹5,900/year at actuals.
 
-- **Dashboard plans** (Evalezy's plans, read live from `product.telleo`; never hard-code beyond brochures):
-  as of 2026-11-30 Starter ₹5,000/year (100 credits, 1 user) and Team ₹20,000/year (2,000 credits, 15 users);
-  extra credits ₹1 each.
-- **API plan ("Telleo AI Caller, standalone API integration"):** **₹10,000 a year** = ₹5,000 API setup &
-  integration + ₹5,000 for one AI calling agent set up. Then AI calling **₹4 a minute** from **prepaid credits**,
+- **One price for Dashboard and API** (owner, 2026-12-24): **₹10,000 a year** = ₹5,000 setup (dashboard
+  onboarding, or API setup & integration) + ₹5,000 for one AI calling agent set up. Then AI calling **₹4 a minute** from **prepaid credits**,
   billed in 30-second pulses, no monthly minimum. Virtual number **₹250/month** per number. More agents, custom
   workflows or development are scoped separately. Setup covers API keys, signed webhooks and the free test mode.
 - **Enterprise:** **custom pricing** (no published rate); high volume, multiple teams, dedicated line; talk to us.
 - **Full CRM:** point to **VoomSales** (voomsales.com, §15). The proposal's VoomSales CRM + Telleo bundle
   (₹35,000/year) is **not** shown on telleo.ai (owner, 2026-12-24): link to voomsales.com, no price.
-- **Retired, never quote again:** API ₹5,000 one-time setup, ₹3.99/min, Enterprise ₹3.49/min (until 2026-12-24);
+- **Retired, never quote again:** Dashboard Starter ₹5,000/yr and Team ₹20,000/yr (until 2026-12-24); API ₹5,000 one-time setup, ₹3.99/min, Enterprise ₹3.49/min (until 2026-12-24);
   Starter ₹3,499/mo, Pro ₹6,999/mo, Pro + CRM ₹8,999/mo, Annual ₹29,999/yr, monthly minimums, "CRM included on Annual".
 - Proposal items not on the site: manual (human) calling ₹1/min, MCP connector ₹7,000, extra voice profile ₹5,000,
   dedicated engineering ₹20,000/year. Quote them in proposals, not on telleo.ai, unless the owner says so.
@@ -258,7 +255,7 @@ All prices exclude 18% GST. DLT / PE registration (Indian telecom regulation) �
   - **API:** calls from the customer's own software with an API key (section 10). **API pricing is section 7:**
     ₹10,000 a year with one AI calling agent, then ₹4 a minute (Enterprise custom). There is no self-serve "Buy" for the API;
     the site offers the free trial and "talk to sales about setup".
-- "Buy" on the site signs the visitor up and opens that plan's checkout; such an account gets no free trial.
+- The site has no "Buy" button for now: plans are sales-led (talk to sales) or start on the free trial (2026-12-24).
 
 ## 13. Call-quality report with our own data (added 2026-12-10, owner's request)
 

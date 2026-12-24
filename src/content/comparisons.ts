@@ -357,7 +357,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Entry price",
         telleo:
-          "API: ₹10,000 a year with one AI calling agent, then ₹4/min from prepaid credits, no monthly minimum; Enterprise custom pricing. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
+          "Dashboard or API: ₹10,000 a year with one AI calling agent, then ₹4/min from prepaid credits, no monthly minimum; Enterprise custom pricing. 7-day free trial with 50 credits. Prices exclude 18% GST.",
         other:
           "Free credits on sign-up. Phone number ₹499 per month. Advanced analytics ₹2 per call. Their page notes final amounts may vary with exchange rates and taxes.",
       },
@@ -564,7 +564,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Entry price",
         telleo:
-          "API: ₹10,000 a year with one AI calling agent, then ₹4/min from prepaid credits, no monthly minimum; Enterprise custom pricing. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits. Prices exclude 18% GST.",
+          "Dashboard or API: ₹10,000 a year with one AI calling agent, then ₹4/min from prepaid credits, no monthly minimum; Enterprise custom pricing. 7-day free trial with 50 credits. Prices exclude 18% GST.",
         other:
           "₹599 for a 7-day trial with 500 credits. Developer ₹15,000/month with 2,500 minutes. Unlimited Solo ₹19,999/month, Team ₹39,999/month, Business ₹79,999/month. Concurrency 2, 2, 6 and 15 calls respectively.",
       },
@@ -763,7 +763,7 @@ export const COMPARISONS: Comparison[] = [
       {
         dimension: "Entry cost",
         telleo:
-          "₹10,000 a year for the API plan with one AI calling agent, then prepaid credits with no monthly minimum. Dashboard plans start at ₹5,000/year. 7-day free trial with 50 credits.",
+          "₹10,000 a year (Dashboard or API) with one AI calling agent, then prepaid credits with no monthly minimum. 7-day free trial with 50 credits.",
         other:
           "Vapi: $0 to start with $5 free credits; support packages from $29/month. Retell: $10 free credits and 20 free concurrent calls. Pipecat and LiveKit Agents: free and open source.",
       },

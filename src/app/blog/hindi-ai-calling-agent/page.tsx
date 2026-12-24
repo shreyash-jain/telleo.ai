@@ -121,7 +121,7 @@ export default function Page() {
           ["5,000", "7,500", "₹30,000"],
         ]}
       />
-      <p>Yearly Dashboard plans are on the <Link href="/pricing/">pricing page</Link>. To compare vendors, use our <Link href="/blog/ai-calling-cost-india/">AI calling cost guide</Link> and the <Link href="/blog/best-ai-calling-agents-india/">11 India-built AI calling agents we scored</Link>.</p>
+      <p>Plans (₹10,000 a year, Dashboard or API, then ₹4 a minute) are on the <Link href="/pricing/">pricing page</Link>. To compare vendors, use our <Link href="/blog/ai-calling-cost-india/">AI calling cost guide</Link> and the <Link href="/blog/best-ai-calling-agents-india/">11 India-built AI calling agents we scored</Link>.</p>
 
       <h2 id="setup">How to set up a Hindi calling agent</h2>
       <Steps

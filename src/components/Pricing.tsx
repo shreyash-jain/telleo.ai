@@ -1,23 +1,15 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { API_PLANS, FREE_TRIAL, PRICING_NOTES, TRACKS, type Plan, type Track } from "@/content/pricing";
-import { dashboardPlans, fetchTelleoOffer, planMonths, type OfferPlan, type ProductOffer } from "@/lib/productOffer";
+import { FREE_TRIAL, PRICING_NOTES, TRACK_PLANS, TRACKS, type Plan, type Track } from "@/content/pricing";
 import { bookHref, signupHref } from "@/lib/site";
 import { Check } from "./ui";
 
-/** One minute of AI calling is 5 credits (the 50-credit trial is 10 minutes). */
-const CREDITS_PER_MINUTE = 5;
-
-const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;
-
 /**
- * The plans, Dashboard or API only (a toggle). Dashboard plans are read live from the platform
- * (Evalezy's plans, lib/productOffer.ts); API plans are the published list (content/pricing.ts).
- * Every plan starts with the free trial; a plan can also be bought straight away, which signs up and
- * opens that plan's checkout in the app.
+ * The plans, Dashboard or API only (a toggle), at the same published price (content/pricing.ts).
+ * Every plan starts with the free trial.
  */
 export function PricingCards({ showNotes = true }: { showNotes?: boolean }) {
   const [track, setTrack] = useState<Track>("dashboard");
@@ -48,30 +40,24 @@ export function PricingCards({ showNotes = true }: { showNotes?: boolean }) {
         </p>
       </div>
 
-      {track === "dashboard" ? (
-        <DashboardPlans />
-      ) : (
-        <>
-          <div className="mx-auto mt-10 grid max-w-3xl gap-5 md:grid-cols-2">
-            {API_PLANS.map((p) => (
-              <PlanCard key={p.key} plan={p} />
-            ))}
-          </div>
-          {showNotes && (
-            <ul className="mx-auto mt-6 grid max-w-4xl gap-x-8 gap-y-1.5 text-xs text-slate-500 md:grid-cols-2">
-              {PRICING_NOTES.map((n) => (
-                <li key={n} className="flex gap-2"><span aria-hidden>•</span>{n}</li>
-              ))}
-            </ul>
-          )}
-        </>
+      <div className="mx-auto mt-10 grid max-w-3xl gap-5 md:grid-cols-2">
+        {TRACK_PLANS[track].map((p) => (
+          <PlanCard key={p.key} plan={p} track={track} />
+        ))}
+      </div>
+      {showNotes && (
+        <ul className="mx-auto mt-6 grid max-w-4xl gap-x-8 gap-y-1.5 text-xs text-slate-500 md:grid-cols-2">
+          {PRICING_NOTES.map((n) => (
+            <li key={n} className="flex gap-2"><span aria-hidden>•</span>{n}</li>
+          ))}
+        </ul>
       )}
     </div>
   );
 }
 
-/** An API plan from the published list. */
-function PlanCard({ plan: p }: { plan: Plan }) {
+/** A plan from the published list. */
+function PlanCard({ plan: p, track }: { plan: Plan; track: Track }) {
   const dark = !!p.highlight;
   return (
     <div
@@ -102,10 +88,10 @@ function PlanCard({ plan: p }: { plan: Plan }) {
         ))}
       </ul>
       {p.buyKey ? (
-        <PlanButtons track="api" planKey={p.key} buyKey={p.buyKey} name={p.name} dark={dark} />
-      ) : p.key === "api" ? (
+        <PlanButtons track={track} planKey={p.key} buyKey={p.buyKey} name={p.name} dark={dark} />
+      ) : p.key !== "enterprise" ? (
         <div className="mt-6 flex flex-col gap-2">
-          <a href={signupHref({ mode: "api" })} className={`btn w-full ${dark ? "btn-primary" : "btn-outline"}`} data-track="pricing_trial" data-track-label={p.key}>
+          <a href={signupHref({ mode: track })} className={`btn w-full ${dark ? "btn-primary" : "btn-outline"}`} data-track="pricing_trial" data-track-label={p.key}>
             Start free trial <ArrowRight className="h-4 w-4" />
           </a>
           <Link
@@ -150,82 +136,6 @@ function PlanButtons({ track, planKey, buyKey, name, dark }: { track: Track; pla
       >
         Or buy {name} now
       </a>
-    </div>
-  );
-}
-
-/** The Dashboard plans, read live; while loading or if unreachable, the free trial alone. */
-function DashboardPlans() {
-  const [offer, setOffer] = useState<ProductOffer | null>(null);
-  const [failed, setFailed] = useState(false);
-  useEffect(() => {
-    let live = true;
-    fetchTelleoOffer()
-      .then((o) => live && setOffer(o))
-      .catch(() => live && setFailed(true));
-    return () => {
-      live = false;
-    };
-  }, []);
-
-  const plans = offer ? dashboardPlans(offer) : [];
-  if (!offer || plans.length === 0) {
-    return (
-      <div className="mx-auto mt-10 flex max-w-md flex-col items-center gap-4 rounded-3xl border border-line bg-white p-8 text-center">
-        <p className="text-lg font-extrabold text-ink">Dashboard</p>
-        <p className="text-sm text-slate-600">
-          {offer || failed
-            ? "Start on the free trial; you'll see the dashboard plans and prices in the app."
-            : "Loading the dashboard plans…"}
-        </p>
-        <a href={signupHref({ mode: "dashboard" })} className="btn btn-primary w-full" data-track="pricing_trial" data-track-label="dashboard">
-          Start free trial <ArrowRight className="h-4 w-4" />
-        </a>
-      </div>
-    );
-  }
-  return (
-    <>
-      <div className={`mx-auto mt-10 grid gap-5 ${plans.length === 1 ? "max-w-sm" : plans.length === 2 ? "max-w-3xl md:grid-cols-2" : "md:grid-cols-2 xl:grid-cols-3"}`}>
-        {plans.map((p) => (
-          <DashboardCard key={p.key} offer={offer} plan={p} />
-        ))}
-      </div>
-      <p className="mt-6 text-center text-xs text-slate-500">All prices exclude 18% GST.</p>
-    </>
-  );
-}
-
-function DashboardCard({ offer, plan: p }: { offer: ProductOffer; plan: OfferPlan }) {
-  const months = planMonths(offer, p);
-  const cadence = months === 1 ? "/month" : months === 12 ? "/year" : `/${months} months`;
-  const minutes = Math.round((p.credits ?? 0) / CREDITS_PER_MINUTE);
-  return (
-    <div className="relative flex flex-col rounded-3xl border border-line bg-white p-6">
-      <p className="text-lg font-extrabold text-ink">{p.name}</p>
-      <div className="mt-5 flex items-baseline gap-1.5">
-        <span className="h-display text-4xl">{inr(p.price_inr ?? 0)}</span>
-        <span className="text-sm text-slate-500">{cadence}</span>
-      </div>
-      <ul className="mt-5 flex-1 space-y-2.5 text-[0.93rem] text-slate-700">
-        <li className="flex gap-2.5">
-          <Check className="mt-0.5 !h-4 !w-4" />
-          {minutes > 0
-            ? `${(p.credits ?? 0).toLocaleString("en-IN")} AI credits, about ${minutes.toLocaleString("en-IN")} minutes of AI calling`
-            : "Pay per connected minute"}
-        </li>
-        {p.users != null && (
-          <li className="flex gap-2.5">
-            <Check className="mt-0.5 !h-4 !w-4" />
-            {p.users === 1 ? "1 user" : `Up to ${p.users.toLocaleString("en-IN")} users`}
-          </li>
-        )}
-        <li className="flex gap-2.5">
-          <Check className="mt-0.5 !h-4 !w-4" />
-          Telleo drafts your first agent; leads, calls and call logs in one place
-        </li>
-      </ul>
-      <PlanButtons track="dashboard" planKey={p.key} buyKey={p.key} name={p.name} dark={false} />
     </div>
   );
 }
