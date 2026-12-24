@@ -55,10 +55,10 @@ const INCLUDED: [string, boolean, string][] = [
 
 const FAQS = [
   { q: "Is there a free trial?", a: "Yes. Every sign-up starts with a 7-day free trial with 50 credits, about 10 minutes of AI calling, on the dashboard or the API. You don't pay to start." },
-  { q: "What is the difference between Dashboard and API pricing?", a: "Dashboard plans include the Telleo dashboard: Telleo drafts your first agent from a few questions, and you upload leads, call them and see every call there. Each plan comes with a set number of credits and users for a year. The API plan is for calling from your own CRM, ERP, app or website, through a REST API and signed webhooks: ₹10,000 a year, then ₹4 a minute from prepaid credits." },
+  { q: "What is the difference between Dashboard and API pricing?", a: "Only how you use Telleo; the price is the same. Both are ₹10,000 a year (setup and one AI calling agent), then ₹4 a minute from prepaid credits. On the Dashboard plan, Telleo drafts your first agent from a few questions, and you upload leads, call them and see every call there. The API plan is for calling from your own CRM, ERP, app or website, through a REST API and signed webhooks." },
   { q: "What does API calling cost per minute?", a: "₹4 a minute of connected conversation, from prepaid credits, with no monthly minimum. Enterprise volumes get custom pricing; talk to us." },
   { q: "How are minutes counted?", a: "In 30-second pulses of connected conversation: a 40-second call bills as one minute, a 20-second call as half a minute. Calls that aren't answered cost nothing. Workflow calls are retried after your gap; re-run a campaign to call its unanswered leads again." },
-  { q: "What does the ₹10,000 API plan cover?", a: "A year on the API: ₹5,000 for API setup and integration (API keys, signed webhooks and the free test mode) and ₹5,000 for one AI calling agent configured with you. More agents, custom workflows or development are scoped separately." },
+  { q: "What does the ₹10,000 plan cover?", a: "A year of Telleo, on the dashboard or the API: ₹5,000 for setup (dashboard onboarding, or API keys, signed webhooks and the free test mode) and ₹5,000 for one AI calling agent configured with you. More agents, custom workflows or development are scoped separately." },
   { q: "We need a full CRM, not just calling. What should we use?", a: "VoomSales (voomsales.com), our own sales CRM, built by the same team. It adds lead import and capture from ads and forms, pipelines, follow-ups, WhatsApp and email messaging, and Telleo AI calling in one place." },
   { q: "What else might we pay for?", a: "DLT registration, which Indian regulation requires for commercial calling (₹5,900 a year, at actuals); WhatsApp template messages, charged by Meta through your WhatsApp provider; analysis of your team's human calls, per minute of recording; and 18% GST." },
   { q: "Are prices inclusive of GST?", a: "No. All prices exclude 18% GST." },
@@ -72,7 +72,7 @@ export default function Page() {
       path="/pricing/"
       eyebrow="Pricing"
       h1="Pay for the minutes your agents talk. Nothing for the ones they don't."
-      lede="Telephony, speech, voices, transcripts and analysis of AI calls are all included. Pick a yearly Dashboard plan, or the API plan: ₹10,000 a year for the API and one AI calling agent, then ₹4 a minute from prepaid credits. Start with a 7-day free trial either way."
+      lede="Telephony, speech, voices, transcripts and analysis of AI calls are all included. Use it from the dashboard or through the API at the same price: ₹10,000 a year for setup and one AI calling agent, then ₹4 a minute from prepaid credits. Start with a 7-day free trial either way."
       faqs={FAQS}
       faqTitle="Pricing questions"
     >
@@ -90,8 +90,7 @@ export default function Page() {
             "@type": "OfferCatalog",
             name: "Telleo plans",
             itemListElement: [
-              { "@type": "Offer", name: "Dashboard Starter", price: "5000", priceCurrency: "INR", description: "Per year; 100 credits, 1 user; excludes GST" },
-              { "@type": "Offer", name: "Dashboard Team", price: "20000", priceCurrency: "INR", description: "Per year; 2,000 credits, up to 15 users; excludes GST" },
+              { "@type": "Offer", name: "Dashboard plan", price: "10000", priceCurrency: "INR", description: "Per year: setup and one AI calling agent; then ₹4 a minute from prepaid credits; excludes GST" },
               { "@type": "Offer", name: "API plan", price: "10000", priceCurrency: "INR", description: "Per year: API setup and one AI calling agent; then ₹4 per minute of AI calling from prepaid credits; excludes GST" },
             ],
           },
