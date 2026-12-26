@@ -48,7 +48,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ slug:
               <Breadcrumbs items={[{ label: "Industries", href: "/industries/" }, { label: ind.label }]} />
             </div>
             <p className="eyebrow eyebrow-dark mt-8"><Icon name={ind.icon} className="h-4 w-4" /> {ind.label}</p>
-            <h1 className="h-display mt-3 text-4xl md:text-[3.2rem]">{ind.h1}</h1>
+            <h1 className="h-display mt-3 text-[1.9rem] md:text-[2.5rem]">{ind.h1}</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-300">{ind.lede}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link href={bookHref()} className="btn btn-primary btn-lg" data-track="book_demo">Book a demo <ArrowRight className="h-4 w-4" /></Link>

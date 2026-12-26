@@ -46,7 +46,7 @@ export default function Page() {
       <div className="wrap pt-10 md:pt-14">
         <Breadcrumbs items={[{ label: "Research" }]} />
         <p className="eyebrow mt-8">Telleo Research</p>
-        <h1 className="h-display mt-3 max-w-3xl text-4xl text-ink md:text-[3.1rem]">Research on AI voice calling</h1>
+        <h1 className="h-display mt-3 max-w-3xl text-[1.9rem] text-ink md:text-[2.5rem]">Research on AI voice calling</h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
           Downloadable research for Indian sales, admissions and support teams: how AI calls really go, and how the
           platforms compare. Every report publishes its method, and the data is free to reuse under CC BY 4.0.

@@ -18,7 +18,7 @@ export default function Page() {
             <Breadcrumbs items={[{ label: "Book a demo" }]} />
           </div>
           <p className="eyebrow eyebrow-dark mt-8">Book a demo</p>
-          <h1 className="h-display mt-3 text-4xl md:text-[3.3rem]">Hear Telleo call you with your own script.</h1>
+          <h1 className="h-display mt-3 text-[1.9rem] md:text-[2.5rem]">Hear Telleo call you with your own script.</h1>
           <p className="mt-5 max-w-lg text-lg leading-relaxed text-slate-300">
             20 minutes with our team. Tell us who you call and why; we&apos;ll set up an agent around it, ring your phone, and walk you through the outcome, the transcript and the dashboard.
           </p>

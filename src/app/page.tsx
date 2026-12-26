@@ -118,7 +118,7 @@ export default function Home() {
               Telleo Engine v2 is live: faster, more natural calls
               <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
             </Link>
-            <h1 className="h-display text-[2.3rem] sm:mt-5 sm:text-5xl xl:text-[3.4rem]">
+            <h1 className="h-display text-[2rem] sm:mt-5 sm:text-[2.5rem] xl:text-[2.85rem]">
               AI agents that
               <br />
               <RotatingWords

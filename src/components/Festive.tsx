@@ -152,7 +152,7 @@ export function HolidayBand() {
           <p className="inline-flex items-center gap-2 rounded-full border border-amber/40 bg-amber/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber">
             Season&rsquo;s greetings from Telleo
           </p>
-          <h2 className="h-display mt-5 text-3xl md:text-[2.6rem] md:leading-tight">
+          <h2 className="h-display mt-5 text-3xl md:text-[2.1rem] md:leading-tight">
             Leads don&rsquo;t take a Christmas break.
             <br />
             <span className="text-brand">Neither does your AI agent.</span>

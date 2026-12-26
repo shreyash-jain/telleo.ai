@@ -73,7 +73,7 @@ export function ResearchShell({
       <article className="mx-auto max-w-4xl px-5 pt-10 sm:px-6 md:pt-14">
         <Breadcrumbs items={[{ label: "Research", href: "/research/" }, { label: title.split(":")[0] }]} />
         <p className="eyebrow mt-8">{eyebrow}</p>
-        <h1 className="h-display mt-3 text-3xl text-ink sm:text-4xl lg:text-[2.9rem]">{title}</h1>
+        <h1 className="h-display mt-3 text-[1.9rem] text-ink sm:text-[2.2rem] lg:text-[2.5rem]">{title}</h1>
         <p className="mt-5 text-lg leading-relaxed text-slate-700">{dek}</p>
         <p className="mt-5 text-sm text-slate-500">
           By the Telleo research team · Published <time dateTime={published}>{fmt(published)}</time> · Updated{" "}

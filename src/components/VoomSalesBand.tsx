@@ -67,7 +67,7 @@ export function VoomSalesBand({ placement = "home_crm_band" }: { placement?: str
       <div className="grid gap-12 lg:grid-cols-[1fr_1fr] lg:items-center">
         <div>
           <p className="eyebrow">Need the full CRM?</p>
-          <h2 id="voomsales-heading" className="h-display mt-3 text-3xl md:text-[2.4rem] md:leading-tight">
+          <h2 id="voomsales-heading" className="h-display mt-3 text-3xl md:text-[2.1rem] md:leading-tight">
             Telleo makes the calls. <span className="text-brand-700">VoomSales runs the pipeline.</span>
           </h2>
           <p className="mt-5 max-w-xl leading-relaxed text-slate-600">

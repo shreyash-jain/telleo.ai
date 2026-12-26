@@ -47,7 +47,7 @@ export default async function UseCasePage({ params }: { params: Promise<{ slug: 
           <div>
             <Breadcrumbs items={[{ label: "Use cases", href: "/use-cases/" }, { label: u.label }]} />
             <p className="eyebrow mt-8"><Icon name={u.icon} className="h-4 w-4" /> Use case</p>
-            <h1 className="h-display mt-3 text-4xl text-ink md:text-[3.2rem]">{u.h1}</h1>
+            <h1 className="h-display mt-3 text-[1.9rem] text-ink md:text-[2.5rem]">{u.h1}</h1>
             <p className="lede mt-5 max-w-2xl">{u.lede}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link href={bookHref()} className="btn btn-primary btn-lg" data-track="book_demo">Book a demo <ArrowRight className="h-4 w-4" /></Link>
