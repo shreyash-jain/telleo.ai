@@ -1,8 +1,6 @@
 import Link from "next/link";
 import {
-  ArrowRight, AudioLines, BadgeCheck, Bot, BrainCircuit, CalendarCheck, CircleGauge, FileSpreadsheet, Globe, Headphones,
-  Languages, Lock, Mail, MessageCircle, Mic, PhoneCall, PhoneForwarded, PhoneOutgoing, Repeat, ShieldCheck, Sparkles,
-  Timer, UserCheck, Users, Webhook, Workflow, X as XIcon, Zap,
+  ArrowRight, AudioLines, BadgeCheck, Bot, BrainCircuit, CalendarCheck, CircleGauge, FileSpreadsheet, Globe, Headphones, Languages, Lock, Mail, MessageCircle, Mic, PhoneCall, PhoneForwarded, PhoneOutgoing, Repeat, ShieldCheck, Sparkles, Timer, UserCheck, Users, Webhook, Workflow, Zap, X as XIcon,
 } from "lucide-react";
 import { HeroCallSlider } from "@/components/HeroCallSlider";
 import { UseCaseSlider } from "@/components/UseCaseSlider";
@@ -14,25 +12,21 @@ import { TryAiCallPromo } from "@/components/TryAiCallPromo";
 import { PricingCards } from "@/components/Pricing";
 import { DemoForm } from "@/components/DemoForm";
 import { Clients } from "@/components/Clients";
-import { ProofStrip } from "@/components/ProofStrip";
+import { Tabs } from "@/components/Tabs";
 import { HolidayBand } from "@/components/Festive";
 import { VoomSalesBand } from "@/components/VoomSalesBand";
-import { BuilderMock, HealthLog, IntelligenceCard, OutcomeFlow } from "@/components/Visuals";
-import { Check, CheckList, FaqList, Icon, SectionHeading } from "@/components/ui";
+import { BuilderMock, HealthLog, IntelligenceCard } from "@/components/Visuals";
+import { Check, FaqList, SectionHeading } from "@/components/ui";
 import { USE_CASES } from "@/content/useCases";
-import { INDUSTRIES } from "@/content/industries";
 import { POSTS, formatPostDate, postPath } from "@/content/posts";
-import { LandscapeMap, Legend } from "@/components/research/charts";
-import {
-  HOME_MAP_LABELS, LANDSCAPE_CSV, LANDSCAPE_SLUG, OTHERS, PHONE_MAP_LABELS, TELLEO, VENDORS, capCount, landscapeMapPoints,
-} from "@/content/research/landscape";
+import { CASE_PATH } from "@/content/proof";
 import { TEST_LINE, TEST_LINE_DISPLAY, bookHref } from "@/lib/site";
 
 const HBR = "https://hbr.org/2011/03/the-short-life-of-online-sales-leads";
 
 const STATS = [
   { v: "~60 s", l: "from lead arriving to first call" },
-  { v: "1.5 lakh+", l: "AI calls in weeks for one university" },
+  { v: "1.5 lakh+", l: "AI calls in weeks for one university", href: CASE_PATH },
   { v: "12", l: "languages: Hindi, English, Hinglish + 9 regional" },
   { v: "₹4", l: "a minute of AI calling, prepaid credits" },
   { v: "100%", l: "of AI calls transcribed, analysed and graded" },
@@ -162,65 +156,47 @@ export default function Home() {
               <div key={s.l} className="bg-ink px-5 py-5 last:col-span-2 md:last:col-span-1">
                 <dt className="sr-only">{s.l}</dt>
                 <dd className="h-display text-3xl text-white">{s.v}</dd>
-                <dd className="mt-1 text-sm text-slate-400">{s.l}</dd>
+                <dd className="mt-1 text-sm text-slate-400">
+                  {s.href ? (
+                    <Link href={s.href} className="underline decoration-slate-600 underline-offset-4 hover:text-brand-300" data-track="proof_stat">
+                      {s.l} →
+                    </Link>
+                  ) : (
+                    s.l
+                  )}
+                </dd>
               </div>
             ))}
           </dl>
         </div>
       </section>
 
-      <ProofStrip />
-
       <Clients />
 
       <HolidayBand />
 
-      {/* ───────────── Industries strip ───────────── */}
-      <section className="border-b border-line bg-white">
-        <div className="wrap flex flex-col gap-4 py-7 md:flex-row md:items-center">
-          <p className="shrink-0 text-sm font-semibold text-slate-500">Built for teams that live on the phone</p>
-          <ul className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 md:flex-wrap">
-            {INDUSTRIES.map((i) => (
-              <li key={i.slug} className="shrink-0">
-                <Link href={`/industries/${i.slug}/`} className="chip hover:border-brand hover:text-ink">
-                  <Icon name={i.icon} className="h-4 w-4 text-brand-700" /> {i.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      {/* ───────────── Real recorded calls ───────────── */}
+      {/* ───────────── Hear the calls: real recordings + scripted samples ───────────── */}
       <section id="real-calls" className="scroll-mt-20 border-b border-line bg-white">
+        <span id="sample-calls" className="block scroll-mt-20" aria-hidden />
         <div className="wrap py-20 md:py-28">
           <SectionHeading
-            eyebrow="Real call recordings"
-            title="Real calls. Real callers. Hindi, Hinglish and English."
-            lede="Recorded Telleo calls with people who enquired: objections, a mid-call switch from English to Hindi, and a booked next step every time. Personal details are beeped out."
+            eyebrow="Hear the calls"
+            title="Real calls with real callers, in Hindi, Hinglish and English."
+            lede="Recorded Telleo calls with people who enquired, with personal details beeped out. Or pick a scripted sample for your kind of call."
           />
-          <div className="mt-10">
-            <RealCalls compact />
-          </div>
+          <Tabs
+            className="mt-8"
+            label="Which calls to hear"
+            tabs={[
+              { key: "real", label: "Real recordings", content: <RealCalls compact /> },
+              { key: "samples", label: "Scripted samples by use case", content: <SampleCalls /> },
+            ]}
+          />
         </div>
       </section>
 
       {/* ───────────── Try a live AI call (/try-ai-call/) ───────────── */}
       <TryAiCallPromo />
-
-      {/* ───────────── Sample calls ───────────── */}
-      <section id="sample-calls" className="scroll-mt-20 border-b border-line bg-paper">
-        <div className="wrap py-20 md:py-28">
-          <SectionHeading
-            eyebrow="Sample calls"
-            title="Hear Telleo on your kind of call."
-            lede="Four everyday scripted calls, each in English, Hinglish and Bengali, voiced by Telleo’s own voices. Pick one and follow the transcript as it plays."
-          />
-          <div className="mt-10">
-            <SampleCalls />
-          </div>
-        </div>
-      </section>
 
       {/* ───────────── The problem ───────────── */}
       <section className="wrap py-20 md:py-28">
@@ -292,7 +268,16 @@ export default function Home() {
               </li>
             ))}
           </ol>
-          <div className="mt-12 grid gap-8 lg:grid-cols-2 lg:items-center">
+          <Tabs
+            className="mt-12"
+            center
+            label="Inside Telleo"
+            tabs={[
+              {
+                key: "build",
+                label: "Build the agent",
+                content: (
+          <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
             <BuilderMock />
             <div>
               <h3 className="text-2xl font-extrabold tracking-tight text-ink">Your script, your outcomes, your rules.</h3>
@@ -307,6 +292,30 @@ export default function Home() {
               </div>
             </div>
           </div>
+                ),
+              },
+              {
+                key: "see",
+                label: "See every call",
+                content: (
+                  <div className="grid gap-8 lg:grid-cols-2">
+                    <div>
+                      <IntelligenceCard />
+                      <p className="mt-5 text-slate-600">
+                        <strong className="text-ink">Call intelligence.</strong> Summary, objections, sentiment, talk ratio, rep score and a coaching tip, for AI calls (free) and your team&apos;s calls (per minute). <Link href="/call-intelligence/" className="font-semibold text-brand-700 underline underline-offset-4">More</Link>
+                      </p>
+                    </div>
+                    <div>
+                      <HealthLog />
+                      <p className="mt-5 text-slate-600">
+                        <strong className="text-ink">Call health.</strong> A green, amber or red verdict on every AI call with the reason, so a bad call stands out in the call log. <Link href="/call-quality-monitoring/" className="font-semibold text-brand-700 underline underline-offset-4">More</Link>
+                      </p>
+                    </div>
+                  </div>
+                ),
+              },
+            ]}
+          />
         </div>
       </section>
 
@@ -357,88 +366,6 @@ export default function Home() {
                 <p className="mt-4 rounded-lg bg-white/[0.05] px-3 py-2 text-[0.8rem] font-semibold text-brand-300">{h.ex}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ───────────── Engine v2 ───────────── */}
-      <section className="wrap pt-20 md:pt-28">
-        <Link href="/engine-v2/" className="group grid items-center gap-8 overflow-hidden rounded-[2rem] border border-brand-200 bg-brand-50 p-8 md:grid-cols-[1.3fr_1fr] md:p-12" data-track="v2_band">
-          <div>
-            <p className="eyebrow">New · October 2026</p>
-            <h2 className="h-section mt-3 text-ink">Telleo Engine v2 is live.</h2>
-            <p className="mt-4 max-w-xl text-lg leading-relaxed text-slate-700">
-              Over 150 changes from listening to real calls: it talks through “haan”, never starts over a caller, answers
-              a question that cuts in, replies faster, and keeps the call going if a vendor stalls.
-            </p>
-            <span className="mt-6 inline-flex items-center gap-1 font-bold text-brand-800">See what&apos;s new <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" /></span>
-          </div>
-          <ul className="grid grid-cols-2 gap-3 text-sm">
-            {["Natural turn-taking", "~0.3 s faster replies", "Vendor failover in ~3 s", "Says it once", "Hindi that listens", "30-second billing"].map((x) => (
-              <li key={x} className="rounded-xl bg-white px-4 py-3 font-semibold text-ink ring-1 ring-brand-200">{x}</li>
-            ))}
-          </ul>
-        </Link>
-      </section>
-
-      {/* ───────────── After the call ───────────── */}
-      <section className="wrap py-20 md:py-28">
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
-          <div>
-            <SectionHeading
-              eyebrow="After the call"
-              title="Every call ends with a next step, not a note."
-              lede="When the caller hangs up, Telleo reads the whole conversation and picks the outcome from your own list, with a summary, a lead score from 1 to 10 and the answers it heard. Then your rules run."
-            />
-            <div className="mt-8">
-              <CheckList
-                items={[
-                  "Hot leads assigned to a rep, or transferred live while the caller is still on the line.",
-                  "Meetings booked on your booking page when a day and time were agreed.",
-                  "WhatsApp and email sent only when the caller said yes, tracked for delivery and never sent twice.",
-                  "Unanswered workflow calls retried after a gap you set; a “not interested” stops that lead's retries.",
-                  "A call where nobody really spoke is marked Incomplete, never Not interested.",
-                ]}
-              />
-            </div>
-            <Link href="/automations/" className="btn btn-dark mt-8">See automations <ArrowRight className="h-4 w-4" /></Link>
-          </div>
-          <OutcomeFlow />
-        </div>
-      </section>
-
-      {/* ───────────── Intelligence + health ───────────── */}
-      <section className="border-y border-line bg-paper">
-        <div className="wrap py-20 md:py-28">
-          <SectionHeading
-            center
-            eyebrow="See every call"
-            title="Know what happened on every call. Including your team's."
-            lede="Call intelligence analyses AI calls for free and your human calls for a small per-minute fee. Call health grades every AI call green, amber or red, so a bad call stands out in the call log."
-          />
-          <div className="mt-14 grid gap-8 lg:grid-cols-2">
-            <div>
-              <IntelligenceCard />
-              <div className="mt-6 flex items-start gap-3">
-                <BrainCircuit className="mt-1 h-5 w-5 shrink-0 text-brand-700" />
-                <p className="text-slate-600">
-                  <strong className="text-ink">Call intelligence.</strong> Summary, objections and whether they were
-                  handled, sentiment, talk ratio, rep score against your rubric and a coaching tip, for AI and human calls,
-                  in Hindi, English or Hinglish. <Link href="/call-intelligence/" className="font-semibold text-brand-700 underline underline-offset-4">More</Link>
-                </p>
-              </div>
-            </div>
-            <div>
-              <HealthLog />
-              <div className="mt-6 flex items-start gap-3">
-                <CircleGauge className="mt-1 h-5 w-5 shrink-0 text-brand-700" />
-                <p className="text-slate-600">
-                  <strong className="text-ink">Call health.</strong> A green, amber or red verdict on every AI call with
-                  the reason: long silences, a caller it couldn&apos;t hear, answers it missed, a voicemail, a failed
-                  transfer. If something wasn&apos;t measured, it says so. <Link href="/call-quality-monitoring/" className="font-semibold text-brand-700 underline underline-offset-4">More</Link>
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -502,71 +429,6 @@ export default function Home() {
           <Link href="/compare/telleo-vs-ringg/" className="chip hover:border-brand">Telleo vs Ringg AI</Link>
           <Link href="/compare/telleo-vs-vomyra/" className="chip hover:border-brand">Telleo vs Vomyra</Link>
           <Link href="/compare/telleo-vs-build-your-own/" className="chip hover:border-brand">Telleo vs build your own</Link>
-        </div>
-      </section>
-
-      {/* ───────────── Research: platform map ───────────── */}
-      <section className="wrap pb-20 md:pb-28" aria-labelledby="landscape-heading">
-        <div className="grid items-center gap-8 rounded-3xl border border-line bg-paper p-4 sm:p-6 md:p-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-10">
-          <div>
-            <SectionHeading
-              id="landscape-heading"
-              eyebrow="Telleo Research"
-              title={`Where ${VENDORS.length} AI calling platforms sit.`}
-              lede={`We scored ${OTHERS.length} Indian and global voice-AI vendors, and Telleo, on the same 14 capabilities: how well the agent converses, and how much of the business workflow around the call it runs.`}
-            />
-            <dl className="mt-8 grid gap-3 sm:grid-cols-3 sm:gap-4">
-              {[
-                { v: `${capCount("built_in_crm")} of ${OTHERS.length}`, l: "document a built-in CRM" },
-                { v: `${capCount("lead_source_connectors")} of ${OTHERS.length}`, l: "connect lead ads natively" },
-                { v: `${capCount("whatsapp_followup")} of ${OTHERS.length}`, l: "follow up on WhatsApp" },
-              ].map((s) => (
-                <div key={s.l} className="flex items-baseline gap-3 rounded-2xl border border-line bg-white px-4 py-3 sm:block sm:p-4">
-                  <dt className="sr-only">{s.l}</dt>
-                  <dd className="shrink-0 text-2xl font-extrabold tracking-tight text-ink">{s.v}</dd>
-                  <dd className="text-sm leading-snug text-slate-600 sm:mt-1">{s.l}</dd>
-                </div>
-              ))}
-            </dl>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link href={`/research/${LANDSCAPE_SLUG}/`} className="btn btn-primary">
-                Read the landscape <ArrowRight className="h-4 w-4" />
-              </Link>
-              <a href={LANDSCAPE_CSV} download className="btn btn-outline">Download CSV</a>
-            </div>
-            <p className="mt-5 text-xs leading-relaxed text-slate-500">
-              Every score links to the vendor&apos;s own pages. Telleo is scored with the same rubric from its public pages
-              ({TELLEO.breadth} of 14); the method and limits are in the report.
-            </p>
-          </div>
-          <figure className="rounded-2xl border border-line bg-white p-3 sm:p-4 md:p-6">
-            <Legend keys={["telleo", "india", "global"]} />
-            <div className="hidden sm:block">
-              <LandscapeMap
-                ariaLabel={`Map of ${VENDORS.length} AI calling platforms by conversation and business-workflow coverage. Telleo scores ${TELLEO.conversation}% and ${TELLEO.workflow}%.`}
-                xLabel="Conversation coverage"
-                yLabel="Business-workflow coverage"
-                zones={["Workflow-first", "Full-stack", "Point tools", "Conversation-first"]}
-                points={landscapeMapPoints(HOME_MAP_LABELS)}
-                textScale={1.2}
-                minWidthClass="min-w-0"
-              />
-            </div>
-            <div className="sm:hidden">
-              <LandscapeMap
-                ariaLabel={`Map of ${VENDORS.length} AI calling platforms by conversation and business-workflow coverage.`}
-                xLabel="Conversation"
-                yLabel="Workflow"
-                zones={["Workflow-first", "Full-stack", "Point tools", "Conversation-first"]}
-                points={landscapeMapPoints(PHONE_MAP_LABELS)}
-                textScale={1.5}
-                minWidthClass="min-w-0"
-              />
-            </div>
-            <figcaption className="mt-3 text-xs text-slate-500">
-              Share of 7 conversation and 7 business-workflow capabilities each vendor documents publicly. Hover a point for details.
-            </figcaption>
-          </figure>
         </div>
       </section>
 
