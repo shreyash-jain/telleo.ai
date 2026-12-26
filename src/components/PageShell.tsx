@@ -56,7 +56,7 @@ export function PageShell({
               <Breadcrumbs items={[{ label: p?.label ?? "" }]} />
             </div>
             <p className={`eyebrow mt-8 ${dark ? "eyebrow-dark" : ""}`}>{eyebrow}</p>
-            <h1 className={`h-display mt-3 max-w-4xl text-4xl md:text-[3.3rem] ${dark ? "text-white" : "text-ink"}`}>{h1}</h1>
+            <h1 className={`h-display mt-3 max-w-4xl text-[1.9rem] md:text-[2.5rem] ${dark ? "text-white" : "text-ink"}`}>{h1}</h1>
             <div className={`mt-5 max-w-2xl text-lg leading-relaxed ${dark ? "text-slate-300" : "text-slate-600"}`}>{lede}</div>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link href={bookHref()} className="btn btn-primary btn-lg" data-track="book_demo">Book a demo <ArrowRight className="h-4 w-4" /></Link>

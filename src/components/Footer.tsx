@@ -14,6 +14,7 @@ const COLS: { title: string; links: { href: string; label: string }[] }[] = [
   {
     title: "Resources",
     links: [
+      { href: "/customers/university-admissions/", label: "Customer story: university admissions" },
       { href: "/blog/", label: "Blog" },
       { href: "/blog/best-ai-calling-agents-india/", label: "Best AI calling agents in India" },
       { href: "/blog/hindi-ai-calling-agent/", label: "Hindi AI calling guide" },

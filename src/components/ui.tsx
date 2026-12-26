@@ -61,7 +61,7 @@ export function SectionHeading({
     <div className={`${center ? "mx-auto text-center" : ""} max-w-3xl`}>
       {eyebrow && <p className={`eyebrow ${dark ? "eyebrow-dark" : ""}`}>{eyebrow}</p>}
       <h2 id={id} className={`h-section mt-3 ${dark ? "text-white" : "text-ink"}`}>{title}</h2>
-      {lede && <p className={`mt-4 text-lg leading-relaxed ${dark ? "text-slate-300" : "text-slate-600"}`}>{lede}</p>}
+      {lede && <p className={`mt-4 text-base leading-relaxed md:text-[1.0625rem] ${dark ? "text-slate-300" : "text-slate-600"}`}>{lede}</p>}
     </div>
   );
 }

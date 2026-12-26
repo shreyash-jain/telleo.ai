@@ -65,7 +65,7 @@ export function BlogShell({
         <div className="wrap py-10 md:py-14">
           <Breadcrumbs items={[{ label: "Blog", href: "/blog/" }, { label: p.title }]} />
           <p className="eyebrow mt-8">{p.category}</p>
-          <h1 className="h-display mt-3 max-w-4xl text-4xl text-ink md:text-5xl">{p.title}</h1>
+          <h1 className="h-display mt-3 max-w-4xl text-[1.9rem] text-ink md:text-[2.5rem]">{p.title}</h1>
           <p className="lede mt-5 max-w-3xl">{p.description}</p>
           <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500">
             <span>By the Telleo team</span>

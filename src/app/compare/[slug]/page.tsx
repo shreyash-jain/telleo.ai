@@ -47,7 +47,7 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
         <div className="wrap py-12 md:py-16">
           <Breadcrumbs items={[{ label: "Compare", href: "/compare/" }, { label: c.label }]} />
           <p className="eyebrow mt-8"><Scale className="h-4 w-4" /> Comparison</p>
-          <h1 className="h-display mt-3 max-w-4xl text-4xl text-ink md:text-[3.2rem]">{c.h1}</h1>
+          <h1 className="h-display mt-3 max-w-4xl text-[1.9rem] text-ink md:text-[2.5rem]">{c.h1}</h1>
           <p className="lede mt-5 max-w-3xl">{c.lede}</p>
           <div className="mt-8 max-w-4xl rounded-2xl bg-ink p-6 text-white md:p-8">
             <p className="text-xs font-bold uppercase tracking-wider text-brand-300">The short answer</p>
