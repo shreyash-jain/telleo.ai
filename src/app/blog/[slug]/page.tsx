@@ -3,6 +3,10 @@ import { notFound } from "next/navigation";
 import { BlogShell, postMetadata } from "@/components/BlogShell";
 import { FEED_POSTS } from "@/content/posts";
 import { withHeadingIds } from "@/content/feedPosts";
+import { ViewCounter } from "@/components/ViewCounter";
+
+// Where a reader is counted: next to the feed, on the same Vacademy server (none without a feed).
+const VIEW_URL = (process.env.VACADEMY_BLOG_FEED_URL || "").trim().replace(/\/feed\/[^/]+\/?$/, "/post/view");
 
 /**
  * Posts written in Vacademy (CustomInsti -> Blog engine -> Telleo), downloaded before the build by
@@ -41,6 +45,7 @@ export default async function FeedPostPage({ params }: Props) {
         <img src={post.cover} alt="" className="not-prose mb-10 w-full rounded-2xl border border-line" loading="eager" />
       )}
       <div dangerouslySetInnerHTML={{ __html: html }} />
+      {VIEW_URL.endsWith("/post/view") && <ViewCounter postId={post.id} url={VIEW_URL} />}
     </BlogShell>
   );
 }
